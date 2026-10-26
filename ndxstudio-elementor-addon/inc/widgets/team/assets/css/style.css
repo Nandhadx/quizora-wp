@@ -1,0 +1,30 @@
+/* Default Template */
+
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item { text-align: center; -webkit-transition: var(--ndxstudioBaseTransition); transition: var(--ndxstudioBaseTransition); }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item > div[class*="group"] .ndxstudio-content-title + .ndxstudio-content-subtitle { margin-top: -8px; }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-image > span, .ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-image > a { -webkit-border-radius: 0; border-radius: 0; }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-media-group .ndxstudio-content-image-wrapper + .ndxstudio-content-icon-wrapper { display: block; font-size: 60px; line-height: 0; margin-top: -8px; margin-bottom: -0.4em; -webkit-transform: translateY(-50%); transform: translateY(-50%); }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-media-group .ndxstudio-content-icon-wrapper .ndxstudio-content-icon span { background-color: var(--ndxstudio-elementor-color-white); color: rgba(var(--ndxstudio-elementor-color-accent-rgb),0.85); font-size: 24px; height: 60px; width: 60px; -webkit-border-radius: 50%; border-radius: 50%; -webkit-box-shadow: 0 0 3px 0 rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.15); box-shadow: 0 0 3px 0 rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.15); }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item:hover .ndxstudio-content-media-group .ndxstudio-content-icon-wrapper .ndxstudio-content-icon span { background-color: var(--ndxstudio-elementor-color-accent); color: var(--ndxstudio-elementor-color-white); }
+
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-media-group { display: flex; }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item > div:not(:last-child) { margin-bottom: 25px; }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-detail-group > div:not(:last-child) { margin-bottom: 16px; }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-subtitle { color: var(--ndxstudioBodyTxtColor); }
+
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-media-group > div:not(:last-child) { margin-bottom: 0; }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-social-icons-container { display: flex; justify-content: center; align-items: center; position: absolute; bottom: 20px; left: 0; right: 0; }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-social-icons-list li { opacity: 0; -webkit-transform: scale(0.5); transform: scale(0.5); -webkit-transition: var(--ndxstudioBaseTransition); transition: var(--ndxstudioBaseTransition); }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item:hover .ndxstudio-social-icons-list li { opacity: 1; -webkit-transform: scale(1); transform: scale(1); }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-social-icons-list li a:hover { color: var(--ndxstudioLinkHoverColor); }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-column-wrapper.ndxstudio-column-gap-narrow { margin: -10px; }
+.ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-column-wrapper.ndxstudio-column-gap-narrow .ndxstudio-column { padding: 10px 10px clamp(1.25rem, 0.875rem + 1.875vw, 3.125rem) 10px; }
+
+
+/* dark-bg */
+.ndxstudio-dark-bg .ndxstudio-team-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-subtitle { color: rgba(var(--ndxstudioAccentTxtColorRgb), 0.6); }
+
+/** Standard Template */
+
+.ndxstudio-team-holder.ndxstudio-rc-template-standard .ndxstudio-content-item { text-align: center; }
+.ndxstudio-team-holder.ndxstudio-rc-template-standard .ndxstudio-content-item > div[class*="group"] .ndxstudio-content-title + .ndxstudio-content-subtitle { margin-top: -8px; }

@@ -1,0 +1,56 @@
+/*--------------------------------------------------------------*/
+	/* #region - Popup / Size Guide */
+/*--------------------------------------------------------------*/
+
+    .woocommerce .ndxstudio-size-guide-popup-container { 
+        bottom: 0; left: 0; position: fixed; right: 0; text-align: center; top: 0; z-index: 99999; }
+
+    .woocommerce .ndxstudio-size-guide-popup-container:before { 
+        content: ""; left:0; right:0; top:0; bottom:0; position: absolute; 
+        background: rgba(var(--ndxstudioHeadAltColorRgb),0.8); z-index: -1; }
+
+    .woocommerce .ndxstudio-size-guide-popup-container .ndxstudio-size-guide-popup-content { 
+        left: 0; margin: 0; position: absolute; right: 0; text-align: center; vertical-align: middle; }
+
+    .woocommerce .ndxstudio-size-guide-popup-container .ndxstudio-size-guide-popup-content:not(.swiper-wrapper) { 
+        display: inline-block; top: 50%; -webkit-transform: translateY(-50%); transform: translateY(-50%); }
+
+    .woocommerce .ndxstudio-size-guide-popup-container .ndxstudio-size-guide-popup-content .ndxstudio-size-guide-popup-content-title,
+    .woocommerce .ndxstudio-size-guide-popup-container .ndxstudio-size-guide-popup-content .ndxstudio-size-guide-popup-content-details { 
+        position: absolute; left: 50%; top: 50%; -webkit-transform: translate(-50%, -50%); transform: translate(-50%, -50%); }
+
+    .woocommerce .ndxstudio-size-guide-popup-container .ndxstudio-size-guide-popup-content .ndxstudio-size-guide-popup-content-title { 
+        background-color: rgba(var(--ndxstudioHeadAltColorRgb),0.75); color: var(--ndxstudioAccentTxtColor); 
+        display: inline-block; font-size: var(--ndxstudioFontSize_H6); font-weight: var(--ndxstudioFontWeight_Alt); 
+        letter-spacing: 1px; margin: auto; opacity: 0; padding: 10px 25px; text-transform: uppercase; 
+        visibility: hidden; z-index: 1; -webkit-transition: var(--ndxstudioBaseTransition); transition: var(--ndxstudioBaseTransition); }
+
+    .woocommerce .ndxstudio-size-guide-popup-container .ndxstudio-size-guide-popup-content:hover .ndxstudio-size-guide-popup-content-title { 
+        opacity: 1; visibility: visible; }
+
+    .woocommerce .ndxstudio-size-guide-popup-container .ndxstudio-size-guide-popup-content .ndxstudio-size-guide-popup-content-details { 
+        line-height: 0; }
+
+    .woocommerce .ndxstudio-size-guide-popup-container .ndxstudio-products-pagination-holder { 
+        position: absolute; bottom: 1em; left: 0; right: 0; z-index: 1 }
+
+    .woocommerce .ndxstudio-size-guide-popup-container .ndxstudio-products-pagination-holder .swiper-pagination-bullet { 
+        height: 1em; margin: 2px; padding: 0; width: 1em; }
+
+    .ndxstudio-size-guide-popup-close { 
+        border: 1px solid; color: #9f2124; border-radius: var(--ndxstudioRadius_Zero); display: inline-block; 
+        float: right; font-size: 0; font-weight: var(--ndxstudioFontWeight_Alt); height: 40px; line-height: 0; 
+        margin: 0; position: fixed; right: 20px; top: 20px; text-align: center; width: 40px; z-index: 99999; 
+        -webkit-transition: all 300ms linear 0s; transition: all 300ms linear 0s; }
+
+    .ndxstudio-size-guide-popup-close:before { 
+        content: '\2716'; font-size: var(--ndxstudioFontSize_H6); font-weight: var(--ndxstudioFontWeight_Base); 
+        line-height: 38px; position: absolute; bottom: -1px; left: 0; right: 0; top: -1px; }
+
+    .ndxstudio-size-guide-popup-close:hover { 
+        background-color: #9f2124; border-color: transparent; color: var(--ndxstudioAccentTxtColor); cursor: pointer; }
+
+    .woocommerce .ndxstudio-size-guide-popup-container .ndxstudio-products-pagination-holder .swiper-pagination-bullet { 
+        background-color: var(--ndxstudioAccentTxtColor); }
+
+/* #endregion - Popup / Size Guide */

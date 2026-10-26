@@ -1,0 +1,50 @@
+22:14:53 [INFO] Framework root : E:\Server\quizora
+22:14:53 [INFO] Brand          : wdthms -> ndxstudioquizora
+22:14:53 [INFO] Brand          : hms -> quizora
+22:14:53 [INFO] Brand          : wedesigntech -> ndxstudio
+22:14:54 [INFO] Brand          : wedesignthemes -> ndxstudio
+22:14:54 [INFO] Brand          : designthemes -> ndxstudio
+22:14:54 [INFO] Brand          : buddhathemes -> ndxstudio
+22:14:54 [INFO] Brand          : venusweb -> ndxstudio
+22:14:54 [INFO] Brand          : wdt -> ndxstudio
+22:14:54 [INFO] Brand          : creative brahma -> ndxstudio
+22:14:54 [INFO] Brand          : iamdesigning -> ndxstudio
+22:14:54 [INFO] Brand          : designthemes-theme -> quizora
+22:14:54 [INFO] Brand          : luvly -> quizora
+22:14:54 [INFO] Brand          : bigboss -> quizora
+22:14:54 [INFO] Creating backup -> E:\Server\framework_backups\framework_backup_20261026_221454
+22:15:03 [INFO] Backup complete.
+22:15:03 [INFO] Scanning E:\Server\quizora ...
+22:15:03 [INFO] Found 1006 folders and 2046 files
+22:15:03 [INFO] Rewriting file contents ...
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:04 [WARNING] 2 extra bytes in post.stringData array
+22:15:07 [WARNING] 2 extra bytes in post.stringData array
+22:15:08 [WARNING] 2 extra bytes in post.stringData array
+22:15:08 [WARNING] 2 extra bytes in post.stringData array
+22:15:08 [WARNING] 2 extra bytes in post.stringData array
+22:15:08 [WARNING] 2 extra bytes in post.stringData array
+22:15:08 [WARNING] 2 extra bytes in post.stringData array
+22:15:08 [WARNING] 2 extra bytes in post.stringData array
+22:15:08 [WARNING] 2 extra bytes in post.stringData array
+22:15:08 [WARNING] 2 extra bytes in post.stringData array
+22:15:08 [WARNING] 2 extra bytes in post.stringData array
+22:15:08 [WARNING] 2 extra bytes in post.stringData array
+22:15:08 [WARNING] 2 extra bytes in post.stringData array
+22:15:13 [INFO] Renaming files ...
+22:15:13 [INFO] Renaming folders ...
+22:15:13 [INFO] Verifying ...

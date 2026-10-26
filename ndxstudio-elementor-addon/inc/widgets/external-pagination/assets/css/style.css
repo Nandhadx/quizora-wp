@@ -1,0 +1,24 @@
+/** 
+    * Common External Pagination Styles
+*/
+
+.ndxstudio-external-pagination-wrapper { text-align: center; margin: 20px 0; }
+.ndxstudio-external-pagination-wrapper .ndxstudio-swiper-pagination { text-align: center; margin: 20px 0; }
+ 
+
+/** 
+    * Arrow Pagination Styles
+*/
+
+
+/** 
+    * Progress Bar & Scroll Bar - Pagination Styles
+*/
+
+.ndxstudio-external-pagination-wrapper .ndxstudio-swiper-pagination-progressbar,
+.ndxstudio-external-pagination-wrapper .ndxstudio-swiper-scrollbar { position: relative; 
+    background-color: var(--ndxstudioBorderColor); height: 2px; }
+
+.ndxstudio-external-pagination-wrapper .ndxstudio-swiper-pagination-progressbar .swiper-pagination-progressbar-fill,
+.ndxstudio-external-pagination-wrapper .ndxstudio-swiper-scrollbar .swiper-scrollbar-drag { width: 100%;
+    top: -2px; height: calc(100% + 4px); background-color: var(--ndxstudioPrimaryColor); border-radius: 0px; }

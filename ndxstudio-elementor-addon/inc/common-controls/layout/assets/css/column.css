@@ -1,0 +1,47 @@
+
+/* Columns */
+.ndxstudio-column-holder .ndxstudio-column-wrapper { width: auto; }
+.ndxstudio-column-wrapper { display: flex; flex-wrap: wrap; }
+.ndxstudio-column-wrapper .ndxstudio-column { margin: 0; }
+
+.ndxstudio-column-wrapper.ndxstudio-column-gap-default { margin: -10px; }
+.ndxstudio-column-wrapper.ndxstudio-column-gap-narrow { margin: -5px; }
+.ndxstudio-column-wrapper.ndxstudio-column-gap-extended { margin: -15px; }
+.ndxstudio-column-wrapper.ndxstudio-column-gap-wide { margin: -20px; }
+.ndxstudio-column-wrapper.ndxstudio-column-gap-wider { margin: -30px; }
+
+.ndxstudio-column-wrapper.ndxstudio-column-gap-default .ndxstudio-column { padding: 10px; }
+.ndxstudio-column-wrapper.ndxstudio-column-gap-no .ndxstudio-column { padding: 0; }
+.ndxstudio-column-wrapper.ndxstudio-column-gap-narrow .ndxstudio-column { padding: 5px; }
+.ndxstudio-column-wrapper.ndxstudio-column-gap-extended .ndxstudio-column { padding: 15px; }
+.ndxstudio-column-wrapper.ndxstudio-column-gap-wide .ndxstudio-column { padding: 20px; }
+.ndxstudio-column-wrapper.ndxstudio-column-gap-wider .ndxstudio-column { padding: 30px; }
+
+/*==== Scroll Snap Style ====*/
+
+.ndxstudio-column-wrapper.ndxstudio-snap-scroll-enabled:not(.ndxstudio-snap-scroll) { flex-wrap: wrap; }
+
+.ndxstudio-column-wrapper.ndxstudio-snap-scroll-enabled.ndxstudio-snap-scroll { overflow: auto; display: flex; flex-wrap: nowrap; 
+  scroll-snap-type: X mandatory; scroll-padding-left: 0px; -webkit-overflow-scrolling: touch; }
+.ndxstudio-column-wrapper.ndxstudio-snap-scroll-enabled.ndxstudio-snap-scroll div.ndxstudio-column { scroll-snap-align: start; width: auto !important; }
+
+/*==== Scroll Snap - Pagination Style ====*/
+.ndxstudio-column-wrapper.ndxstudio-snap-scroll-enabled:not(.ndxstudio-snap-scroll) ~ .ndxstudio-snap-scroll-pagination { display: none; }
+
+/* ===== Scroll Snap - Scrollbar CSS ===== */
+
+  /* Firefox */
+  .ndxstudio-column-wrapper.ndxstudio-snap-scroll-enabled.ndxstudio-snap-scroll { scrollbar-width: none; scrollbar-color: var(--ndxstudio-elementor-color-accent) transparent; }
+  /* Chrome, Edge, and Safari */
+  .ndxstudio-column-wrapper.ndxstudio-snap-scroll-enabled.ndxstudio-snap-scroll::-webkit-scrollbar { width: 0px; display: none; }
+  .ndxstudio-column-wrapper.ndxstudio-snap-scroll-enabled.ndxstudio-snap-scroll::-webkit-scrollbar-track { background: transparent; }
+  .ndxstudio-column-wrapper.ndxstudio-snap-scroll-enabled.ndxstudio-snap-scroll::-webkit-scrollbar-thumb { background-color: var(--ndxstudio-elementor-color-accent); border-radius: 0px; }
+
+
+/* Responsive */
+
+@media only screen and (max-width: 767px) {
+
+    .ndxstudio-column-holder .ndxstudio-column-wrapper { width: auto !important; }
+
+}

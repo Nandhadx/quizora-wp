@@ -1,0 +1,16 @@
+
+
+/* Elementor Panel icon */
+
+.elementor-element:hover .icon:has( > .ndxstudio-widget-icon) + .title-wrapper .title,
+
+.elementor-navigator__item:focus:has(> .elementor-navigator__element__element-type > .ndxstudio-widget-icon) .elementor-navigator__element__title, 
+.elementor-navigator__item:hover:has(> .elementor-navigator__element__element-type > .ndxstudio-widget-icon) .elementor-navigator__element__title { color: #16a9a6; }
+
+.elementor-element .icon > .ndxstudio-widget-icon { width: 34px; height: 24px;
+    background-image: url(../images/ndxstudio_logo.png); background-size: contain; display: inline-block; 
+    background-position: center center; background-repeat: no-repeat; }
+
+.elementor-navigator__element__element-type > .ndxstudio-widget-icon { width: 20px; height: 16px;
+    background-image: url(../images/ndxstudio_logo.png); background-size: contain; display: inline-block; 
+    background-position: center center; background-repeat: no-repeat; vertical-align: middle; }

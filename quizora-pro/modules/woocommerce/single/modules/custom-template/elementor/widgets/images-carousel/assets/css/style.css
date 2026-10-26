@@ -1,0 +1,64 @@
+/*--------------------------------------------------------------*/
+    /* #region - Product Single Image Gallery - Carousel */
+/*--------------------------------------------------------------*/
+
+	.ndxstudio-product-image-gallery-holder { display: block; overflow: hidden; position: relative; }
+	.ndxstudio-product-image-gallery-container span.new { 
+		background-color: indianred; font-size: var(--ndxstudioFontSize_Ext); color: var(--ndxstudioAccentTxtColor); 
+		padding: 2px 10px; position: absolute; left: auto; right: 0; top: 0; z-index: 9; }
+	.ndxstudio-product-image-gallery-container .ndxstudio-product-image-gallery-thumb-enlarger { 
+		cursor: pointer; font-size: 0; opacity: 0; position: absolute; left: 5px; top: 5px; height: 45px; 
+		line-height: 45px; text-align: center; visibility: hidden; width: 45px; z-index: 5; 
+		-webkit-transition: var(--ndxstudioBaseTransition); transition: var(--ndxstudioBaseTransition); }
+	.ndxstudio-product-image-gallery-container .ndxstudio-product-image-gallery-thumb-enlarger:before { 
+		color: var(--ndxstudioAccentTxtColor); content: "\e802"; display: inline-block; font-family: "Quizora Icons"; 
+		font-size: var(--ndxstudioFontSize_Base); height: 100%; width: 100%; }
+	.ndxstudio-product-image-gallery-container:hover .ndxstudio-product-image-gallery-thumb-enlarger { 
+		opacity: 1; visibility: visible; -webkit-border-radius: 50%; border-radius: 50%; }
+	.ndxstudio-product-image-gallery-container .ndxstudio-product-image-gallery-thumb-enlarger,
+	.ndxstudio-product-image-gallery-container:hover .ndxstudio-product-image-gallery-thumb-enlarger:hover { 
+		-webkit-border-radius: 5px; border-radius: 5px; }
+
+	/* Product Images Gallery - Carousel */
+	.ndxstudio-product-image-gallery-holder .ndxstudio-product-image-gallery-container.swiper-container.swiper-container-vertical { 
+		height: 600px; }
+	.ndxstudio-product-image-gallery-holder .ndxstudio-product-image-gallery-container.swiper-container.swiper-container-vertical .swiper-slide img { height: 100%; width: auto; object-fit: cover; object-position: center center; }
+	.ndxstudio-product-image-gallery-holder .ndxstudio-product-image-gallery-thumb-container { 
+		margin: 20px 0 0; overflow: visible !important; }
+	.ndxstudio-product-image-gallery-holder.ndxstudio-product-vertical-thumb-left .ndxstudio-product-image-gallery-thumb-container { 
+		margin: 0 20px 0 0; justify-content: start; }
+	.ndxstudio-product-image-gallery-holder.ndxstudio-product-vertical-thumb-right .ndxstudio-product-image-gallery-thumb-container { 
+		margin: 0 0 0 20px; justify-content: start; }
+	.ndxstudio-product-image-gallery-holder.ndxstudio-product-vertical-thumb-left,
+	.ndxstudio-product-image-gallery-holder.ndxstudio-product-vertical-thumb-right { display: flex; }
+	.ndxstudio-product-image-gallery-holder.ndxstudio-product-vertical-thumb-left { flex-direction: row-reverse; }
+	.ndxstudio-product-image-gallery-holder.ndxstudio-product-vertical-thumb-left .ndxstudio-product-image-gallery-thumb-container,
+	.ndxstudio-product-image-gallery-holder.ndxstudio-product-vertical-thumb-right .ndxstudio-product-image-gallery-thumb-container { width: 24%; }
+	.ndxstudio-product-image-gallery-holder .ndxstudio-product-image-gallery-thumb-container.swiper-container .swiper-wrapper .swiper-slide img { 
+		width: 100%; height: 100%; object-fit: cover; object-position: center center; }
+	.ndxstudio-product-image-gallery-holder .ndxstudio-product-image-gallery-thumb-container.swiper-container.swiper-container-horizontal .swiper-wrapper { justify-content: center; transform: none !important; }
+	.ndxstudio-product-image-gallery-holder .ndxstudio-product-image-gallery-thumb-container.swiper-container.swiper-container-horizontal .swiper-wrapper .swiper-slide { max-width: 120px; }
+    .ndxstudio-product-image-gallery-holder .ndxstudio-product-image-gallery-thumb-container.swiper-container.swiper-container-vertical { 
+		margin-top: -5px; }
+    .ndxstudio-product-image-gallery-holder .ndxstudio-product-image-gallery-thumb-container.swiper-container.swiper-container-vertical .swiper-wrapper { justify-content: center; transform: none !important; }
+	.ndxstudio-product-image-gallery-holder .ndxstudio-product-image-gallery-thumb-container.swiper-container.swiper-container-vertical .swiper-wrapper .swiper-slide { height: auto !important; }
+
+/* #endregion - Product Single Image Gallery - Carousel */
+
+
+/*--------------------------------------------------------------*/
+    /* #region - Accents */
+/*--------------------------------------------------------------*/
+
+	/* Primary */
+    .ndxstudio-product-image-gallery-container .ndxstudio-product-image-gallery-thumb-enlarger { 
+		background-color: rgba(var(--ndxstudioPrimaryColorRgb),0.95) }
+
+ /* #endregion - Accents */
+
+ @media only screen and (max-width: 1540px) {
+	.ndxstudio-product-image-gallery-holder.ndxstudio-product-vertical-thumb-left .ndxstudio-product-image-gallery-thumb-container { 
+		margin: 0 12px 0 0; justify-content: start; }
+	.ndxstudio-product-image-gallery-holder.ndxstudio-product-vertical-thumb-right .ndxstudio-product-image-gallery-thumb-container { 
+		margin: 0 0 0 12px; justify-content: start; }
+ }

@@ -1,0 +1,636 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Quizora Twitter\n"
+"POT-Creation-Date: 2026-04-18 17:17+0530\n"
+"PO-Revision-Date: 2020-01-14 18:56+0530\n"
+"Last-Translator: \n"
+"Language-Team: Ndxstudio\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.8\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __e;__;esc_html__;esc_html_e;esc_attr__;esc_attr_e\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: functions.php:11
+msgid "None"
+msgstr ""
+
+#: functions.php:38
+msgid "Back to Shop"
+msgstr ""
+
+#: quizora-shop.php:247
+msgid "Ad Settings"
+msgstr ""
+
+#: quizora-shop.php:263
+msgid "Ad Image/Video URL"
+msgstr ""
+
+#: quizora-shop.php:266
+msgid "URL of the ad media to show on product page."
+msgstr ""
+
+#: quizora-shop.php:446 quizora-shop.php:466
+#, php-format
+msgid "\"%1$s\" requires \"%2$s\" plugin to be installed and activated."
+msgstr ""
+
+#: quizora-shop.php:447 quizora-shop.php:467 quizora-shop.php:501
+msgid "Quizora Shop"
+msgstr ""
+
+#: quizora-shop.php:448
+msgid "WooCommerce - excelling eCommerce"
+msgstr ""
+
+#: quizora-shop.php:468
+msgid "Quizora Pro"
+msgstr ""
+
+#: modules/category/customizer/index.php:72
+#: modules/listings/product-archive/index.php:148
+#: modules/shop/customizer/index.php:81
+#: modules/single/customizer/sections/default.php:63
+#: modules/tag/customizer/index.php:72
+msgid "Disable Breadcrumb"
+msgstr ""
+
+#: modules/category/customizer/index.php:75
+#: modules/category/customizer/index.php:99
+#: modules/category/customizer/index.php:147
+#: modules/shop/customizer/index.php:84 modules/shop/customizer/index.php:109
+#: modules/shop/customizer/index.php:160 modules/shop/customizer/index.php:183
+#: modules/shop/customizer/index.php:231
+#: modules/single/customizer/sections/default.php:66
+#: modules/single/customizer/sections/default.php:89
+#: modules/tag/customizer/index.php:75 modules/tag/customizer/index.php:98
+#: modules/tag/customizer/index.php:146
+msgid "Yes"
+msgstr ""
+
+#: modules/category/customizer/index.php:76
+#: modules/category/customizer/index.php:100
+#: modules/category/customizer/index.php:148
+#: modules/shop/customizer/index.php:85 modules/shop/customizer/index.php:110
+#: modules/shop/customizer/index.php:161 modules/shop/customizer/index.php:184
+#: modules/shop/customizer/index.php:232
+#: modules/single/customizer/sections/default.php:67
+#: modules/single/customizer/sections/default.php:90
+#: modules/tag/customizer/index.php:76 modules/tag/customizer/index.php:99
+#: modules/tag/customizer/index.php:147
+msgid "No"
+msgstr ""
+
+#: modules/category/customizer/index.php:96
+#: modules/listings/product-archive/index.php:153
+#: modules/shop/customizer/index.php:180 modules/tag/customizer/index.php:95
+msgid "Show Sorter On Header"
+msgstr ""
+
+#: modules/category/customizer/index.php:118
+#: modules/listings/product-archive/index.php:158
+#: modules/shop/customizer/index.php:202 modules/tag/customizer/index.php:117
+msgid "Sorter Header Elements"
+msgstr ""
+
+#: modules/category/customizer/index.php:121
+#: modules/listings/product-archive/index.php:161
+#: modules/listings/product-archive/index.php:182
+#: modules/shop/customizer/index.php:205 modules/tag/customizer/index.php:120
+msgid "Filter - OrderBy"
+msgstr ""
+
+#: modules/category/customizer/index.php:122
+#: modules/listings/product-archive/index.php:162
+#: modules/listings/product-archive/index.php:183
+#: modules/shop/customizer/index.php:206 modules/tag/customizer/index.php:121
+msgid "Filters - Widget Area"
+msgstr ""
+
+#: modules/category/customizer/index.php:123
+#: modules/category/customizer/index.php:170
+#: modules/listings/product-archive/index.php:163
+#: modules/listings/product-archive/index.php:184
+#: modules/shop/customizer/index.php:207 modules/shop/customizer/index.php:254
+#: modules/tag/customizer/index.php:122 modules/tag/customizer/index.php:169
+msgid "Result Count"
+msgstr ""
+
+#: modules/category/customizer/index.php:124
+#: modules/category/customizer/index.php:171
+#: modules/listings/product-archive/index.php:164
+#: modules/listings/product-archive/index.php:185
+#: modules/shop/customizer/index.php:208 modules/shop/customizer/index.php:255
+#: modules/tag/customizer/index.php:123 modules/tag/customizer/index.php:170
+msgid "Pagination"
+msgstr ""
+
+#: modules/category/customizer/index.php:125
+#: modules/category/customizer/index.php:172
+#: modules/listings/product-archive/index.php:165
+#: modules/listings/product-archive/index.php:186
+#: modules/shop/customizer/index.php:209 modules/shop/customizer/index.php:256
+#: modules/tag/customizer/index.php:124 modules/tag/customizer/index.php:171
+msgid "Display Mode"
+msgstr ""
+
+#: modules/category/customizer/index.php:126
+#: modules/category/customizer/index.php:173
+#: modules/listings/product-archive/index.php:166
+#: modules/listings/product-archive/index.php:187
+#: modules/shop/customizer/index.php:210 modules/shop/customizer/index.php:257
+#: modules/tag/customizer/index.php:125 modules/tag/customizer/index.php:172
+msgid "Display Mode Options"
+msgstr ""
+
+#: modules/category/customizer/index.php:144
+#: modules/listings/product-archive/index.php:174
+#: modules/shop/customizer/index.php:228 modules/tag/customizer/index.php:143
+msgid "Show Sorter On Footer"
+msgstr ""
+
+#: modules/category/customizer/index.php:166
+#: modules/listings/product-archive/index.php:179
+#: modules/shop/customizer/index.php:250 modules/tag/customizer/index.php:165
+msgid "Sorter Footer Elements"
+msgstr ""
+
+#: modules/category/customizer/index.php:169
+#: modules/shop/customizer/index.php:253 modules/tag/customizer/index.php:168
+msgid "Filter"
+msgstr ""
+
+#: modules/listings/backup/index.php:40
+msgid "Backup"
+msgstr ""
+
+#: modules/listings/backup/index.php:46
+msgid "You can save your current options. Download a Backup and Import."
+msgstr ""
+
+#: modules/listings/index.php:73 modules/listings/index.php:78
+msgid "Quizora Settings"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:89
+msgid "Admin Option"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:119
+msgid "Title"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:125
+msgid "Product Template"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:131
+msgid "Product Per Page"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:137
+msgid "Product Layout"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:139
+msgid "One Column"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:140
+msgid "Two Column"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:141
+msgid "Three Column"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:142
+msgid "Four Column"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:195
+msgid "Sidebar Layout"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:207
+msgid "Sidebar Widget Areas"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:212
+msgid "Select Widget Area(s)"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:219
+msgid "Product Hook - Page Top"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:220
+#: modules/shop/customizer/index.php:276
+msgid "Choose elementor template that you want to display in Shop page top position."
+msgstr ""
+
+#: modules/listings/product-archive/index.php:226
+msgid "Product Hook - Page Bottom"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:227
+#: modules/shop/customizer/index.php:297
+msgid "Choose elementor template that you want to display in Shop page bottom position."
+msgstr ""
+
+#: modules/listings/product-archive/index.php:233
+msgid "Product Hook - Content Top"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:234
+msgid "Choose elementor template that you want to display in Shop content top position."
+msgstr ""
+
+#: modules/listings/product-archive/index.php:240
+msgid "Product Hook - Content Bottom"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:241
+msgid "Choose elementor template that you want to display in Shop content bottom position."
+msgstr ""
+
+#: modules/listings/product-archive/index.php:251
+msgid "Shop - Product Archive"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:259
+msgid "Product Style Archives"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:260
+#: modules/listings/product-template/index.php:115
+msgid "Add New"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:261
+msgid "Add New Archive"
+msgstr ""
+
+#: modules/listings/product-archive/index.php:280
+msgid "Standard Sidebar"
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:84
+#: modules/listings/product-swatcheshooks/index.php:183
+#: modules/listings/product-swatcheshooks/index.php:364
+msgid "Variant Type"
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:88
+msgid "Choose a color for the variant."
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:93
+#: modules/listings/product-swatcheshooks/index.php:415
+msgid "Upload Image"
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:94
+#: modules/listings/product-swatcheshooks/index.php:416
+msgid "Remove Image"
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:95
+#: modules/listings/product-swatcheshooks/index.php:417
+msgid "Upload an image for the variant."
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:98
+msgid "No variant field required for this attribute type."
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:187
+msgid "Select"
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:188
+msgid "Color"
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:189
+msgid "Image"
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:190
+msgid "Button"
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:191
+msgid "Dropdown"
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:193
+#: modules/listings/product-swatcheshooks/index.php:403
+msgid "Its based on the variant appearance."
+msgstr ""
+
+#: modules/listings/product-swatcheshooks/index.php:410
+msgid "Variant Image"
+msgstr ""
+
+#: modules/listings/product-template/index.php:45
+#: modules/listings/product-template/index.php:191
+msgid "Template"
+msgstr ""
+
+#: modules/listings/product-template/index.php:55
+#: modules/listings/product-template/index.php:204
+msgid "Default Options."
+msgstr ""
+
+#: modules/listings/product-template/index.php:65
+#: modules/listings/product-template/index.php:214
+msgid "Hover Options."
+msgstr ""
+
+#: modules/listings/product-template/index.php:75
+#: modules/listings/product-template/index.php:224
+msgid "Common Options."
+msgstr ""
+
+#: modules/listings/product-template/index.php:85
+#: modules/listings/product-template/index.php:234
+msgid "Thumb Options."
+msgstr ""
+
+#: modules/listings/product-template/index.php:95
+#: modules/listings/product-template/index.php:244
+msgid "Content Options."
+msgstr ""
+
+#: modules/listings/product-template/index.php:106
+msgid "Shop - Product Template"
+msgstr ""
+
+#: modules/listings/product-template/index.php:114
+msgid "Product Style Templates"
+msgstr ""
+
+#: modules/listings/product-template/index.php:116
+msgid "Add New Template"
+msgstr ""
+
+#: modules/shop/customizer/index.php:106
+msgid "Enable Swiper Option"
+msgstr ""
+
+#: modules/shop/customizer/index.php:131
+msgid "Default Scrollbar On Swiper"
+msgstr ""
+
+#: modules/shop/customizer/index.php:134
+msgid "Show"
+msgstr ""
+
+#: modules/shop/customizer/index.php:135
+msgid "Hide"
+msgstr ""
+
+#: modules/shop/customizer/index.php:157
+msgid "Apply Isotope"
+msgstr ""
+
+#: modules/shop/customizer/index.php:275
+msgid "Template Hooks - Page Top"
+msgstr ""
+
+#: modules/shop/customizer/index.php:296
+msgid "Template Hooks - Page Bottom"
+msgstr ""
+
+#: modules/shop/customizer/index.php:317
+msgid "Template Hooks - Content Top"
+msgstr ""
+
+#: modules/shop/customizer/index.php:318
+msgid "Choose elementor template that you want to display in Shop page content top position."
+msgstr ""
+
+#: modules/shop/customizer/index.php:338
+msgid "Template Hooks - Content Bottom"
+msgstr ""
+
+#: modules/shop/customizer/index.php:339
+msgid "Choose elementor template that you want to display in Shop page content bottom position."
+msgstr ""
+
+#: modules/single/customizer/sections/default.php:86
+msgid "Product Title in Breadcrumb"
+msgstr ""
+
+#: modules/single/customizer/sections/default.php:92
+msgid "If you like to show title in breadcrumb section."
+msgstr ""
+
+#: modules/single/metabox/index.php:31
+msgid "Add \"New\" label"
+msgstr ""
+
+#: modules/single/metabox/index.php:36
+msgid "Change Label Text"
+msgstr ""
+
+#: modules/single/metabox/index.php:37
+msgid "New"
+msgstr ""
+
+#: templates/loop/orderby.php:66
+msgid "Shop order"
+msgstr ""
+
+#: templates/myaccount/form-login.php:32
+msgid "Login"
+msgstr ""
+
+#: templates/myaccount/form-login.php:39
+msgid "Username or email address"
+msgstr ""
+
+#: templates/myaccount/form-login.php:39 templates/myaccount/form-login.php:43
+#: templates/myaccount/form-login.php:79 templates/myaccount/form-login.php:86
+#: templates/myaccount/form-login.php:93
+msgid "Required"
+msgstr ""
+
+#: templates/myaccount/form-login.php:43 templates/myaccount/form-login.php:93
+msgid "Password"
+msgstr ""
+
+#: templates/myaccount/form-login.php:51
+msgid "Remember me"
+msgstr ""
+
+#: templates/myaccount/form-login.php:54
+msgid "Log in"
+msgstr ""
+
+#: templates/myaccount/form-login.php:57
+msgid "Lost your password?"
+msgstr ""
+
+#: templates/myaccount/form-login.php:70 templates/myaccount/form-login.php:107
+msgid "Register"
+msgstr ""
+
+#: templates/myaccount/form-login.php:79
+msgid "Username"
+msgstr ""
+
+#: templates/myaccount/form-login.php:86
+msgid "Email address"
+msgstr ""
+
+#: templates/myaccount/form-login.php:99
+msgid "A link to set a new password will be sent to your email address."
+msgstr ""
+
+#: templates/share.php:45
+msgid "Facebook"
+msgstr ""
+
+#: templates/share.php:53
+msgid "Twitter"
+msgstr ""
+
+#: templates/share.php:61
+msgid "Pinterest"
+msgstr ""
+
+#: templates/share.php:69 templates/single-product-reviews.php:98
+msgid "Email"
+msgstr ""
+
+#: templates/share.php:78
+msgid "WhatsApp"
+msgstr ""
+
+#: templates/share.php:89
+msgid "(Now"
+msgstr ""
+
+#: templates/share.php:89
+msgid "copy"
+msgstr ""
+
+#: templates/share.php:89
+msgid "this wishlist link and share it anywhere)"
+msgstr ""
+
+#: templates/single-product-reviews.php:39
+msgid "Reviews"
+msgstr ""
+
+#: templates/single-product-reviews.php:66
+msgid "There are no reviews yet."
+msgstr ""
+
+#: templates/single-product-reviews.php:77
+msgid "Add a review"
+msgstr ""
+
+#: templates/single-product-reviews.php:77
+#, php-format
+msgid "Be the first to review &ldquo;%s&rdquo;"
+msgstr ""
+
+#: templates/single-product-reviews.php:79
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: templates/single-product-reviews.php:83
+msgid "Submit"
+msgstr ""
+
+#: templates/single-product-reviews.php:91
+msgid "Name"
+msgstr ""
+
+#: templates/single-product-reviews.php:129
+#, php-format
+msgid "You must be %1$slogged in%2$s to post a review."
+msgstr ""
+
+#: templates/single-product-reviews.php:133
+msgid "Your rating"
+msgstr ""
+
+#: templates/single-product-reviews.php:134
+msgid "Rate&hellip;"
+msgstr ""
+
+#: templates/single-product-reviews.php:135
+msgid "Perfect"
+msgstr ""
+
+#: templates/single-product-reviews.php:136
+msgid "Good"
+msgstr ""
+
+#: templates/single-product-reviews.php:137
+msgid "Average"
+msgstr ""
+
+#: templates/single-product-reviews.php:138
+msgid "Not that bad"
+msgstr ""
+
+#: templates/single-product-reviews.php:139
+msgid "Very poor"
+msgstr ""
+
+#: templates/single-product-reviews.php:142
+msgid "Your review *"
+msgstr ""
+
+#: templates/single-product-reviews.php:149
+msgid "Only logged in customers who have purchased this product may leave a review."
+msgstr ""
+
+#: templates/single-product/add-to-cart/variable.php:64
+#: templates/single-product/add-to-cart/variable.php:129
+msgid "This product is currently out of stock and unavailable."
+msgstr ""
+
+#: templates/single-product/add-to-cart/variable.php:87
+msgid "Clear options"
+msgstr ""
+
+#: templates/single-product/add-to-cart/variable.php:87
+msgid "Clear"
+msgstr ""
+
+#: templates/single-product/add-to-cart/variable.php:154
+msgid "Choose a Variant"
+msgstr ""
+
+#: templates/single-product/add-to-cart/variable.php:171
+msgid "Choose an option"
+msgstr ""
+
+#: templates/single-product/meta.php:34
+msgid "SKU:"
+msgstr ""
+
+#: templates/single-product/meta.php:39
+msgid "N/A"
+msgstr ""
+
+#: templates/single-product/product-image.php:81
+msgid "Awaiting product image"
+msgstr ""
+
+#: templates/single-product/tabs/description.php:25
+msgid "Description"
+msgstr ""

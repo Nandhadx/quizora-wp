@@ -1,0 +1,256 @@
+/* Cursor Common Styles */
+
+*,
+html
+{
+    cursor: none !important;
+}
+
+.elementor-editor-active *,
+.elementor-editor-active html
+{
+    cursor: auto !important;
+}
+
+.ndxstudio-cursor-outer
+{
+    -webkit-transition: all .08s ease-out;
+            transition: all .08s ease-out;
+}
+
+.ndxstudio-cursor
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    visibility: hidden;
+
+    cursor: none;
+    -webkit-transform: translateZ(0);
+            transform: translateZ(0);
+    pointer-events: none;
+
+    -webkit-border-radius: 50%;
+            border-radius: 50%;
+
+    mix-blend-mode: exclusion;
+}
+
+/* Type 1 */
+
+.ndxstudio-cursor-wrapper.type-1 .ndxstudio-cursor-inner
+{
+    z-index: 10000001;
+
+    width: 6px;
+    height: 6px;
+    margin-top: -3px;
+    margin-left: -3px;
+}
+
+.ndxstudio-cursor-wrapper.type-1 .ndxstudio-cursor-outer
+{
+    z-index: 10000000;
+
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+    width: 30px;
+    height: 30px;
+    margin-top: -15px;
+    margin-left: -15px;
+
+    opacity: .1;
+    border-width: 2px;
+    border-style: solid;
+}
+
+/* Link Hover Effect - 1 */
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-cursor-link-hover
+{
+    width: 20px;
+    height: 20px;
+    margin-top: -10px;
+    margin-left: -10px;
+
+    opacity: .1;
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-outer.ndxstudio-cursor-link-hover
+{
+    width: 40px;
+    height: 40px;
+    margin-top: -20px;
+    margin-left: -20px;
+
+    opacity: .8;
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-outer.ndxstudio-cursor-lightbox-hover
+{
+    opacity: 0;
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-cursor-lightbox-hover
+{
+    width: 40px;
+    height: 40px;
+    margin-top: -20px;
+    margin-left: -20px;
+
+    opacity: 1;
+    background-color: transparent;
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-cursor-lightbox-hover:after
+{
+    position: absolute;
+
+    width: 40px;
+    height: 40px;
+    margin: auto;
+
+    content: '';
+
+    opacity: 1;
+    border-width: 0;
+    background-color: currentColor;
+
+    -webkit-mask-image: url(../images/cursor-light-box.svg);
+    mask-image: url(../images/cursor-light-box.svg);
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center center;
+    mask-position: center center;
+    -webkit-mask-size: cover;
+    mask-size: cover;
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-outer.ndxstudio-carousel-hover
+{
+    width: 50px;
+    height: 50px;
+    margin: auto;
+
+    opacity: .1;
+
+    position: fixed;
+    top: -24px;
+    left: -24px;
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 50px;
+    height: 50px;
+    margin: auto;
+
+    opacity: 1;
+
+    position: fixed;
+    top: -24px;
+    left: -24px;
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-outer.ndxstudio-carousel-hover.ndxstudio-cursor-link-hover { 
+    width: 40px;
+    height: 40px;
+    top: -20px;
+    left: -20px;
+    opacity: .8;
+}
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover.ndxstudio-cursor-link-hover {
+    width: 20px;
+    height: 20px;
+    top: -10px;
+    left: -10px;
+    opacity: .1;
+    background-color: currentColor;
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover.ndxstudio-cursor-link-hover:before,
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover.ndxstudio-cursor-link-hover:after { opacity: 0;}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover.ndxstudio-vertical-carousel-hover
+{
+    flex-direction: column;
+    justify-content: center;
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover:before,
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover:after
+{
+    font-family: FontAwesome;
+    font-size: 16px;
+    font-weight: 900;
+
+    display: inline-block;
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover:before
+{
+    margin-left: -10px;
+
+    content: '\f104';
+    transform: translateX(-100%);
+}
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover:after
+{
+    margin-right: -10px;
+
+    content: '\f105';
+    transform: translateX(100%);
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover.ndxstudio-vertical-carousel-hover:before
+{
+    margin: -10px auto 0;
+
+    content: '\f106';
+    transform: translateY(-100%);
+}
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover.ndxstudio-vertical-carousel-hover:after
+{
+    margin: 0 auto -10px;
+
+    content: '\f107';
+    transform: translateY(100%);
+}
+
+
+/*--------------------------------------------------------------
+    Default Color
+--------------------------------------------------------------*/
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover:before,
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover:after
+{
+    color: var(--ndxstudioAccentTxtColor);
+}
+
+.ndxstudio-cursor-wrapper.type-1 .ndxstudio-cursor-outer
+{
+    border-color: var(--ndxstudioAccentTxtColor);
+}
+
+.ndxstudio-cursor-wrapper.type-1 .ndxstudio-cursor-inner,
+.ndxstudio-cursor-wrapper.type-1 .ndxstudio-cursor-inner.ndxstudio-cursor-link-hover
+{
+    background-color: var(--ndxstudioAccentTxtColor);
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-carousel-hover
+{
+    color: var(--ndxstudioAccentTxtColor);
+    background-color: rgba(var(--ndxstudioAccentTxtColorRgb),0);
+}
+
+.ndxstudio-cursor-wrapper.type-1.link-hover-effect-1 .ndxstudio-cursor-inner.ndxstudio-cursor-lightbox-hover
+{
+    color: var(--ndxstudioAccentTxtColor);
+}

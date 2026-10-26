@@ -1,0 +1,1034 @@
+/*----*****---- << Transition >> ----*****----*/
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-swiper-bullet-pagination.swiper-pagination-bullets .swiper-pagination-bullet,
+.ndxstudio-listings-image-gallery-container .swiper-slide .ndxstudio-listings-image-gallery-title,
+.ndxstudio-listings-image-gallery-thumb-container .ndxstudio-listings-image-gallery-thumb .swiper-slide:after,
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'] > a[class*='ndxstudio-swiper-arrow']:before,
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']
+{
+    -webkit-transition: all .3s linear;
+       -moz-transition: all .3s linear;
+        -ms-transition: all .3s linear;
+         -o-transition: all .3s linear;
+            transition: all .3s linear;
+}
+
+.ndxstudio-listings-image-gallery-holder
+{
+    position: relative;
+
+    display: block;
+    overflow: hidden;
+}
+
+.ndxstudio-listings-image-gallery-container
+{
+    position: relative;
+
+    float: left;
+    overflow: hidden;
+
+    width: 100%;
+    padding: 0;
+}
+
+.ndxstudio-listings-image-gallery-container .swiper-slide .dt-swiper-content-title
+{
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.ndxstudio-listings-image-gallery-container .swiper-slide .dt-swiper-content-image,
+.ndxstudio-listings-image-gallery-container .swiper-slide .dt-swiper-content > *
+{
+    margin-bottom: .75em;
+}
+
+.ndxstudio-listings-image-gallery-container .swiper-slide .dt-swiper-content-btn
+{
+    margin-top: .75em;
+    margin-bottom: 0;
+}
+
+.ndxstudio-listings-image-gallery-container .dt-swiper-button
+{
+    color: #ffffff;
+    background-image: none;
+}
+
+.ndxstudio-listings-image-gallery-container .dt-swiper-button > i
+{
+    width: 100%;
+
+    text-align: center;
+}
+
+.ndxstudio-listings-image-gallery-container .dt-swiper-button > i:before
+{
+    line-height: 0;
+
+    height: 0;
+}
+
+.ndxstudio-listings-image-gallery-container .dt-swiper-button > i,
+.ndxstudio-listings-image-gallery-container .dt-swiper-button > i:before
+{
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+
+    margin: auto;
+}
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-swiper-bullet-pagination,
+.ndxstudio-listings-image-gallery-container.swiper-horizontal > .swiper-scrollbar
+{
+    position: static;
+
+    margin: 0;
+
+    cursor: auto;
+    text-align: center;
+}
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-swiper-bullet-pagination.swiper-pagination-bullets .swiper-pagination-bullet
+{
+    width: 10px;
+    height: 10px;
+    margin: 0 4px;
+    padding: 0;
+
+    -webkit-border-radius: 50%;
+            border-radius: 50%;
+}
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-swiper-bullet-pagination.swiper-pagination-bullets .swiper-pagination-bullet-active
+{
+    width: 25px;
+
+    -webkit-border-radius: 1em;
+            border-radius: 1em;
+}
+
+.ndxstudio-listings-image-gallery-container .swiper-slide
+{
+    overflow: hidden;
+}
+
+.ndxstudio-listings-image-gallery-container .swiper-slide .ndxstudio-listings-image-gallery-title
+{
+    position: absolute;
+    z-index: 1;
+    right: 0;
+    bottom: -50%;
+    left: 0;
+
+    width: 100%;
+    padding: 10px 15px;
+
+    text-align: center;
+
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, .5);
+}
+
+.ndxstudio-listings-image-gallery-container .swiper-slide:hover .ndxstudio-listings-image-gallery-title
+{
+    bottom: 0;
+}
+
+.ndxstudio-listings-image-gallery-container[data-carouselverticaldirection='false'] .ndxstudio-listings-swiper-pagination-holder
+{
+    float: left;
+
+    width: 100%;
+    margin: 30px auto 0;
+}
+
+.ndxstudio-listings-swiper-pagination-holder:empty
+{
+    display: none;
+}
+
+.ndxstudio-listings-image-gallery-container .swiper-wrapper
+{
+    float: left;
+
+    width: 100%;
+    height: auto;
+}
+
+
+/* Vertical Direction Carousel Style */
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical[data-carouselpaginationtype='bullets'],
+.ndxstudio-listings-image-gallery-container.swiper-vertical[data-carouselpaginationtype='progressbar'],
+.ndxstudio-listings-image-gallery-container.swiper-vertical[data-carouselpaginationtype='scrollbar']
+{
+    padding: 0 30px 0 0;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical[data-carouselpaginationtype='fraction']
+{
+    padding: 0 70px 0 0;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .ndxstudio-swiper-bullet-pagination
+{
+    right: 0;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .ndxstudio-swiper-bullet-pagination
+{
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    right: 0;
+
+    margin: 0;
+
+    -webkit-transform: translateY(-50%);
+            transform: translateY(-50%);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .ndxstudio-swiper-bullet-pagination .swiper-pagination-bullet
+{
+    display: block;
+
+    width: 10px;
+    margin: 6px 0;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical
+{
+    position: relative;
+
+    float: left;
+    overflow: hidden;
+
+    width: 100%;
+    height: 500px;
+    padding: 0;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .swiper-wrapper
+{
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        flex-direction: column;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .ndxstudio-swiper-bullet-pagination.swiper-pagination-bullets .swiper-pagination-bullet-active
+{
+    height: 25px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .swiper-slide img
+{
+    width: 100%;
+    height: 100%;
+
+    -webkit-object-fit: cover;
+       -moz-object-fit: cover;
+        -ms-object-fit: cover;
+         -o-object-fit: cover;
+            object-fit: cover;
+    -webkit-object-position: center;
+       -moz-object-position: center;
+        -ms-object-position: center;
+         -o-object-position: center;
+            object-position: center;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .swiper-slide
+{
+    overflow: hidden;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .swiper-slide > img
+{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    -webkit-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+
+    -webkit-object-fit: cover;
+            object-fit: cover;
+}
+
+
+/* Fraction Pagination Style */
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-fraction-pagination
+{
+    text-align: center;
+}
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-fraction-pagination
+{
+    line-height: 30px;
+
+    display: table;
+
+    width: auto;
+    height: 30px;
+    margin: auto;
+    padding: 5px 15px;
+
+    color: #161111;
+    border-radius: 5px;
+}
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-fraction-pagination > *
+{
+    display: inline-block;
+
+    vertical-align: middle;
+}
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-fraction-pagination > span
+{
+    margin: 0 10px 0 0;
+}
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-fraction-pagination > span:last-child
+{
+    margin: 0 0 0 10px;
+}
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-fraction-pagination .ndxstudio-separator
+{
+    position: relative;
+
+    margin: auto;
+}
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-fraction-pagination .ndxstudio-separator:before
+{
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+
+    width: 1.5px;
+    height: 15px;
+    margin: auto;
+
+    content: '';
+    -webkit-transform: rotate(20deg);
+            transform: rotate(20deg);
+    -webkit-transform-origin: 50% 50%;
+       -moz-transform-origin: 100% 100%;
+        -ms-transform-origin: 100% 100%;
+         -o-transform-origin: 100% 100%;
+            transform-origin: 100% 100%;
+
+    background: #ffffff;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-fraction-pagination
+{
+    line-height: 32px;
+
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    right: 0;
+    bottom: auto;
+    left: auto;
+
+    width: 30px;
+    margin: 0;
+    padding: 2px 10px;
+
+    -webkit-transform: translateY(-50%);
+            transform: translateY(-50%);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-fraction-pagination .ndxstudio-separator:before
+{
+    width: 100%;
+    height: 1px;
+
+    -webkit-transform: none;
+            transform: none;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-fraction-pagination > span,
+.ndxstudio-listings-image-gallery-container.swiper-vertical .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-fraction-pagination .ndxstudio-separator,
+.ndxstudio-listings-image-gallery-container.swiper-vertical .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-fraction-pagination > span:last-child
+{
+    float: left;
+
+    width: 100%;
+    margin: 0;
+    padding: 0 5px;
+}
+
+
+/* Progress Bar Pagination Style */
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-progress-pagination
+{
+    position: absolute;
+    bottom: 0;
+
+    float: left;
+
+    width: 100%;
+    height: 8px;
+    margin: 0;
+
+    border-radius: 10px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-progress-pagination
+{
+    top: 0;
+    right: 0;
+
+    width: 8px;
+    height: 100%;
+    margin: 0;
+}
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-progress-pagination .swiper-pagination-progressbar-fill
+{
+    border-radius: 10px;
+}
+
+
+/* Scroll Bar Pagination Style */
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-scrollbar
+{
+    position: absolute;
+    bottom: 0;
+
+    float: left;
+
+    width: 100%;
+    height: 8px;
+    margin: 0;
+
+    border-radius: 10px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper-vertical .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-scrollbar
+{
+    top: 0;
+    right: 0;
+
+    width: 8px;
+    height: 100%;
+    margin: 0;
+}
+
+.ndxstudio-listings-image-gallery-container .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-scrollbar .swiper-pagination-progressbar-fill
+{
+    border-radius: 10px;
+}
+
+
+/* Thumbnail Pagination Style */
+
+.ndxstudio-listings-image-gallery-thumb-container.swiper
+{
+    position: relative;
+
+    float: left;
+    overflow: hidden;
+
+    width: 100%;
+    margin: 20px 0 0;
+}
+
+.ndxstudio-listings-image-gallery-thumb-container.swiper .ndxstudio-listings-image-gallery-thumb .swiper-slide:hover:after
+{
+    visibility: visible;
+
+    opacity: 1;
+}
+
+.ndxstudio-listings-image-gallery-thumb-container.swiper .ndxstudio-listings-image-gallery-thumb .swiper-slide:after
+{
+    border: 5px solid;
+}
+
+.ndxstudio-listings-image-gallery-thumb-container.swiper .ndxstudio-listings-image-gallery-thumb .swiper-slide:after
+{
+    box-shadow: none;
+}
+
+.ndxstudio-listings-image-gallery-holder.ndxstudio-listings-vertical-thumb
+{
+    flex-direction: row-reverse;
+}
+
+.ndxstudio-listings-image-gallery-holder.ndxstudio-listings-vertical-thumb
+{
+    display: flex;
+}
+
+.ndxstudio-listings-image-gallery-thumb-container.swiper.swiper-vertical
+{
+    width: 20%;
+    height: 500px;
+    margin: 0 20px 0 0;
+}
+
+.ndxstudio-listings-image-gallery-thumb-container.swiper.swiper-vertical .swiper-wrapper .swiper-slide > img
+{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    -webkit-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+
+    -webkit-object-fit: cover;
+            object-fit: cover;
+}
+
+
+/* Carousel Arrows Style*/
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination']
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']
+{
+    position: absolute;
+    z-index: 999;
+    top: 50%;
+
+    width: 85px;
+    max-width: 50%;
+    height: auto;
+
+    cursor: pointer;
+    -webkit-transform: translateY(-50%);
+    -webkit-transform: translateY(-50%);
+            transform: translateY(-50%);
+    text-indent: -9999px;
+
+    opacity: 0;
+    border: none;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+.ndxstudio-listings-item-wrapper:hover .ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-'],
+.ndxstudio-listings-image-gallery-container.swiper:hover div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']
+{
+    opacity: 1;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'] a[class*='ndxstudio-swiper-arrow-']
+{
+    top: calc(50% - 15px);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper .swiper-pagination-clickable + div[class*='ndxstudio-swiper-arrow-pagination'] a[class*='ndxstudio-swiper-arrow-']
+{
+    top: calc(50% - 32px);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:before
+{
+    position: absolute;
+    top: 50%;
+
+    display: block;
+
+    width: 22px;
+    height: 22px;
+    margin-top: -10px;
+
+    content: '';
+    -webkit-transition: all, .3s, cubic-bezier(.55, 0, .1, 1) 1s ease-in-out;
+       -moz-transition: all, .3s, cubic-bezier(.55, 0, .1, 1) 1s ease-in-out;
+        -ms-transition: all, .3s, cubic-bezier(.55, 0, .1, 1) 1s ease-in-out;
+         -o-transition: all, .3s, cubic-bezier(.55, 0, .1, 1) 1s ease-in-out;
+            transition: all, .3s, cubic-bezier(.55, 0, .1, 1) 1s ease-in-out;
+
+     -khtml-transition: all, .3s, cubic-bezier(.55, 0, .1, 1) 1s ease-in-out;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:after
+{
+    position: absolute;
+    top: 50%;
+
+    display: block;
+
+    width: 80px;
+    height: 2px;
+
+    content: '';
+    -webkit-transition: all, .4s .1s, cubic-bezier(.55, 0, .1, 1) 1s ease-in-out;
+       -moz-transition: all, .4s .1s, cubic-bezier(.55, 0, .1, 1) 1s ease-in-out;
+        -ms-transition: all, .4s .1s, cubic-bezier(.55, 0, .1, 1) 1s ease-in-out;
+         -o-transition: all, .4s .1s, cubic-bezier(.55, 0, .1, 1) 1s ease-in-out;
+            transition: all, .4s .1s, cubic-bezier(.55, 0, .1, 1) 1s ease-in-out;
+    pointer-events: none;
+
+    opacity: 0;
+
+     -khtml-transition: all, .4s .1s, cubic-bezier(.55, 0, .1, 1) 1s ease-in-out;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:first-child
+{
+    left: 0;
+
+    background: none;
+}
+
+.ndxstudio-listings-item-wrapper.type3 .ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:first-child {
+    left: 30px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:first-child:before
+{
+    left: 20px;
+
+    -webkit-transform: rotate(-45deg);
+       -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+         -o-transform: rotate(-45deg);
+            transform: rotate(-45deg);
+
+    border-top-width: 2px;
+    border-top-style: solid;
+    border-left-width: 2px;
+    border-left-style: solid;
+
+     -khtml-transform: rotate(-45deg);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:first-child:after
+{
+    left: 30px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:last-child
+{
+    right: 0;
+
+    background: none;
+}
+
+.ndxstudio-listings-item-wrapper.type3 .ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:last-child {
+    right: 30px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:last-child:before
+{
+    right: 20px;
+
+    -webkit-transform: rotate(-45deg);
+       -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+         -o-transform: rotate(-45deg);
+            transform: rotate(-45deg);
+
+    border-right-width: 2px;
+    border-right-style: solid;
+    border-bottom-width: 2px;
+    border-bottom-style: solid;
+
+     -khtml-transform: rotate(-45deg);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:last-child:after
+{
+    right: 30px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:first-child:hover:after,
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:last-child:hover:after
+{
+    width: 30px;
+
+    opacity: 1;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:first-child:hover:after
+{
+    left: 17px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:last-child:hover:after
+{
+    right: 17px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type1 > a[class*='ndxstudio-swiper-arrow']
+{
+    line-height: 40px;
+
+    left: 50%;
+
+    width: 40px;
+    height: 80px;
+
+    -webkit-transform: translateX(-50%);
+            transform: translateX(-50%);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type1 > a[class*='ndxstudio-swiper-arrow']:before
+{
+    left: 10px;
+
+    -webkit-transform: rotate(45deg);
+            transform: rotate(45deg);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type1 > a[class$='ndxstudio-swiper-arrow-prev']
+{
+    top: 0;
+    bottom: auto;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type1 > a[class$='ndxstudio-swiper-arrow-next']
+{
+    top: auto;
+    bottom: 0;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type1 > a[class*='ndxstudio-swiper-arrow']:after
+{
+    right: 0;
+    left: 0;
+
+    width: 0;
+    margin: auto;
+
+    -webkit-transform: rotate(90deg);
+       -moz-transform: rotate(90deg);
+            transform: rotate(90deg);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type1 > a[class*='ndxstudio-swiper-arrow']:after,
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type1 > a[class*='ndxstudio-swiper-arrow']:hover:after
+{
+    right: 0;
+    left: 2px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type1 > a[class*='ndxstudio-swiper-arrow']:hover:after
+{
+    width: 38px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:hover:first-child:after
+{
+    bottom: 30px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:first-child:after
+{
+    bottom: -30px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:hover:last-child:after
+{
+    top: 36px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:last-child:after
+{
+    top: -30px;
+}
+
+
+/* Arrow Type 2 */
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class*='ndxstudio-swiper-arrow']
+{
+    font-size: 0;
+    line-height: 80px;
+
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+
+    visibility: hidden;
+
+    width: 55px;
+    height: 80px;
+
+    -webkit-transform: translateY(-50%);
+       -moz-transform: translateY(-50%);
+        -ms-transform: translateY(-50%);
+         -o-transform: translateY(-50%);
+            transform: translateY(-50%);
+    text-align: center;
+
+    opacity: 0;
+    border: none;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class*='ndxstudio-swiper-arrow']:hover
+{
+    width: 65px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type2 a[class*='ndxstudio-swiper-arrow-']
+{
+    top: calc(50% - 15px);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper .swiper-pagination-clickable + div[class*='ndxstudio-swiper-arrow-pagination'].type2 a[class*='ndxstudio-swiper-arrow-']
+{
+    top: calc(50% - 32px);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class*='ndxstudio-swiper-arrow']
+{
+    color: #ffffff;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class$='ndxstudio-swiper-arrow-prev']
+{
+    left: 0;
+
+    margin-left: -40px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class$='ndxstudio-swiper-arrow-next']
+{
+    right: 0;
+
+    margin-right: -40px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper:hover div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class*='ndxstudio-swiper-arrow']
+{
+    visibility: visible;
+
+    opacity: 1;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper:hover div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class$='ndxstudio-swiper-arrow-prev']
+{
+    margin-left: 0;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper:hover div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class$='ndxstudio-swiper-arrow-next']
+{
+    margin-right: 0;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class*='ndxstudio-swiper-arrow']:before
+{
+    font-family: 'IcoMoon-Ultimate' !important;
+    font-size: 24px;
+    line-height: inherit;
+
+    display: block;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class$='ndxstudio-swiper-arrow-prev']:before
+{
+    content: '\edc6';
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class$='ndxstudio-swiper-arrow-next']:before
+{
+    content: '\edbe';
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class*='ndxstudio-swiper-arrow']
+{
+    line-height: 60px;
+
+    left: 50%;
+
+    width: 80px;
+    height: 60px;
+
+    -webkit-transform: translateX(-50%) rotate(90deg);
+            transform: translateX(-50%) rotate(90deg);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class*='ndxstudio-swiper-arrow']:before
+{
+    left: 35px;
+
+    -webkit-transform: rotate(-45deg);
+            transform: rotate(-45deg);
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class*='ndxstudio-swiper-arrow-next']:before
+{
+    left: 22px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class*='ndxstudio-swiper-arrow-prev']:hover:after
+{
+    left: 32px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class*='ndxstudio-swiper-arrow-next']:hover:after
+{
+    right: 32px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class$='ndxstudio-swiper-arrow-prev']
+{
+    top: 0;
+
+    margin: -40px 0 0;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical div[class*='ndxstudio-swiper-arrow-pagination'].type2 > a[class$='ndxstudio-swiper-arrow-next']
+{
+    top: auto;
+    bottom: 0;
+
+    margin: 0 0 -40px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical[data-carouselscrollbar='true'] div[class*='ndxstudio-swiper-arrow-pagination']:not(.type2) > a[class*='ndxstudio-swiper-arrow'],
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical[data-carouselbulletpagination='true'] div[class*='ndxstudio-swiper-arrow-pagination']:not(.type2) > a[class*='ndxstudio-swiper-arrow']
+{
+    margin-top: -15px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical[data-carouselbulletpagination='true'][data-carouselscrollbar='true'] div[class*='ndxstudio-swiper-arrow-pagination']:not(.type2) > a[class*='ndxstudio-swiper-arrow']
+{
+    margin-top: -30px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical[data-carouselscrollbar='true'] div[class*='ndxstudio-swiper-arrow-pagination']:not(.type2) > a[class*='ndxstudio-swiper-arrow'],
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical[data-carouselbulletpagination='true'] div[class*='ndxstudio-swiper-arrow-pagination']:not(.type2) > a[class*='ndxstudio-swiper-arrow']
+{
+    margin-left: -15px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical[data-carouselbulletpagination='true'][data-carouselscrollbar='true'] div[class*='ndxstudio-swiper-arrow-pagination']:not(.type2) > a[class*='ndxstudio-swiper-arrow']
+{
+    margin-left: -30px;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical:hover div[class*='ndxstudio-swiper-arrow-pagination'] > a[class$='ndxstudio-swiper-arrow-prev'],
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical[data-carouselbulletpagination='true']:hover div[class*='ndxstudio-swiper-arrow-pagination']:not(.type2) > a[class*='ndxstudio-swiper-arrow']
+{
+    margin-top: 0;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper.swiper-vertical:hover div[class*='ndxstudio-swiper-arrow-pagination'] > a[class$='ndxstudio-swiper-arrow-next']
+{
+    margin-bottom: 0;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:last-child:before,
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:first-child:before
+{
+    border-color: #000000;
+}
+
+.ndxstudio-listings-item-wrapper.type1 .ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:last-child:before,
+.ndxstudio-listings-item-wrapper.type1 .ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:first-child:before
+{
+    border-color: #ffffff;
+}
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:after
+{
+    background-color: #000000;
+}
+
+.ndxstudio-listings-item-wrapper.type1 .ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type1 a[class*='ndxstudio-swiper-arrow-']:after
+{
+    background-color: #ffffff;
+}
+
+/* Arrow Type 3 */
+
+.ndxstudio-listings-image-gallery-container.swiper div[class*='ndxstudio-swiper-arrow-pagination'].type3 {
+    position: absolute;
+    background-color: #ffffff;
+    width: 120px;
+    height: 80px;
+    bottom: 0;
+    right: 0;
+    z-index: 1;
+    flex-direction: column;
+    padding: 0 12px;
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3 a.ndxstudio-swiper-arrow-prev {
+    text-align: left; padding-left: 15px;
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3 a.ndxstudio-swiper-arrow-next {
+    text-align: right; padding-right: 15px;
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3 a[class*="ndxstudio-swiper-arrow-"]::after {
+    height: 1px; width: 100%; max-width: 120px; background-color: var(--ndxstudioPrimaryColor); opacity: 0;
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3 a.ndxstudio-swiper-arrow-prev::after {
+    right: 50%; bottom: -1px; top: auto; left: auto; width: 0; margin-left: auto;
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3 a.ndxstudio-swiper-arrow-next::after {
+    left: 50%; bottom: auto; top: 0; right: 0; width: 0;
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3 a.ndxstudio-swiper-arrow-prev:hover::after {
+    width: 45px; opacity: 1;
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3 a.ndxstudio-swiper-arrow-next:hover::after {
+    width: 45px; opacity: 1;
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3::before {
+    content: ""; height: 1px; left: 10px; right: 10px; position: absolute; top: 50%; background-color: var(--ndxstudioBorderColor); margin: 0 auto;
+    -webkit-transition: var(--ndxstudioAltTransition); transition: var(--ndxstudioAltTransition);
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3:hover::before {
+    left: 15px; right: 15px;
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3 a[class*="ndxstudio-swiper-arrow-"] {
+    position: relative; text-indent: 0; font-size: 14px; top: 0; -webkit-transform: translate(0); transform: translate(0);
+    width: 100%; height: 100%; margin: 0;
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3 a[class*="ndxstudio-swiper-arrow-"]:first-child:before {
+    left: 0; border-left: 1px solid #000000; border-top: 1px solid #000000;
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3 a[class*="ndxstudio-swiper-arrow-"]:last-child:before {
+    right: 0; border-right: 1px solid #000000; border-bottom: 1px solid #000000;
+}
+
+.ndxstudio-listings-swiper-pagination-holder div[class*='ndxstudio-swiper-arrow-pagination'].type3 a[class*="ndxstudio-swiper-arrow-"]:before {
+    height: 10px; width: 10px; margin-top: -6px;
+}
+
+/* with space */
+
+.ndxstudio-listings-image-gallery-list-holder.with-space .ndxstudio-listings-image-gallery-list {
+    display: grid;
+    gap: 20px;
+}

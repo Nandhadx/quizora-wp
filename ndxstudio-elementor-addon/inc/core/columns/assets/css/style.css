@@ -1,0 +1,61 @@
+
+.ndxstudio-sticky-css > .ndxstudio-sticky-inner-wrapper { padding: 0px; }
+
+/** Sticky Column Style */
+@media only screen and (min-width: 1541px) {
+    .ndxstudio-sticky-css.ndxstudio-css-sticky-desktop > .ndxstudio-sticky-inner-wrapper { position: -webkit-sticky; position: sticky; 
+        top: clamp(1.25rem, 0.8173rem + 1.9231vw, 3.125rem); /* 20px - 50px */ height: fit-content; flex-grow: unset; }
+
+    body:has(> .wrapper #header-wrapper .sticky-header-active) .ndxstudio-sticky-css.ndxstudio-css-sticky-desktop > .ndxstudio-sticky-inner-wrapper {
+        top: calc(clamp(1.25rem, 0.8173rem + 1.9231vw, 3.125rem) + var(--sticky-header-height)); /* 20px / 50px + sticky header height */ }
+}
+
+
+/** Laptop / Notebook */
+@media only screen and (min-width: 1281px) and (max-width: 1540px) {
+    .ndxstudio-sticky-css.ndxstudio-css-sticky-laptop > .ndxstudio-sticky-inner-wrapper { position: -webkit-sticky; position: sticky; 
+        top: clamp(1.25rem, 0.8173rem + 1.9231vw, 3.125rem); /* 20px - 50px */ height: fit-content; flex-grow: unset; }
+
+    body:has(> .wrapper #header-wrapper .sticky-header-active) .ndxstudio-sticky-css.ndxstudio-css-sticky-laptop > .ndxstudio-sticky-inner-wrapper {
+        top: calc(clamp(1.25rem, 0.8173rem + 1.9231vw, 3.125rem) + var(--sticky-header-height)); /* 20px / 50px + sticky header height */ }
+}
+
+
+/** Tablet (Landscape) */
+@media only screen and (min-width: 1025px) and (max-width: 1280px) { 
+    .ndxstudio-sticky-css.ndxstudio-css-sticky-tablet_extra > .ndxstudio-sticky-inner-wrapper { position: -webkit-sticky; position: sticky; 
+        top: clamp(1.25rem, 0.8173rem + 1.9231vw, 3.125rem); /* 20px - 50px */ height: fit-content; flex-grow: unset; }
+
+    body:has(> .wrapper #header-wrapper .sticky-header-active) .ndxstudio-sticky-css.ndxstudio-css-sticky-tablet_extra > .ndxstudio-sticky-inner-wrapper {
+        top: calc(clamp(1.25rem, 0.8173rem + 1.9231vw, 3.125rem) + var(--sticky-header-height)); /* 20px / 50px + sticky header height */ }
+} 
+
+
+/** Tablet (Portrait) */
+@media only screen and (min-width: 768px) and (max-width: 1024px) { 
+    .ndxstudio-sticky-css.ndxstudio-css-sticky-tablet > .ndxstudio-sticky-inner-wrapper { position: -webkit-sticky; position: sticky; 
+        top: clamp(1.25rem, 0.8173rem + 1.9231vw, 3.125rem); /* 20px - 50px */ height: fit-content; flex-grow: unset; }
+
+    body:has(> .wrapper #header-wrapper .sticky-header-active) .ndxstudio-sticky-css.ndxstudio-css-sticky-tablet > .ndxstudio-sticky-inner-wrapper {
+        top: calc(clamp(1.25rem, 0.8173rem + 1.9231vw, 3.125rem) + var(--sticky-header-height)); /* 20px / 50px + sticky header height */ }
+}
+
+
+/** Mobile (Landscape) */
+@media only screen and (min-width: 480px) and (max-width: 767px) { 
+    .ndxstudio-sticky-css.ndxstudio-css-sticky-mobile_extra > .ndxstudio-sticky-inner-wrapper { position: -webkit-sticky; position: sticky; 
+        top: clamp(1.25rem, 0.8173rem + 1.9231vw, 3.125rem); /* 20px - 50px */ height: fit-content; flex-grow: unset; }
+
+    body:has(> .wrapper #header-wrapper .sticky-header-active) .ndxstudio-sticky-css.ndxstudio-css-sticky-mobile_extra > .ndxstudio-sticky-inner-wrapper {
+        top: calc(clamp(1.25rem, 0.8173rem + 1.9231vw, 3.125rem) + var(--sticky-header-height)); /* 20px / 50px + sticky header height */ }
+}
+
+
+/** Mobile (Portrait) */
+@media only screen and (max-width: 479px) { 
+    .ndxstudio-sticky-css.ndxstudio-css-sticky-mobile > .ndxstudio-sticky-inner-wrapper { position: -webkit-sticky; position: sticky; 
+        top: clamp(1.25rem, 0.8173rem + 1.9231vw, 3.125rem); /* 20px - 50px */ height: fit-content; flex-grow: unset; }
+
+    body:has(> .wrapper #header-wrapper .sticky-header-active) .ndxstudio-sticky-css.ndxstudio-css-sticky-mobile > .ndxstudio-sticky-inner-wrapper {
+        top: calc(clamp(1.25rem, 0.8173rem + 1.9231vw, 3.125rem) + var(--sticky-header-height)); /* 20px / 50px + sticky header height */ }
+}

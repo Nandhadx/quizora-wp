@@ -1,0 +1,11 @@
+
+.ndxstudio-widget-advanced-button {
+    background-image: linear-gradient(-45deg, var(--ndxstudioPrimaryColor) 1%, var(--ndxstudioSecondaryColor) 99%);
+    transition: var(--ndxstudioBaseTransition);
+    width: fit-content;
+    padding: 0.5rem 1.5rem;
+}
+
+.ndxstudio-widget-advanced-button:hover a{
+    color: aliceblue;
+}

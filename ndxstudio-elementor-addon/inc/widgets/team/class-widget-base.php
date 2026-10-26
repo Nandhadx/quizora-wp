@@ -1,0 +1,603 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
+class Ndxstudio_Widget_Base_Team {
+
+	private static $_instance = null;
+
+	private $cc_repeater_contents;
+	private $cc_content_position;
+	private $cc_layout;
+	private $cc_style;
+
+	public static function instance() {
+		if ( is_null( self::$_instance ) ) {
+			self::$_instance = new self();
+		}
+
+		return self::$_instance;
+	}
+
+	function __construct() {
+
+		// Options
+			$options_group = array( 'default' );
+			$options['default'] = array(
+				'image'        => esc_html__( 'Image', 'ndxstudio-elementor-addon'),
+				'title'        => esc_html__( 'Name', 'ndxstudio-elementor-addon'),
+				'sub_title'    => esc_html__( 'Role', 'ndxstudio-elementor-addon'),
+				'description'  => esc_html__( 'Description', 'ndxstudio-elementor-addon'),
+				'social_icons' => esc_html__( 'Social Icons', 'ndxstudio-elementor-addon')
+			);
+
+		// Group 1 content positions
+			$group1_content_position_elements = array(
+				'image'           => esc_html__( 'Image', 'ndxstudio-elementor-addon'),
+				'title'           => esc_html__( 'Name', 'ndxstudio-elementor-addon'),
+				'sub_title'       => esc_html__( 'Role', 'ndxstudio-elementor-addon')
+			);
+			$group1_content_positions = ndxstudio_elementor_format_repeater_values($group1_content_position_elements);
+
+		// Group 2 content positions
+			$group2_content_position_elements = array(
+				'description' => esc_html__( 'Description', 'ndxstudio-elementor-addon'),
+				'social_icons' => esc_html__( 'Social Icons', 'ndxstudio-elementor-addon'),
+				'button'          => esc_html__( 'Button', 'ndxstudio-elementor-addon')
+			);
+			$group2_content_positions = ndxstudio_elementor_format_repeater_values($group2_content_position_elements);
+
+		// Content position elements
+			$other_content_position_elements = array(
+				'title_sub_title' => esc_html__( 'Name and Role', 'ndxstudio-elementor-addon')
+			);
+			$content_position_elements = array_merge($other_content_position_elements, $group1_content_position_elements, $group2_content_position_elements);
+
+		// Module defaults
+            $option_defaults = array(
+                array(
+                    'item_type' => 'default',
+                    'media_image' => array (
+                        'url' => \Elementor\Utils::get_placeholder_image_src(),
+                    ),
+                    'media_image_size' => 'thumbnail',
+                    'item_title' => esc_html__( 'Ut accumsan mass', 'ndxstudio-elementor-addon' ),
+                    'item_sub_title' => esc_html__( 'Accumsan mass', 'ndxstudio-elementor-addon' ),
+                    'item_description' => esc_html__( 'Donec sit amet turpis tincidunt eros, nam porttitor massa leo porta maecenas reque.', 'ndxstudio-elementor-addon' ),
+                    'facebook_link' => array (
+                        'url' => '#'
+                    ),
+                    'twitter_link' => array (
+                        'url' => '#'
+                    ),
+                    'instagram_link' => array (
+                        'url' => '#'
+                    ),
+                    'linkedin_link' => array (
+                        'url' => '#'
+                    )
+                ),
+                array(
+                    'item_type' => 'default',
+                    'media_image' => array (
+                        'url' => \Elementor\Utils::get_placeholder_image_src(),
+                    ),
+                    'media_image_size' => 'thumbnail',
+                    'item_title' => esc_html__( 'Pellentesque ornare', 'ndxstudio-elementor-addon' ),
+                    'item_sub_title' => esc_html__( 'Tesque ornare', 'ndxstudio-elementor-addon' ),
+                    'item_description' => esc_html__( 'Donec sit amet turpis tincidunt eros, nam porttitor massa leo porta maecenas reque.', 'ndxstudio-elementor-addon' ),
+                    'facebook_link' => array (
+                        'url' => '#'
+                    ),
+                    'twitter_link' => array (
+                        'url' => '#'
+                    ),
+                    'instagram_link' => array (
+                        'url' => '#'
+                    ),
+                    'linkedin_link' => array (
+                        'url' => '#'
+                    )
+                    ),
+                array(
+                    'item_type' => 'default',
+                    'media_image' => array (
+                        'url' => \Elementor\Utils::get_placeholder_image_src(),
+                    ),
+                    'media_image_size' => 'thumbnail',
+                    'item_title' => esc_html__( 'Pellentesque ornare', 'ndxstudio-elementor-addon' ),
+                    'item_sub_title' => esc_html__( 'Tesque ornare', 'ndxstudio-elementor-addon' ),
+                    'item_description' => esc_html__( 'Donec sit amet turpis tincidunt eros, nam porttitor massa leo porta maecenas reque.', 'ndxstudio-elementor-addon' ),
+                    'facebook_link' => array (
+                        'url' => '#'
+                    ),
+                    'twitter_link' => array (
+                        'url' => '#'
+                    ),
+                    'instagram_link' => array (
+                        'url' => '#'
+                    ),
+                    'linkedin_link' => array (
+                        'url' => '#'
+                    )
+                )
+            );
+
+		// Module Details
+			$module_details = array(
+				'content_positions'    => array ( 'group1', 'group1_element_group', 'group2', 'group2_element_group', 'title_subtitle_position'),
+				'group1_title'         => esc_html__( 'Image Group', 'ndxstudio-elementor-addon'),
+				'group2_title'         => esc_html__( 'Content Group', 'ndxstudio-elementor-addon'),
+				'group_cp_label'       => esc_html__( 'Content Positions', 'ndxstudio-elementor-addon'),
+				'group_eg_cp_label'    => esc_html__( 'Element Group - Content Positions', 'ndxstudio-elementor-addon'),
+				'jsSlug'               => 'ndxstudioRepeaterTeamContent',
+				'title'                => esc_html__( 'Team Items', 'ndxstudio-elementor-addon' ),
+				'description'          => ''
+			);
+
+		// Initialize depandant class
+			$this->cc_repeater_contents = new Ndxstudio_Common_Controls_Repeater_Contents($options_group, $options, $option_defaults, $module_details);
+			$this->cc_layout = new Ndxstudio_Common_Controls_Layout('both');
+			$this->cc_style = new Ndxstudio_Common_Controls_Style();
+
+	}
+
+	public function name() {
+		return 'ndxstudio-team';
+	}
+
+	public function title() {
+		return esc_html__( 'Team', 'ndxstudio-elementor-addon' );
+	}
+
+	public function icon() {
+		return 'ndxstudio-widget-icon';
+	}
+
+	public function init_styles() {
+		return array_merge(
+			$this->cc_layout->init_styles(),
+			$this->cc_repeater_contents->init_styles(),
+			array (
+				$this->name() =>  NDXSTUDIO_ELEMENTOR_ADDON_DIR_URL.'inc/widgets/team/assets/css/style.css'
+			)
+		);
+	}
+
+	public function init_inline_styles() {
+		if(!\Elementor\Plugin::$instance->preview->is_preview_mode()) {
+			return array (
+				$this->name() => $this->cc_layout->get_column_css()
+			);
+		}
+		return array ();
+	}
+
+	public function init_scripts() {
+		return array_merge(
+			$this->cc_layout->init_scripts(),
+			array ()
+		);
+	}
+
+	public function create_elementor_controls($elementor_object) {
+
+		$this->cc_repeater_contents->get_controls($elementor_object);
+		$this->cc_layout->get_controls($elementor_object);
+
+		$elementor_object->start_controls_section( 'ndxstudio_section_settings', array(
+			'label' => esc_html__( 'Settings', 'ndxstudio-elementor-addon'),
+		));
+
+			$elementor_object->add_control( 'template', array(
+				'label'   => esc_html__( 'Template', 'ndxstudio-elementor-addon' ),
+				'type'    => \Elementor\Controls_Manager::SELECT2,
+				'default' => 'default',
+				'options' => array(
+					'default'  => esc_html__( 'Default', 'ndxstudio-elementor-addon' ),
+					'standard' => esc_html__( 'Standard', 'ndxstudio-elementor-addon' )
+				)
+			) );
+
+		$elementor_object->end_controls_section();
+
+		// Item
+		$this->cc_style->get_style_controls($elementor_object, array (
+			'slug' => 'item',
+			'title' => esc_html__( 'Item', 'ndxstudio-elementor-addon' ),
+			'styles' => array (
+				'alignment' => array (
+					'field_type' => 'alignment',
+                    'control_type' => 'responsive',
+                    'default' => 'center',
+					'selector' => array (
+						'{{WRAPPER}} .ndxstudio-content-item' => 'text-align: {{VALUE}}; justify-content: {{VALUE}};'
+					),
+					'condition' => array ()
+				),
+				'margin' => array (
+					'field_type' => 'margin',
+					'selector' => array (
+                        '{{WRAPPER}} .ndxstudio-content-item' => 'margin: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+                    ),
+					'condition' => array ()
+				),
+				'padding' => array (
+					'field_type' => 'padding',
+					'selector' => array (
+						'{{WRAPPER}} .ndxstudio-content-item' => 'padding: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+					),
+					'condition' => array ()
+				),
+				'tabs' => array (
+					'field_type' => 'tabs',
+					'tab_items' => array (
+						'normal' => array (
+							'title' => esc_html__( 'Normal', 'ndxstudio-elementor-addon' ),
+							'styles' => array (
+								'background' => array (
+									'field_type' => 'background',
+									'selector' => '{{WRAPPER}} .ndxstudio-content-item',
+									'condition' => array ()
+								),
+								'background_overlay' => array (
+									'field_type' => 'background_overlay',
+									'selector' => '{{WRAPPER}} .ndxstudio-content-item',
+									'condition' => array ()
+								),
+								'border' => array (
+									'field_type' => 'border',
+									'selector' => '{{WRAPPER}} .ndxstudio-content-item',
+									'condition' => array ()
+								),
+								'border_radius' => array (
+									'field_type' => 'border_radius',
+									'selector' => array (
+										'{{WRAPPER}} .ndxstudio-content-item' => 'border-radius: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+									),
+									'condition' => array ()
+								),
+								'box_shadow' => array (
+									'field_type' => 'box_shadow',
+									'selector' => '{{WRAPPER}} .ndxstudio-content-item',
+									'condition' => array ()
+								)
+							)
+						),
+						'hover' => array (
+							'title' => esc_html__( 'Hover', 'ndxstudio-elementor-addon' ),
+							'styles' => array (
+								'background' => array (
+									'field_type' => 'background',
+									'selector' => '{{WRAPPER}} .ndxstudio-content-item:hover',
+									'condition' => array ()
+								),
+								'background_overlay' => array (
+									'field_type' => 'background_overlay',
+									'selector' => '{{WRAPPER}} .ndxstudio-content-item:hover',
+									'condition' => array ()
+								),
+								'border' => array (
+									'field_type' => 'border',
+									'selector' => '{{WRAPPER}} .ndxstudio-content-item:hover',
+									'condition' => array ()
+								),
+								'border_radius' => array (
+									'field_type' => 'border_radius',
+									'selector' => array (
+										'{{WRAPPER}} .ndxstudio-content-item:hover' => 'border-radius: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+									),
+									'condition' => array ()
+								),
+								'box_shadow' => array (
+									'field_type' => 'box_shadow',
+									'selector' => '{{WRAPPER}} .ndxstudio-content-item:hover',
+									'condition' => array ()
+								)
+							)
+						)
+					)
+				)
+			)
+		));
+
+		// Name
+		$this->cc_style->get_style_controls($elementor_object, array (
+			'slug' => 'name',
+			'title' => esc_html__( 'Name', 'ndxstudio-elementor-addon' ),
+			'styles' => array (
+				'typography' => array (
+					'field_type' => 'typography',
+					'selector' => '{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-title .ndxstudio-content-text',
+					'condition' => array ()
+				),
+				'margin' => array (
+					'field_type' => 'margin',
+					'selector' => array (
+                        '{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-title' => 'margin: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+                    ),
+					'condition' => array ()
+				),
+				'color' => array (
+					'field_type' => 'color',
+					'selector' => array (
+						'{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-title .ndxstudio-content-text' => 'color: {{VALUE}};'
+					),
+					'condition' => array ()
+				),
+			)
+		));
+
+		// Role
+		$this->cc_style->get_style_controls($elementor_object, array (
+			'slug' => 'role',
+			'title' => esc_html__( 'Role', 'ndxstudio-elementor-addon' ),
+			'styles' => array (
+				'typography' => array (
+					'field_type' => 'typography',
+					'selector' => '{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-subtitle',
+					'condition' => array ()
+				),
+				'margin' => array (
+					'field_type' => 'margin',
+					'selector' => array (
+                        '{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-subtitle' => 'margin: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+                    ),
+					'condition' => array ()
+				),
+				'color' => array (
+					'field_type' => 'color',
+					'selector' => array (
+						'{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-subtitle' => 'color: {{VALUE}};'
+					),
+					'condition' => array ()
+				),
+			)
+		));
+
+		// Image
+		$this->cc_style->get_style_controls($elementor_object, array (
+			'slug' => 'image',
+			'title' => esc_html__( 'Image', 'ndxstudio-elementor-addon' ),
+			'styles' => array (
+				'alignment' => array (
+					'field_type' => 'alignment',
+					'selector' => array (
+						'{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-image-wrapper, 
+						{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image' => 'text-align: {{VALUE}}; justify-content: {{VALUE}}; justify-items: {{VALUE}};'
+					),
+					'condition' => array ()
+				),
+				'width' => array (
+					'field_type' => 'width',
+					'selector' => array (
+                        '{{WRAPPER}} .ndxstudio-content-item-holder .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > span, 
+						 {{WRAPPER}} .ndxstudio-content-item-holder .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > a' => 'width: {{SIZE}}{{UNIT}};',
+                    ),
+					'condition' => array ()
+				),
+				'height' => array (
+					'field_type' => 'height',
+					'selector' => array (
+                        '{{WRAPPER}} .ndxstudio-content-item-holder .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > span, 
+						 {{WRAPPER}} .ndxstudio-content-item-holder .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > a' => 'height: {{SIZE}}{{UNIT}};',
+                    ),
+					'condition' => array ()
+				),
+				'margin' => array (
+					'field_type' => 'margin',
+					'selector' => array (
+                        '{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-image-wrapper' => 'margin: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+                    ),
+					'condition' => array ()
+				),
+				'padding' => array (
+					'field_type' => 'padding',
+					'selector' => array (
+						'{{WRAPPER}} .ndxstudio-content-item-holder .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > span, 
+						 {{WRAPPER}} .ndxstudio-content-item-holder .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > a' => 'padding: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+					),
+					'condition' => array ()
+				),
+				'border' => array (
+					'field_type' => 'border',
+					'selector' => '{{WRAPPER}} .ndxstudio-content-item-holder .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > span, 
+								   {{WRAPPER}} .ndxstudio-content-item-holder .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > a',
+					'condition' => array ()
+				),
+				'border_radius' => array (
+					'field_type' => 'border_radius',
+					'selector' => array (
+						'{{WRAPPER}} .ndxstudio-content-item-holder .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > span, 
+						 {{WRAPPER}} .ndxstudio-content-item-holder .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > a' => 'border-radius: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+					),
+					'condition' => array ()
+				),
+				'box_shadow' => array (
+					'field_type' => 'box_shadow',
+					'selector' => '{{WRAPPER}} .ndxstudio-content-item-holder .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > span, 
+								   {{WRAPPER}} .ndxstudio-content-item-holder .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > a',
+					'condition' => array ()
+				)
+			)
+		));
+
+		// Description
+		$this->cc_style->get_style_controls($elementor_object, array (
+			'slug' => 'description',
+			'title' => esc_html__( 'Description', 'ndxstudio-elementor-addon' ),
+			'styles' => array (
+				'typography' => array (
+					'field_type' => 'typography',
+					'selector' => '{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-description',
+					'condition' => array ()
+				),
+				'margin' => array (
+					'field_type' => 'margin',
+					'selector' => array (
+                        '{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-description' => 'margin: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+                    ),
+					'condition' => array ()
+				),
+				'padding' => array (
+					'field_type' => 'padding',
+					'selector' => array (
+						'{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-description' => 'padding: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+					),
+					'condition' => array ()
+				),
+				'color' => array (
+					'field_type' => 'color',
+					'selector' => array (
+						'{{WRAPPER}} .ndxstudio-content-item .ndxstudio-content-description' => 'color: {{VALUE}};'
+					),
+					'condition' => array ()
+				)
+			)
+		));
+
+		// Social Icons
+		$this->cc_style->get_style_controls($elementor_object, array (
+			'slug' => 'socialicons',
+			'title' => esc_html__( 'Social Icons', 'ndxstudio-elementor-addon' ),
+			'styles' => array (
+				'margin' => array (
+					'field_type' => 'margin',
+					'selector' => array (
+                        '{{WRAPPER}} .ndxstudio-content-item .ndxstudio-social-icons-container' => 'margin: {{TOP}}{{UNIT}} {{RIGHT}}{{UNIT}} {{BOTTOM}}{{UNIT}} {{LEFT}}{{UNIT}};',
+                    ),
+					'condition' => array ()
+				),
+				'font_size' => array (
+					'field_type' => 'font_size',
+					'selector' => array (
+						'{{WRAPPER}} .ndxstudio-content-item .ndxstudio-social-icons-list li a' => 'font-size: {{SIZE}}{{UNIT}};'
+					)
+				),
+				'gap' => array(
+					'field_type' => 'gap',
+					'label'      => esc_html__( 'Icon Gap', 'ndxstudio-elementor-addon' ),
+					'responsive' => true,
+					'range' => array(
+						'px' => array(
+							'min' => 0,
+							'max' => 100,
+						),
+					),
+					'selector' => array(
+						'{{WRAPPER}} .ndxstudio-content-item .ndxstudio-social-icons-list' => 'gap: {{SIZE}}{{UNIT}};',
+					),
+				),
+				'tabs' => array (
+					'field_type' => 'tabs',
+					'tab_items' => array (
+						'normal' => array (
+							'title' => esc_html__( 'Normal', 'ndxstudio-elementor-addon' ),
+							'styles' => array (
+								'color' => array (
+									'field_type' => 'color',
+									'selector' => array (
+										'{{WRAPPER}} .ndxstudio-content-item .ndxstudio-social-icons-list li a' => 'color: {{VALUE}};'
+									),
+									'condition' => array ()
+								),
+							)
+						),
+						'hover' => array (
+							'title' => esc_html__( 'Hover', 'ndxstudio-elementor-addon' ),
+							'styles' => array (
+								'color' => array (
+									'field_type' => 'color',
+									'selector' => array (
+										'{{WRAPPER}} .ndxstudio-content-item:hover .ndxstudio-social-icons-list li:hover a, 
+										 {{WRAPPER}} .ndxstudio-content-item:hover .ndxstudio-social-icons-list li a:hover' => 'color: {{VALUE}};'
+									),
+									'condition' => array ()
+								),
+							)
+						)
+					)
+				)
+			)
+		));
+
+		// Arrow
+		$this->cc_layout->get_carousel_style_controls($elementor_object, array ('layout' => 'carousel'));
+
+	}
+
+	public function render_html($widget_object, $settings) {
+
+		if($widget_object->widget_type != 'elementor') {
+			return;
+		}
+
+		$output = '';
+
+		if( count( $settings['item_contents'] ) > 0 ):
+
+			$classes = array ();
+			array_push($classes, 'ndxstudio-rc-template-'.$settings['template']);
+
+			$settings['module_id'] = $widget_object->get_id();
+			$settings['module_class'] = 'team';
+			$settings['classes'] = $classes;
+			$this->cc_layout->set_settings($settings);
+			$settings['module_layout_class'] = $this->cc_layout->get_item_class();
+
+			$output .= $this->cc_layout->get_wrapper_start();
+				if($settings['template'] == 'default') {
+
+					$group1_content_position_elements = array(
+						'image' => esc_html__( 'Image', 'ndxstudio-elementor-addon'),
+						'social_icons'    => esc_html__( 'Social Icons', 'ndxstudio-elementor-addon')
+					);
+					$group2_content_position_elements = array(
+						'title' 		  => esc_html__( 'Name', 'ndxstudio-elementor-addon'),
+						'sub_title' 	  => esc_html__( 'Role', 'ndxstudio-elementor-addon')
+					);
+
+					$settings['group1_content_positions'] = ndxstudio_elementor_format_repeater_values($group1_content_position_elements);
+					$settings['group2_content_positions'] = ndxstudio_elementor_format_repeater_values($group2_content_position_elements);
+
+					$output .= $this->cc_repeater_contents->render_html($widget_object, $settings);
+
+				} else if($settings['template'] == 'standard') {
+
+					$group1_content_position_elements = array(
+						'image' => esc_html__( 'Image', 'ndxstudio-elementor-addon'),
+						'title' 		  => esc_html__( 'Name', 'ndxstudio-elementor-addon'),
+						'sub_title' 	  => esc_html__( 'Role', 'ndxstudio-elementor-addon')
+					);
+					$group2_content_position_elements = array(
+						'description'     => esc_html__( 'Description', 'ndxstudio-elementor-addon'),
+						'social_icons'    => esc_html__( 'Social Icons', 'ndxstudio-elementor-addon')
+					);
+
+					$settings['group1_content_positions'] = ndxstudio_elementor_format_repeater_values($group1_content_position_elements);
+					$settings['group2_content_positions'] = ndxstudio_elementor_format_repeater_values($group2_content_position_elements);
+
+					$output .= $this->cc_repeater_contents->render_html($widget_object, $settings);
+
+				}
+				$output .= $this->cc_layout->get_column_edit_mode_css();
+			$output .= $this->cc_layout->get_wrapper_end();
+
+		else:
+			$output .= '<div class="ndxstudio-team-container no-records">';
+				$output .= esc_html__('No records found!', 'ndxstudio-elementor-addon');
+			$output .= '</div>';
+		endif;
+
+		return $output;
+
+	}
+
+}
+
+if( !function_exists( 'ndxstudio_widget_base_team' ) ) {
+    function ndxstudio_widget_base_team() {
+        return Ndxstudio_Widget_Base_Team::instance();
+    }
+}

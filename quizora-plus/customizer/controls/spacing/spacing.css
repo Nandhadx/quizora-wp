@@ -1,0 +1,48 @@
+.customize-control-ndxstudio-spacing .customize-control-title { width: 100%; }
+.customize-control-ndxstudio-spacing .customize-control-title { display: inline-block; vertical-align: middle; }
+.customize-control-ndxstudio-spacing .customize-control-title .item-reset { float: right; font-size: 15px; position: relative; top: 5px; }
+.customize-control-ndxstudio-spacing .item-reset:hover, .customize-control-ndxstudio-spacing .item-reset:focus { color: red; }
+.customize-control-ndxstudio-spacing .control-wrap { display: block; }
+
+.customize-control-ndxstudio-spacing .control-wrap label { pointer-events: none; }
+.customize-control-ndxstudio-spacing .ndxstudio-spacing-link span { clear: both; }
+.customize-control-ndxstudio-spacing .ndxstudio-spacing-link span.ndxstudio-spacing-connected { display:none; }
+.customize-control-ndxstudio-spacing .ndxstudio-spacing-link.disconnected span.ndxstudio-spacing-connected { display:block; }
+.customize-control-ndxstudio-spacing .ndxstudio-spacing-link.disconnected span.ndxstudio-spacing-disconnected { display:none; }
+
+.customize-control-ndxstudio-spacing .control-wrap ul { 
+  display: flex; align-items: flex-end; justify-content: space-evenly }
+
+.customize-control-ndxstudio-spacing .control-wrap ul li.ndxstudio-spacing-link { width: 45px !important; }
+.customize-control-ndxstudio-spacing .control-wrap ul li.ndxstudio-spacing-link span { border: 1px solid rgba(0,0,0,0.15); font-size: 14px; height: 28px; line-height: 28px; width: 100%; -webkit-box-sizing: border-box; box-sizing: border-box; }
+
+.customize-control-ndxstudio-spacing .control-wrap ul li select { padding-bottom: 0; padding-top: 0; width: 100%; }
+
+.customize-control-ndxstudio-spacing .control-wrap ul li:first-child:nth-last-child(1) {
+  width: 100%;
+}
+
+.customize-control-ndxstudio-spacing .control-wrap ul li:first-child:nth-last-child(2),
+.customize-control-ndxstudio-spacing .control-wrap ul li:first-child:nth-last-child(2) ~ li {
+  width: 50%;
+}
+
+.customize-control-ndxstudio-spacing .control-wrap ul li:first-child:nth-last-child(3),
+.customize-control-ndxstudio-spacing .control-wrap ul li:first-child:nth-last-child(3) ~ li {
+  width: 33.3333%;
+}
+
+.customize-control-ndxstudio-spacing .control-wrap ul li:first-child:nth-last-child(4),
+.customize-control-ndxstudio-spacing .control-wrap ul li:first-child:nth-last-child(4) ~ li {
+  width: 25%;
+}
+
+.customize-control-ndxstudio-spacing .control-wrap ul li:first-child:nth-last-child(5),
+.customize-control-ndxstudio-spacing .control-wrap ul li:first-child:nth-last-child(5) ~ li {
+  width: 20%;
+}
+
+.customize-control-ndxstudio-spacing .control-wrap ul li:first-child:nth-last-child(6),
+.customize-control-ndxstudio-spacing .control-wrap ul li:first-child:nth-last-child(6) ~ li {
+  width: 16.67%;
+}

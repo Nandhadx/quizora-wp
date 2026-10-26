@@ -1,0 +1,79 @@
+/*--------------------------------------------------------------*/
+    /* #region - Product Search */
+/*--------------------------------------------------------------*/
+
+    .ndxstudioShopSearchForm, .ndxstudio-shop-product-search-item-holder {
+        display: flex; -webkit-box-orient: horizontal; -webkit-box-direction: normal; flex-direction: row; }
+
+    .ndxstudioShopSearchForm > .ndxstudio-shop-product-search-item { min-width: 250px; }
+
+    .ndxstudioShopSearchForm .ndxstudio-shop-product-search-item-holder, 
+    .ndxstudioShopSearchForm .ndxstudio-shop-product-search-item-holder > .ndxstudio-shop-product-search-item:first-child { width: 100%; }
+
+    .ndxstudioShopSearchForm .ndxstudio-shop-search-field,
+    .ndxstudioShopSearchForm .ndxstudio-shop-search-field + .select2-container.select2-container--default .select2-selection--single,
+    .ndxstudioShopSearchForm .ndxstudio-shop-search-field + .select2-container.select2-container--default .select2-selection--multiple { 
+        height: 50px !important; line-height: 50px; padding-top: 0; padding-bottom: 0; }
+
+    .ndxstudioShopSearchForm .select2-container.select2-container--default .select2-selection--single .select2-selection__rendered { 
+        display: inline-flex; }
+
+    .ndxstudioShopSearchForm .ndxstudio-shop-search-field.ndxstudio-shop-search-submit-field { 
+        margin-top: 0; border-radius: var(--ndxstudioRadius_Zero); 
+        border-top-right-radius: var(--ndxstudioRadius_1X) !important; 
+        border-bottom-right-radius: var(--ndxstudioRadius_1X) !important; }
+
+    .ndxstudioShopSearchForm .ndxstudio-shop-product-search-item-holder:only-child .ndxstudio-shop-search-field.ndxstudio-shop-search-keyword-field,
+    .ndxstudioShopSearchForm .select2-container--default .select2-selection--single,
+    .ndxstudioShopSearchForm .select2-container--default .select2-selection--multiple { 
+        border-right-width: 0; border-radius: var(--ndxstudioRadius_Zero); 
+        border-top-left-radius: var(--ndxstudioRadius_1X) !important; 
+        border-bottom-left-radius: var(--ndxstudioRadius_1X) !important; }
+
+    .ndxstudio-shop-product-search-item-holder { position: relative; }
+
+    .ndxstudioShopSearchForm .ndxstudio-shop-product-search-item + .ndxstudio-shop-product-search-item-holder:before { 
+        background-color: currentColor; content: ""; height: 20px; opacity: 0.15; position: absolute; 
+        left: 0; top: 50%; width: 1px; -webkit-transform: translateY(-50%); transform: translateY(-50%); }
+
+    .ndxstudioShopSearchForm .ndxstudio-shop-product-search-item + .ndxstudio-shop-product-search-item-holder .ndxstudio-shop-search-field { 
+        border-left-width: 0; -webkit-border-radius: var(--ndxstudioRadius_Zero); border-radius: var(--ndxstudioRadius_Zero); }
+
+    .ndxstudioShopSearchForm .selection-box .chosen-container-single .chosen-drop { margin-top: 5px; padding-top: 15px; }
+
+    .ndxstudioShopSearchForm .select2-container--open .select2-dropdown.select2-dropdown--above,
+    .ndxstudioShopSearchForm .select2-container--open .select2-dropdown.select2-dropdown--below { 
+        -webkit-border-radius: 10px; border-radius: 10px; }
+
+
+/* #endregion - Product Search */
+
+
+/*--------------------------------------------------------------*/
+/* #region - Responsive */
+/*--------------------------------------------------------------*/
+
+    /*----*****---- << Mobile (Landscape) >> ----*****----*/
+
+    /* Common Styles for the devices below 767px width */
+
+    @media only screen and (max-width: 767px) {
+        .ndxstudioShopSearchForm .ndxstudio-shop-product-search-item + .ndxstudio-shop-product-search-item-holder:before { content: none; }
+        .ndxstudioShopSearchForm, .ndxstudio-shop-product-search-item-holder { flex-wrap: wrap; }
+        .ndxstudioShopSearchForm > .ndxstudio-shop-product-search-item { min-width: 100%; text-align: center; }
+        .ndxstudioShopSearchForm .select2-container--default .select2-selection--single,
+        .ndxstudioShopSearchForm .select2-container--default .select2-selection--multiple,
+        .ndxstudioShopSearchForm .ndxstudio-shop-search-field.ndxstudio-shop-search-keyword-field, .ndxstudioShopSearchForm .ndxstudio-shop-search-field.ndxstudio-shop-search-submit-field { 
+            -webkit-border-radius: var(--ndxstudioRadius_1X) !important; border-radius: var(--ndxstudioRadius_1X) !important; }
+        .ndxstudioShopSearchForm .select2-container--default .select2-selection--single,
+        .ndxstudioShopSearchForm .select2-container--default .select2-selection--multiple,
+        .ndxstudioShopSearchForm .ndxstudio-shop-search-field.ndxstudio-shop-search-keyword-field,
+        .ndxstudioShopSearchForm .ndxstudio-shop-product-search-item + .ndxstudio-shop-product-search-item-holder .ndxstudio-shop-search-field,
+        .ndxstudioShopSearchForm .ndxstudio-shop-product-search-item-holder:only-child .ndxstudio-shop-search-field.ndxstudio-shop-search-keyword-field { 
+            border-width: 1px; }
+        .ndxstudioShopSearchForm .ndxstudio-shop-product-search-item-holder > .ndxstudio-shop-product-search-item:nth-child(2):nth-last-child(1) { 
+            text-align: center; width: 100%; }
+        .ndxstudioShopSearchForm .ndxstudio-shop-search-field.ndxstudio-shop-search-field { margin: 10px auto 0; }
+    }
+
+/* #endregion - Responsive */

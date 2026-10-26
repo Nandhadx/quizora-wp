@@ -1,0 +1,119 @@
+.ndxstudio-testimonial-holder .swiper-slide { cursor: grab; }
+
+
+/* Default Template */
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item { text-align: center; display: flex; flex-direction: column-reverse; }
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item > div:not(:last-child) { margin-bottom: 0; margin-top: 40px; }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item > div[class*="group"] .ndxstudio-content-title + .ndxstudio-content-subtitle { margin-top: -8px; }
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-title h5 { text-transform: capitalize; }
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-image > span, 
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-image > a { width: 90px; height: 90px; -webkit-border-radius: var(--ndxstudioRadius_Full); border-radius: var(--ndxstudioRadius_Full); }
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-image > span > img,
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-image > a > img { height: 100%; width: 100%; object-fit: cover; object-position: center; }
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item:hover .ndxstudio-content-image > span > img,
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item:hover .ndxstudio-content-image > a > img { transform: scale(1); }
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-subtitle { color: var(--ndxstudioBodyTxtColor); }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-detail-group .ndxstudio-content-additional-title h6 { font-size: clamp(1.25rem, 1.1943rem + 0.2548vw, 1.5rem); /* Min-20 & Max-24 */ text-transform: capitalize; }
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-detail-group > div:not(:last-child) { margin-bottom: 16px; }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-media-group .ndxstudio-content-image-wrapper + .ndxstudio-content-icon-wrapper { 
+    display: block; font-size: 60px; line-height: 0; margin-top: -8px; margin-bottom: -0.2em; 
+    -webkit-transform: translateY(-50%); transform: translateY(-50%); }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-media-group .ndxstudio-content-icon-wrapper .ndxstudio-content-icon span { 
+    background-color: var(--ndxstudio-elementor-color-white); color: rgba(var(--ndxstudio-elementor-color-accent-rgb),0.85); 
+    font-size: 24px; height: 60px; width: 60px; -webkit-border-radius: 50%; border-radius: 50%; 
+    -webkit-box-shadow: 0 0 3px 0 rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.15); 
+    box-shadow: 0 0 3px 0 rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.15); }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item:hover .ndxstudio-content-media-group .ndxstudio-content-icon-wrapper .ndxstudio-content-icon span { 
+    background-color: var(--ndxstudio-elementor-color-accent); color: var(--ndxstudio-elementor-color-white); }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default.ndxstudio-carousel-holder .swiper {
+  overflow: visible;
+}
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default.ndxstudio-carousel-holder .swiper .swiper-slide {
+  transition: var(--ndxstudio-Ad-Transition);
+  cursor: grab;
+}
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default.ndxstudio-carousel-holder .swiper .swiper-slide:not(.swiper-slide-visible) {
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--ndxstudio-Ad-Transition);
+}
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default.ndxstudio-carousel-holder .swiper .swiper-slide.swiper-slide-next {
+  visibility: visible;
+}
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .swiper-slide.swiper-slide-prev,
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .swiper-slide.swiper-slide-next { opacity: 0.2; transition: var(--ndxstudio-Ad-Transition); }
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-default .swiper-slide.swiper-slide-active { opacity: 1; }
+
+/* Standard Template */
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item { text-align: center; padding: 30px 20px;
+    -webkit-box-shadow: 0 0 1px 1px rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.15) inset; 
+    box-shadow: 0 0 1px 1px rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.15) inset; }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-media-group { 
+    background-color: rgba(var(--ndxstudio-elementor-color-accent-rgb),0.25); }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-media-group,
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-group { padding: 20px; }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper,
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image,
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > a,
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > span { 
+    min-width: 100px; }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > a,
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > span { 
+    height: 100px; padding: 0; width: 100px; -webkit-border-radius: 50%; border-radius: 50%; 
+    -webkit-box-shadow: 0 0 2px rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.25); 
+    box-shadow: 0 0 2px rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.25); }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > a img,
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > span img { 
+    height: 100%; object-fit: cover; object-position: center center; }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item:hover .ndxstudio-media-group { 
+    background-color: var(--ndxstudio-elementor-color-accent); }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-media-group .ndxstudio-content-title h5, 
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-media-group .ndxstudio-content-title h5 > a { 
+    color: var(--ndxstudio-elementor-color-accent); }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item:hover .ndxstudio-media-group .ndxstudio-content-title h5, 
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item:hover .ndxstudio-media-group .ndxstudio-content-title h5 > a { 
+    color: var(--ndxstudio-elementor-color-white); }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-standard .ndxstudio-content-item:hover .ndxstudio-media-group .ndxstudio-content-title h5 > a:hover { 
+    color: var(--ndxstudio-elementor-color-black); }
+
+
+/* List Layout Template */
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-list .ndxstudio-content-item { display: flex; align-items: center; }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-list .ndxstudio-content-item > div:not(:last-child) { margin-bottom: 0; margin-right: 30px; }
+
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-list .ndxstudio-content-item .ndxstudio-content-media-group { width: 40%; display: inline-flex; }
+.ndxstudio-testimonial-holder.ndxstudio-rc-template-list .ndxstudio-content-item .ndxstudio-content-detail-group { width: 60%; }
+
+
+
+/* Responsive */
+
+@media (max-width: 479px) {
+    .ndxstudio-testimonial-holder.ndxstudio-rc-template-side-image .ndxstudio-content-item .ndxstudio-content-detail-group { flex: 1 1 100%; }
+
+    .ndxstudio-testimonial-holder.ndxstudio-rc-template-list .ndxstudio-content-item { flex-direction: column; }
+    .ndxstudio-testimonial-holder.ndxstudio-rc-template-list .ndxstudio-content-item > div:not(:last-child) { margin-bottom: 20px; margin-right: 0; }
+    .ndxstudio-testimonial-holder.ndxstudio-rc-template-list .ndxstudio-content-item .ndxstudio-content-media-group { width: 100%; }
+    .ndxstudio-testimonial-holder.ndxstudio-rc-template-list .ndxstudio-content-item .ndxstudio-content-detail-group { width: 100%; }
+    .ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-image > span,
+    .ndxstudio-testimonial-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-image > a { width: 80px; height: 80px; }
+}

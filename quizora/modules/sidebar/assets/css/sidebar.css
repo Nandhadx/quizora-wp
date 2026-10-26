@@ -1,0 +1,100 @@
+/*--------------------------------------------------------------
+	Sidebar Widget Area
+--------------------------------------------------------------*/
+
+    #secondary.secondary-sidebar { margin-bottom: 170px; }
+    .secondary-sidebar .widget:last-child { margin-bottom: 0px; }
+    .secondary-sidebar .widgettitle { display: inline-block; float: none; margin-top: 0; width: 100%; }
+    .secondary-sidebar .widgettitle:before, .secondary-sidebar .widgettitle:after { content:""; }
+    .secondary-sidebar .widgettitle:empty { display: none; }
+    .secondary-sidebar .widgettitle > a { color: currentColor; }
+    .secondary-sidebar > div[class^="type"] { overflow: hidden; }
+    .secondary-sidebar .widget_block input:not([type="submit"]), .secondary-sidebar .widget input:not([type="submit"]){
+        padding-right: 50px; width: 100%; background-color: rgba(var(--ndxstudioSecondaryColorRgb), 0.04);  /* margin-bottom: 0; */
+    }
+    #secondary.secondary-sidebar .select2-container.select2-container--default .select2-selection--single,#secondary.secondary-sidebar select {background-color:var(--ndxstudioBodyBGColor);}
+    #secondary.secondary-sidebar .select2-container{ margin-bottom:0 !important; }
+    .secondary-sidebar .widget .select2-container.select2-container--default .select2-selection--single .select2-selection__rendered {
+    border-radius: var(--ndxstudioRadius_Zero);
+    border-width: 0;
+}
+   .secondary-sidebar .ndxstudio-sidebar-wrapper > .widget .logged-out.has-login-form.wp-block-loginout p label{ 
+        font-weight: var(--ndxstudioFontWeight_Ext); color: var(--ndxstudioPrimaryColor); line-height: normal; margin-bottom: 10px;
+        display: inline-flex; letter-spacing: normal;
+    }
+
+/*--------------------------------------------------------------
+	Sidebar Toggle Style
+--------------------------------------------------------------*/
+
+    .secondary-sidebar .ndxstudio-sidebar-wrapper.ndxstudio-sidebartoogle-wrapper .widget {
+        border-bottom: 1px solid var(--ndxstudioBorderColor); margin: 0; }
+    .secondary-sidebar .ndxstudio-sidebar-wrapper.ndxstudio-sidebartoogle-wrapper .widget .widget-toggle-group {
+		position: relative; cursor: pointer; display: flex; align-items: center; justify-content: space-between; padding: 16px 0; }
+    .secondary-sidebar .ndxstudio-sidebar-wrapper.ndxstudio-sidebartoogle-wrapper .widget:first-child .widget-toggle-group { padding-top: 0; }
+    .secondary-sidebar .ndxstudio-sidebar-wrapper.ndxstudio-sidebartoogle-wrapper .widget .widget-toggle-group .widget-toggle {
+        position: relative; font-family: var(--ndxstudioFontTypo_Alt); font-size: var(--ndxstudioFontSize_H5); 
+        font-weight: var(--ndxstudioFontWeight_Alt); line-height: var(--ndxstudioLineHeight_Alt); text-transform: capitalize; }
+    .secondary-sidebar .ndxstudio-sidebar-wrapper.ndxstudio-sidebartoogle-wrapper .widget .widget-toggle-group ~ div,
+    .secondary-sidebar .ndxstudio-sidebar-wrapper.ndxstudio-sidebartoogle-wrapper .widget .widget-toggle-group ~ form,
+    .secondary-sidebar .ndxstudio-sidebar-wrapper.ndxstudio-sidebartoogle-wrapper .widget .widget-toggle-group ~ ul {     
+        padding-top: 5px; padding-bottom: 20px; -webkit-transition: all .3s ease; transition: all .3s ease; position: relative; }
+    .secondary-sidebar .ndxstudio-sidebar-wrapper.ndxstudio-sidebartoogle-wrapper .widget.widget_nav_menu ul.menu > li:last-of-type:not(:has(> ul.sub-menu)) > a { 
+        border-bottom: none; }
+    .secondary-sidebar .ndxstudio-sidebar-wrapper.ndxstudio-sidebartoogle-wrapper .widget .widget-toggle-group .ndxstudio-dropdown-arrow {
+        position: relative; width: 15px; height: 15px; display: flex; align-items: center; justify-content: center; }
+    .secondary-sidebar .ndxstudio-sidebar-wrapper.ndxstudio-sidebartoogle-wrapper .widget .widget-toggle-group .ndxstudio-dropdown-arrow::after {
+        content: ""; display: inline-block; position: relative; width: 10px; height: 10px; top: auto; 
+        left: 0; right: 0; bottom: 2px; border-width: 0 2px 2px 0; border-style: solid; border-color: currentColor; 
+        -webkit-transform: rotate(45deg); transform: rotate(45deg); -webkit-transition: all .3s ease; 
+        transition: all .3s ease; margin: auto; }
+    .secondary-sidebar .ndxstudio-sidebar-wrapper.ndxstudio-sidebartoogle-wrapper .widget .widget-toggle-group .ndxstudio-dropdown-arrow.rotate-icon::after { 
+        -webkit-transform: rotate(180deg); transform: rotate(225deg); bottom: -2px; }
+    .secondary-sidebar .ndxstudio-sidebar-wrapper.ndxstudio-sidebartoogle-wrapper .widget .select2-container { width: 100% !important; }
+
+/*--------------------------------------------------------------
+	Colors
+--------------------------------------------------------------*/
+
+    .secondary-sidebar .widgettitle,
+    .secondary-sidebar .widget ul li > a, .secondary-sidebar .tagcloud a { color: var(--ndxstudioHeadAltColor); }
+    .secondary-sidebar .widgettitle a { color: inherit; }
+    .secondary-sidebar .tagcloud a:hover { color:var(--ndxstudioAccentTxtColor); }
+
+/*--------------------------------------------------------------
+    Accents
+--------------------------------------------------------------*/
+
+    /* Primary Color */
+    .secondary-sidebar .widget ul li > a:hover { color: var(--ndxstudioPrimaryColor); }
+
+/*--------------------------------------------------------------
+	Responsive
+--------------------------------------------------------------*/
+
+    @media only screen and (min-width:1281px) and (max-width:1540px) {
+        .secondary-sidebar .widget #wp-calendar th { font-size: var(--ndxstudioFontSize_Ext); }
+        .secondary-sidebar .widget #wp-calendar td { font-size: var(--ndxstudioFontSize_Ext); }
+    }
+
+    @media only screen and (min-width:1025px) and (max-width:1280px) {
+        .secondary-sidebar aside.widget { font-size: var(--ndxstudioFontSize_Ext); }
+        .secondary-sidebar .widget #wp-calendar td { font-size: calc(var(--ndxstudioFontSize_Ext) - 2px); }
+        .secondary-sidebar .widget #wp-calendar th { font-size: calc(var(--ndxstudioFontSize_Ext) - 2px); }
+        #select2-archives-dropdown--1-results, #select2-cat-results { font-size: calc(var(--ndxstudioFontSize_Ext) - 1px); }
+    }
+
+	@media only screen and (max-width: 767px) {
+		.secondary-sidebar .widget #wp-calendar th, .secondary-sidebar .widget #wp-calendar td { 
+            font-size: var(--ndxstudioFontSize_Ext); }
+	}
+
+    /*--------------------------------------------------------------
+        Sidebar - Default-Value
+    --------------------------------------------------------------*/
+
+    @media only screen and (min-width:1281px) and (max-width:1540px) { #secondary.secondary-sidebar { margin-bottom: 150px; } }
+    @media only screen and (min-width:1025px) and (max-width:1280px) { #secondary.secondary-sidebar { margin-bottom: 120px; } }
+    @media only screen and (min-width:768px) and (max-width:1024px) { #secondary.secondary-sidebar { margin-bottom: 100px; } }
+    @media only screen and (min-width:480px) and (max-width:767px) { #secondary.secondary-sidebar { margin-bottom: 80px; } }
+    @media only screen and (max-width: 479px) { #secondary.secondary-sidebar { margin-bottom: 60px; } }

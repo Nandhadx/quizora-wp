@@ -1,0 +1,2610 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: QuizoraPlus Framework\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-18 17:16+0530\n"
+"PO-Revision-Date: 2019-07-19 11:26+0530\n"
+"Last-Translator: \n"
+"Language-Team: Ndxstudio\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-KeywordsList: "
+"_;gettext;gettext_noop;esc_attr__;esc_attr_e;esc_html__;esc_html_e;_e;__\n"
+"X-Poedit-Basepath: .\n"
+"X-Generator: Poedit 3.8\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPath-1: ..\n"
+
+#: ../customizer/controls/background/class-control-background.php:24
+msgid "No file selected"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:25
+#: ../customizer/controls/background/class-control-background.php:118
+msgid "Less Settings"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:26
+#: ../customizer/controls/background/class-control-background.php:123
+msgid "More Settings"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:97
+msgid "Background Color"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:103
+msgid "Background Image"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:108
+msgid "No File Selected"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:112
+#: ../customizer/controls/upload/class-control-upload.php:108
+#: ../modules/menu/walker/backend-menu-walker.php:432
+#: ../modules/site-logo/customizer/index.php:65
+msgid "Remove"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:114
+#: ../customizer/controls/upload/class-control-upload.php:110
+msgid "Select File"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:135
+msgid "No Repeat"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:138
+msgid "Repeat All"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:141
+msgid "Repeat Horizontally"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:144
+msgid "Repeat Vertically"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:153
+msgid "Left Top"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:156
+msgid "Left Center"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:159
+msgid "Left Bottom"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:162
+msgid "Right Top"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:165
+msgid "Right Center"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:168
+msgid "Right Bottom"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:171
+msgid "Center Top"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:174
+msgid "Center Center"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:177
+msgid "Center Bottom"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:184
+msgid "Background Size"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:188
+#: ../modules/blog/customizer/index.php:119
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:77
+msgid "Cover"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:192
+msgid "Contain"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:196
+msgid "Auto"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:203
+msgid "Background Attachment"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:206
+#: ../customizer/controls/typography/class-control-typography.php:27
+#: ../customizer/controls/typography/class-control-typography.php:369
+#: ../customizer/controls/typography/class-control-typography.php:481
+#: ../customizer/controls/typography/class-control-typography.php:496
+#: ../customizer/controls/typography/class-control-typography.php:514
+#: ../customizer/controls/typography/class-control-typography.php:532
+#: ../customizer/controls/typography/class-control-typography.php:548
+msgid "Inherit"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:209
+msgid "Scroll"
+msgstr ""
+
+#: ../customizer/controls/background/class-control-background.php:212
+#: ../modules/blog/customizer/index.php:531
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:290
+msgid "Fixed"
+msgstr ""
+
+#: ../customizer/controls/fontawesome/class-control-fontawesome.php:1159
+msgid "Reset"
+msgstr ""
+
+#: ../customizer/controls/switch/class-control-switch.php:93
+msgid "On"
+msgstr ""
+
+#: ../customizer/controls/switch/class-control-switch.php:97
+msgid "Off"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:28
+msgid "Thin 100"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:29
+msgid "Extra-Light 200"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:30
+msgid "Light 300"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:31
+msgid "Normal 400"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:32
+msgid "Medium 500"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:33
+msgid "Semi-Bold 600"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:34
+msgid "Bold 700"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:35
+msgid "Extra-Bold 800"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:36
+msgid "Ultra-Bold 900"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:37
+#: ../customizer/controls/typography/class-control-typography.php:38
+#: ../customizer/controls/typography/class-control-typography.php:493
+msgid "Normal"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:39
+msgid "Bold"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:40
+#: ../modules/blog/customizer/index.php:503
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:273
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:330
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:395
+#: ../modules/breadcrumb/customizer/settings/general.php:92
+#: ../modules/breadcrumb/customizer/settings/general.php:122
+#: ../modules/breadcrumb/customizer/settings/general.php:162
+#: ../modules/breadcrumb/templates/default/index.php:28
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:57
+msgid "Default"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:209
+msgid "Sans Serif"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:210
+msgid "Serif"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:211
+msgid "Monospace"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:212
+msgid "Cursive"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:213
+msgid "Fantasy"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:214
+msgid "System UI"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:240
+msgid "Font Family"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:241
+msgid "Font Fallback"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:242
+msgid "Font Fallback Category"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:243
+msgid "Font Weight"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:244
+msgid "Text Transform"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:245
+msgid "Text Align"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:246
+msgid "Text Decoration"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:247
+msgid "Font Style"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:248
+msgid "Font Size"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:249
+msgid "Line Height"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:250
+msgid "Letter Spacing"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:370
+msgid "Other System Fonts"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:383
+#: ../customizer/controls/typography/class-control-typography.php:430
+msgid "Custom Fonts"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:396
+msgid "Google"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:419
+#: ../customizer/controls/typography/class-control-typography.php:509
+#: ../customizer/controls/typography/class-control-typography.php:544
+#: ../modules/blog/customizer/index.php:200
+#: ../modules/blog/customizer/index.php:530
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:110
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:184
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:214
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:289
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:303
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:130
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:127
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:141
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:155
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:200
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:214
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:228
+#: ../modules/menu/walker/backend-menu-walker.php:314
+msgid "None"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:420
+msgid "System Fonts"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:440
+msgid "Google Fonts"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:453
+msgid "Select Category"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:467
+msgid "Final fallback:"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:494
+msgid "Italic"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:495
+msgid "Oblique"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:510
+msgid "Capitalize"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:511
+msgid "Uppercase"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:512
+msgid "Lowercase"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:513
+msgid "Initial"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:527
+msgid "Unset"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:528
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:64
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:159
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:66
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:99
+#: ../modules/menu/walker/backend-menu-walker.php:299
+msgid "Left"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:529
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:65
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:160
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:67
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:100
+msgid "Center"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:530
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:66
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:161
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:68
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:101
+#: ../modules/menu/walker/backend-menu-walker.php:301
+msgid "Right"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:531
+msgid "Justify"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:545
+msgid "Underline"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:546
+msgid "Overline"
+msgstr ""
+
+#: ../customizer/controls/typography/class-control-typography.php:547
+msgid "Line Through"
+msgstr ""
+
+#: ../customizer/controls/upload/class-control-upload.php:104
+msgid "Preview"
+msgstr ""
+
+#: ../customizer/customizer.php:51
+msgid "Enter desktop preview mode"
+msgstr ""
+
+#: ../customizer/customizer.php:55
+msgid "Enter tablet landscape preview mode"
+msgstr ""
+
+#: ../customizer/customizer.php:58
+msgid "Enter tablet preview mode"
+msgstr ""
+
+#: ../customizer/customizer.php:61
+msgid "Enter mobile preview mode"
+msgstr ""
+
+#: ../elementor/index.php:41
+msgid "Quizora"
+msgstr ""
+
+#: ../quizora-plus.php:90
+msgid "Go Pro!"
+msgstr ""
+
+#: ../quizora-plus.php:91
+msgid "Avtivate Quizora Pro plugin to avail additional features!"
+msgstr ""
+
+#: ../modules/404/customizer/index.php:33
+msgid "404 Page"
+msgstr ""
+
+#: ../modules/add-js/customizer/index.php:40
+#: ../modules/add-js/customizer/index.php:61
+msgid "Additional JS"
+msgstr ""
+
+#: ../modules/add-js/customizer/index.php:62
+msgid "Add your own JS code here to customize your theme."
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:76
+msgid "Blog Settings"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:87
+msgid "Blog Archives"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:107
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:72
+msgid "Post Layout"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:111
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:75
+msgid "Grid"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:115
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:76
+msgid "List"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:138
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:83
+msgid "Columns"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:142
+#: ../modules/footer/layouts/standard-footer/index.php:82
+msgid "One Column"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:146
+msgid "One Half Column"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:150
+msgid "One Third Column"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:169
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:96
+msgid "List Type"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:173
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:99
+msgid "Left Thumb"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:177
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:100
+msgid "Right Thumb"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:198
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:107
+msgid "Elements Alignment"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:201
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:111
+msgid "Align Left"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:202
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:112
+#: ../modules/breadcrumb/layouts/align-center/index.php:24
+msgid "Align Center"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:203
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:113
+#: ../modules/breadcrumb/layouts/align-right/index.php:24
+msgid "Align Right"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:222
+msgid "Enable Equal Height"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:225
+#: ../modules/blog/customizer/index.php:249
+#: ../modules/blog/customizer/index.php:273
+#: ../modules/blog/customizer/index.php:409
+#: ../modules/blog/customizer/index.php:457
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:121
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:131
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:141
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:238
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:249
+#: ../modules/breadcrumb/customizer/settings/general.php:69
+#: ../modules/breadcrumb/customizer/settings/general.php:115
+#: ../modules/breadcrumb/customizer/settings/general.php:185
+#: ../modules/breadcrumb/customizer/settings/general.php:230
+#: ../modules/hooks/customizer/settings/bottom-hook.php:67
+#: ../modules/hooks/customizer/settings/content-after-hook.php:65
+#: ../modules/hooks/customizer/settings/content-before-hook.php:65
+#: ../modules/hooks/customizer/settings/top-hook.php:67
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:67
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:54
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:85
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:267
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:284
+#: ../modules/sidebar/customizer/settings/global.php:97
+#: ../modules/sidebar/customizer/settings/global.php:120
+#: ../modules/sidebar/customizer/settings/global.php:144
+#: ../modules/site-loader/customizer/index.php:63
+#: ../modules/site-popup/customizer/index.php:64
+#: ../modules/site-to-top/customizer/index.php:60
+msgid "Yes"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:226
+#: ../modules/blog/customizer/index.php:250
+#: ../modules/blog/customizer/index.php:274
+#: ../modules/blog/customizer/index.php:410
+#: ../modules/blog/customizer/index.php:458
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:122
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:132
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:142
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:239
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:250
+#: ../modules/breadcrumb/customizer/settings/general.php:70
+#: ../modules/breadcrumb/customizer/settings/general.php:116
+#: ../modules/breadcrumb/customizer/settings/general.php:186
+#: ../modules/breadcrumb/customizer/settings/general.php:231
+#: ../modules/hooks/customizer/settings/bottom-hook.php:68
+#: ../modules/hooks/customizer/settings/content-after-hook.php:66
+#: ../modules/hooks/customizer/settings/content-before-hook.php:66
+#: ../modules/hooks/customizer/settings/top-hook.php:68
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:68
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:55
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:86
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:268
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:285
+#: ../modules/sidebar/customizer/settings/global.php:98
+#: ../modules/sidebar/customizer/settings/global.php:121
+#: ../modules/sidebar/customizer/settings/global.php:145
+#: ../modules/site-loader/customizer/index.php:64
+#: ../modules/site-popup/customizer/index.php:65
+#: ../modules/site-to-top/customizer/index.php:61
+msgid "No"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:246
+msgid "Enable No Space"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:270
+msgid "Display Gallery Slider"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:305
+msgid "Media Group Positioning"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:308
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:154
+msgid "Feature Image"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:309
+#: ../modules/blog/customizer/index.php:339
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:155
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:185
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:39
+msgid "Title"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:310
+#: ../modules/blog/customizer/index.php:340
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:156
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:186
+msgid "Content"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:311
+#: ../modules/blog/customizer/index.php:341
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:157
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:187
+msgid "Read More"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:312
+#: ../modules/blog/customizer/index.php:342
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:158
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:188
+msgid "Meta Group"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:313
+#: ../modules/blog/customizer/index.php:343
+#: ../modules/blog/customizer/index.php:369
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:159
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:189
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:215
+msgid "Author"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:314
+#: ../modules/blog/customizer/index.php:344
+#: ../modules/blog/customizer/index.php:370
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:160
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:190
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:216
+msgid "Date"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:315
+#: ../modules/blog/customizer/index.php:345
+#: ../modules/blog/customizer/index.php:371
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:161
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:191
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:217
+msgid "Comments"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:316
+#: ../modules/blog/customizer/index.php:346
+#: ../modules/blog/customizer/index.php:372
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:46
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:162
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:192
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:218
+msgid "Categories"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:317
+#: ../modules/blog/customizer/index.php:347
+#: ../modules/blog/customizer/index.php:373
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:163
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:193
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:219
+msgid "Tags"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:318
+#: ../modules/blog/customizer/index.php:348
+#: ../modules/blog/customizer/index.php:374
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:164
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:194
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:220
+msgid "Social Share"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:319
+#: ../modules/blog/customizer/index.php:349
+#: ../modules/blog/customizer/index.php:375
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:165
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:195
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:221
+msgid "Likes & Views"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:321
+msgid ""
+"Note: The media group is positioned using the cover type layout."
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:336
+msgid "Elements Positioning"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:366
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:227
+msgid "Meta Group Positioning"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:377
+msgid "Note: Use max 3 items for better results."
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:406
+msgid "Enable Excerpt Text"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:430
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:257
+msgid "Excerpt Length"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:431
+msgid "Put Excerpt Length"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:453
+msgid "Display Video & Audio for Posts"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:454
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:243
+msgid ""
+"YES! to display video & audio, instead of feature image for posts"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:479
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:264
+msgid "Read More Text"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:480
+msgid "Put the read more text here"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:482
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:265
+msgid "Explore the Article"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:501
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:270
+msgid "Image Hover Style"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:504
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:274
+msgid "Fade InLeft"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:505
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:275
+msgid "Fade InRight"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:506
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:276
+msgid "Rotate"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:507
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:277
+msgid "Rotate Alt"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:508
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:278
+msgid "Scale In"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:509
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:279
+msgid "Scale Out"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:511
+msgid "Choose image hover style to display archives pages."
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:528
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:286
+msgid "Image Overlay Style"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:532
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:291
+msgid "Middle"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:533
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:292
+msgid "Gradient - Bottom to Top"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:534
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:293
+msgid "Flash"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:536
+msgid "Choose image overlay style to display archives pages."
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:554
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:300
+msgid "Pagination Style"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:556
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:304
+msgid "Older & Newer"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:557
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:305
+msgid "Numbered"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:558
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:306
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:678
+#: ../modules/blog/templates/post-pagination/pagination-loadmore/post.php:18
+msgid "Load More"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:559
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:307
+msgid "Infinite Scroll"
+msgstr ""
+
+#: ../modules/blog/customizer/index.php:561
+msgid "Choose pagination style to display archives pages."
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:14
+msgid "Blog Posts"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:32
+#: ../modules/breadcrumb/customizer/settings/general.php:45
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:40
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:31
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:32
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:29
+msgid "General"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:37
+msgid "Query posts by"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:40
+msgid "From Category (for Posts only)"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:41
+msgid "By Specific IDs"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:55
+msgid "Select Specific Posts"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:65
+msgid "Post Counts"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:67
+msgid "Enter post count"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:86
+msgid "I Column"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:87
+msgid "II Columns"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:88
+msgid "III Columns"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:89
+msgid "IV Columns"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:120
+msgid "Enable Equal Height?"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:130
+msgid "Enable No Space?"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:140
+msgid "Display Gallery Slider?"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:151
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:181
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:211
+msgid "Element"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:170
+msgid "Media Elements Positioning"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:200
+msgid "Elements & Positioning"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:237
+msgid "Display Video & Audio for Posts?"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:248
+msgid "Enable Excerpt Text?"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:281
+msgid ""
+"Note: Fade, Rotate & Scale Styles will not work for Gallery Sliders."
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:308
+msgid "Carousel"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:314
+msgid "Extra class name"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:315
+msgid ""
+"Style particular element differently - add a class name and refer "
+"to it in custom CSS"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:321
+msgid "Carousel Settings"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:325
+msgid "Effect"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:327
+msgid ""
+"Choose effect for your carousel. Slides Per View has to be 1 for "
+"Fade effect."
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:331
+msgid "Fade"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:336
+msgid "Slides Per View"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:338
+msgid "Number slides of to show in view port."
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:351
+msgid "Enable Loop Mode"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:353
+msgid ""
+"If you wish, you can enable continuous loop mode for your carousel."
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:354
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:364
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:374
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:384
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:406
+msgid "yes"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:355
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:365
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:375
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:385
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:407
+msgid "no"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:361
+msgid "Enable Mousewheel Control"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:363
+msgid ""
+"If you wish, you can enable mouse wheel control for your carousel."
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:371
+msgid "Enable Bullet Pagination"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:373
+msgid "To enable bullet pagination."
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:381
+msgid "Enable Arrow Pagination"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:383
+msgid "To enable arrow pagination."
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:391
+msgid "Arrow Type"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:393
+msgid "Choose arrow pagination type for your carousel."
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:396
+msgid "Type 2"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:403
+msgid "Enable Scrollbar"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:405
+msgid "To enable scrollbar for your carousel."
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:412
+msgid "Space Between Slides"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:414
+msgid "Set the space (in pixels) between slides for each device."
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:580
+msgid "No Posts Found"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:585
+msgid "No Posts Found in Category "
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:588
+msgid "No Posts Found in Criteria "
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:668
+#: ../modules/blog/templates/post-pagination/pagination-default/post.php:5
+msgid " Newer Posts"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:669
+#: ../modules/blog/templates/post-pagination/pagination-default/post.php:9
+msgid "Older Posts "
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:703
+msgid "Prev"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/blog-posts/class-widget-blog-posts.php:704
+msgid "Next"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:12
+msgid "Advanced recent posts widget with multiple display options"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:16
+msgid " Recent Posts"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:56
+msgid "Title:"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:63
+msgid "Number of posts to show:"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:70
+msgid "Choose categories (multiple selection possible):"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:73
+msgid "All Categories"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:86
+msgid "Order by:"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:107
+msgid "Order:"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:120
+msgid "Content display:"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:137
+msgid "Excerpt length (words):"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:146
+msgid "Show featured image"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:153
+msgid "Image size:"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:166
+msgid "Display Options:"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:171
+msgid "Show post date"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:178
+msgid "Show author"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:185
+msgid "Show comment count"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:192
+msgid "Show category"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:199
+msgid "Enable icons for meta information"
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:306
+msgid "By "
+msgstr ""
+
+#: ../modules/blog/elementor/widgets/widget-recent-posts.php:343
+msgid "No Posts found"
+msgstr ""
+
+#: ../modules/blog/index.php:144 ../modules/blog/index.php:147
+#: ../modules/blog/index.php:150 ../modules/blog/index.php:159
+#, php-format
+msgid "Permalink to %s"
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/index.php:33
+msgid "Site Breadcrumb"
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/color.php:32
+msgid "Colors & Background"
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/general.php:65
+msgid "Enable Breadcrumb"
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/general.php:66
+msgid "YES! to enable Breadcrumb."
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/general.php:90
+msgid "Breadcrumb Source?"
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/general.php:111
+msgid "Enable Dark Breadcrumb"
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/general.php:112
+msgid "YES! to enable dark Breadcrumb."
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/general.php:138
+msgid "Style?"
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/general.php:159
+msgid "Position?"
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/general.php:161
+msgid "Behind the Header"
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/general.php:182
+msgid "Change Breadcrumb Delimiter"
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/general.php:207
+msgid "Breadcrumb Delimiter"
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/general.php:226
+msgid "Hide Content"
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/general.php:227
+msgid "YES! to hide title and breadcrumb."
+msgstr ""
+
+#: ../modules/breadcrumb/customizer/settings/typography.php:31
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:260
+msgid "Typography"
+msgstr ""
+
+#: ../modules/breadcrumb/layouts/breadcrumb-left/index.php:24
+msgid "Breadcrumb Left"
+msgstr ""
+
+#: ../modules/breadcrumb/layouts/breadcrumb-right/index.php:24
+msgid "Breadcrumb Right"
+msgstr ""
+
+#: ../modules/breadcrumb/layouts/breadcrumb-top-left-title-center/index.php:24
+msgid "Top Left Title Center"
+msgstr ""
+
+#: ../modules/breadcrumb/layouts/breadcrumb-top-right-title-center/index.php:24
+msgid "Top Right Title Center"
+msgstr ""
+
+#: ../modules/breadcrumb/templates/index.php:154
+msgid "Home"
+msgstr ""
+
+#: ../modules/breadcrumb/templates/rankmath-seo/index.php:34
+msgid "Rank Math SEO"
+msgstr ""
+
+#: ../modules/breadcrumb/templates/yoast-seo/index.php:34
+msgid "Yoast SEO"
+msgstr ""
+
+#: ../modules/footer/customizer/index.php:30
+#: ../post-types/footer-post-type.php:30
+msgid "Footer"
+msgstr ""
+
+#: ../modules/footer/customizer/index.php:51
+msgid "Site Footer"
+msgstr ""
+
+#: ../modules/footer/layouts/custom-footer/index.php:26
+msgid "Custom Footer"
+msgstr ""
+
+#: ../modules/footer/layouts/custom-footer/index.php:45
+msgid "Footer Template"
+msgstr ""
+
+#: ../modules/footer/layouts/custom-footer/index.php:55
+msgid "Select Footer Template"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:35
+msgid "Standard Footer"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:79
+msgid "Footer Column"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:83
+msgid "Two Column"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:84
+msgid "Three Column"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:85
+msgid "Four Column"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:86
+msgid "Five Column"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:107
+msgid "Background"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:127
+msgid "Title Typography"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:144
+#: ../modules/footer/layouts/standard-footer/index.php:184
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:108
+#: ../modules/typography/customizer/settings/body-typography.php:109
+#: ../modules/typography/customizer/settings/h1-typography.php:90
+#: ../modules/typography/customizer/settings/h2-typography.php:89
+#: ../modules/typography/customizer/settings/h3-typography.php:89
+#: ../modules/typography/customizer/settings/h4-typography.php:89
+#: ../modules/typography/customizer/settings/h5-typography.php:89
+#: ../modules/typography/customizer/settings/h6-typography.php:89
+msgid "Color"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:167
+msgid "Content Typography"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:203
+msgid "Anchor Color"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:222
+msgid "Anchor Hover Color"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:235
+#, php-format
+msgid "Footer Widget Area - Column %s"
+msgstr ""
+
+#: ../modules/footer/layouts/standard-footer/index.php:236
+#, php-format
+msgid "Widgets added here will appear in the %s column of footer area"
+msgstr ""
+
+#: ../modules/general/customizer/index.php:33
+msgid "Site General"
+msgstr ""
+
+#: ../modules/header/customizer/index.php:30
+#: ../post-types/header-post-type.php:30
+msgid "Header"
+msgstr ""
+
+#: ../modules/header/customizer/index.php:51
+msgid "Site Header"
+msgstr ""
+
+#: ../modules/header/layouts/custom-header/index.php:26
+msgid "Custom Header"
+msgstr ""
+
+#: ../modules/header/layouts/custom-header/index.php:45
+msgid "Header Template"
+msgstr ""
+
+#: ../modules/header/layouts/custom-header/index.php:55
+msgid "Select Header Template"
+msgstr ""
+
+#: ../modules/header/layouts/standard-header/index.php:25
+msgid "Standard Header"
+msgstr ""
+
+#: ../modules/hooks/customizer/index.php:35
+msgid "Site Hooks"
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/bottom-hook.php:42
+#: ../modules/hooks/customizer/settings/bottom-hook.php:88
+msgid "Bottom Hook"
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/bottom-hook.php:64
+msgid "Enable Bottom Hook"
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/bottom-hook.php:65
+msgid "YES! to enable bottom hook."
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/bottom-hook.php:90
+msgid ""
+"Paste your bottom hook, Executes after the closing &lt;/body&gt; "
+"tag."
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/content-after-hook.php:41
+#: ../modules/hooks/customizer/settings/content-after-hook.php:87
+msgid "Content After Hook"
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/content-after-hook.php:62
+msgid "Enable Content After Hook"
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/content-after-hook.php:63
+msgid "YES! to enable content after hook."
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/content-after-hook.php:89
+#, php-format
+msgid ""
+"Paste your content after hook, Executes after the closing %s tag."
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/content-before-hook.php:41
+#: ../modules/hooks/customizer/settings/content-before-hook.php:87
+msgid "Content Before Hook"
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/content-before-hook.php:62
+msgid "Enable Content Before Hook"
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/content-before-hook.php:63
+msgid "YES! to enable content before hook."
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/content-before-hook.php:89
+#, php-format
+msgid ""
+"Paste your content after hook, Executes before the opening %s tag."
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/top-hook.php:42
+#: ../modules/hooks/customizer/settings/top-hook.php:88
+msgid "Top Hook"
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/top-hook.php:64
+msgid "Enable Top Hook"
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/top-hook.php:65
+msgid "YES! to enable top hook."
+msgstr ""
+
+#: ../modules/hooks/customizer/settings/top-hook.php:90
+msgid ""
+"Paste your top hook, Executes after the opening &lt;body&gt; tag."
+msgstr ""
+
+#: ../modules/identity/customizer/index.php:33
+msgid "Site Identity"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:15
+msgid "Hamburger Header Menu"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:32
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:24
+msgid "Select Menu"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:44
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:36
+msgid "Navigation Type"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:47
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:39
+msgid "Primary Nav"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:48
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:40
+msgid "Secondary Nav"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:54
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:46
+msgid "Choose Menu"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:60
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:155
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:62
+msgid "Alignment"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:72
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:93
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:214
+msgid "Menu"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:78
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:99
+msgid "Menu Typography"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:85
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:106
+msgid "Sub Menu Typography"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:94
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:169
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:115
+msgid "Colors"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:100
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:121
+msgid "Menu Color"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:107
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:128
+msgid "Menu Hover Color"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:128
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:149
+msgid "Sub Menu Color"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/hamburger-menu/class-widget-hamburger-header-menu.php:135
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:156
+msgid "Sub Menu Hover Color"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:13
+msgid "Header Icons"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:35
+msgid "Show Search Icon"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:42
+msgid "Search Icon"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:52
+msgid "Search Type"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:54
+msgid "Choose type of search form to use."
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:58
+msgid "Expand"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:59
+msgid "Overlay"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:65
+msgid "Enable Search Filter"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:76
+msgid "Show Login / Logout Icon"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:83
+msgid "User Logged Out Icon"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:92
+msgid "Account icon redirect url"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:98
+msgid "User Logged In Icon"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:108
+msgid "Show Cart Icon"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:115
+msgid "Cart Icon"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:125
+msgid "Cart Action"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:127
+msgid "Choose how you want to display the cart content."
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:131
+msgid "Notification Widget"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:132
+msgid "Sidebar Widget"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:138
+msgid "Show Wishlist Icon"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:145
+msgid "Wishlist Icon"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:175
+msgid "Icons Color"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:182
+msgid "Icons Hover Color"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:218
+msgid "Open search"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:274
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:283
+msgid "Log Out"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:288
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:297
+msgid "Log In"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:324
+msgid "View Cart"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/class-widget-header-icons.php:337
+msgid "No products added!"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/index.php:77
+msgid "All"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/index.php:78
+msgid "Posts"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/index.php:79
+msgid "Pages"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/index.php:82
+msgid "Products"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/index.php:85
+msgid "Services"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-icons/index.php:92
+msgid "Search..."
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:15
+msgid "Header Menu"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:52
+msgid "Enable One Page Menu"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:73
+msgid "Menu Layout"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:77
+msgid "Horizontal"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:78
+msgid "Vertical"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/header-menu/class-widget-header-menu.php:83
+msgid "Enable Mobile Hamburger Menu"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:15
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:37
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:46
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:49
+msgid "Logo"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:34
+msgid "Logo Type"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:38
+msgid "Custom Image"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:40
+msgid "Title and Description"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:50
+msgid "Light Logo"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:57
+msgid "Image"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:63
+msgid "Image Width (px)"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:81
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:275
+#: ../modules/site-title/customizer/index.php:30
+msgid "Site Title"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:88
+#: ../modules/site-tagline/customizer/index.php:30
+msgid "Site Tagline"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:95
+msgid "Alignment?"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:114
+msgid "Site Title Color"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:120
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:161
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:193
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:234
+msgid "Item Color"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:123
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:137
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:151
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:196
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:210
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:224
+msgid "Theme Primary"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:124
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:138
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:152
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:197
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:211
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:225
+msgid "Theme Secondary"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:125
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:139
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:153
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:198
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:212
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:226
+msgid "Theme Tertiary"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:126
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:140
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:154
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:199
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:213
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:227
+msgid "Custom Color"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:134
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:169
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:207
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:242
+msgid "BG Color"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:148
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:177
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:221
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:250
+#: ../modules/typography/customizer/settings/body-typography.php:185
+msgid "Border Color"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:186
+msgid "Site Description Color"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:266
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:283
+msgid "Use theme default font family?"
+msgstr ""
+
+#: ../modules/menu/elementor/widgets/logo/class-widget-logo.php:292
+msgid "Site Description"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:127
+#, php-format
+msgid "%s (Invalid)"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:131
+#, php-format
+msgid "%s (Pending)"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:145
+msgid "sub item"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:162
+msgid "Move up"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:179
+msgid "Move down"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:199
+msgid "Edit menu item"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:200
+msgid "Edit"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:211
+msgid "URL"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:218
+msgid "Navigation Label"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:224
+msgid "Title Attribute"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:231
+msgid "Open link in a new tab"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:236
+msgid "CSS Classes (optional)"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:242
+msgid "Link Relationship (XFN)"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:248
+msgid "Description"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:250
+msgid ""
+"The description will be displayed in the menu if the current theme "
+"supports it."
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:258
+msgid "Custom Label"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:266
+msgid "Custom Label Type"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:268
+msgid "BG Red Text White "
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:269
+msgid "BG Green Text White"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:270
+msgid "BG Blue Text White"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:271
+msgid "BG White Text Black"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:272
+msgid "BG Black Text White"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:280
+msgid "Menu Icon"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:288
+msgid "Menu Image"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:290
+msgid "Please use image url"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:297
+msgid "Menu Icon / Image Position"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:300
+msgid "Top - Left"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:302
+msgid "Top - Right"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:303
+msgid "Top - Center"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:305
+msgid "Please select image position"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:312
+msgid "Child Menu Animation"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:315
+msgid "bigEntrance"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:316
+msgid "bounce"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:317
+msgid "bounceIn"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:318
+msgid "bounceInDown"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:319
+msgid "bounceInLeft"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:320
+msgid "bounceInRight"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:321
+msgid "bounceInUp"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:322
+msgid "bounceOut"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:323
+msgid "bounceOutDown"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:324
+msgid "bounceOutLeft"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:325
+msgid "bounceOutRight"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:326
+msgid "bounceOutUp"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:327
+msgid "expandOpen"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:328
+msgid "expandUp"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:329
+msgid "fadeIn"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:330
+msgid "fadeInDown"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:331
+msgid "fadeInDownBig"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:332
+msgid "fadeInLeft"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:333
+msgid "fadeInLeftBig"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:334
+msgid "fadeInRight"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:335
+msgid "fadeInRightBig"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:336
+msgid "fadeInUp"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:337
+msgid "fadeInUpBig"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:338
+msgid "fadeOut"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:339
+msgid "fadeOutDownBig"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:340
+msgid "fadeOutLeft"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:341
+msgid "fadeOutLeftBig"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:342
+msgid "fadeOutRight"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:343
+msgid "fadeOutUp"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:344
+msgid "fadeOutUpBig"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:345
+msgid "flash"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:346
+msgid "flip"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:347
+msgid "flipInX"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:348
+msgid "flipInY"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:349
+msgid "flipOutX"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:350
+msgid "flipOutY"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:351
+msgid "floating"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:352
+msgid "hatch"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:353
+msgid "hinge"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:354
+msgid "lightSpeedIn"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:355
+msgid "lightSpeedOut"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:356
+msgid "pullDown"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:357
+msgid "pullUp"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:358
+msgid "pulse"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:359
+msgid "rollIn"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:360
+msgid "rollOut"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:361
+msgid "rotateIn"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:362
+msgid "rotateInDownLeft"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:363
+msgid "rotateInDownRight"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:364
+msgid "rotateInUpLeft"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:365
+msgid "rotateInUpRight"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:366
+msgid "rotateOut"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:367
+msgid "rotateOutDownRight"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:368
+msgid "rotateOutUpLeft"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:369
+msgid "rotateOutUpRight"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:370
+msgid "shake"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:371
+msgid "slideDown"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:372
+msgid "slideExpandUp"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:373
+msgid "slideLeft"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:374
+msgid "slideRight"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:375
+msgid "slideUp"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:376
+msgid "stretchLeft"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:377
+msgid "stretchRight"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:378
+msgid "swing"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:379
+msgid "tada"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:380
+msgid "tossing"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:381
+msgid "wobble"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:382
+msgid "fadeOutDown"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:383
+msgid "fadeOutRightBig"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:384
+msgid "rotateOutDownLeft"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:391
+msgid "Please select child menu animation."
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:400
+msgid "Move"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:401
+msgid "Up one"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:402
+msgid "Down one"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:405
+msgid "To the top"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:413
+#, php-format
+msgid "Original: %s"
+msgstr ""
+
+#: ../modules/menu/walker/backend-menu-walker.php:450
+msgid "Cancel"
+msgstr ""
+
+#: ../modules/post/customizer/index.php:30
+msgid "Single Post"
+msgstr ""
+
+#: ../modules/sidebar/customizer/index.php:35
+msgid "Site Sidebar"
+msgstr ""
+
+#: ../modules/sidebar/customizer/index.php:49
+msgid "Settings"
+msgstr ""
+
+#: ../modules/sidebar/customizer/index.php:64
+msgid "Widget Areas"
+msgstr ""
+
+#: ../modules/sidebar/customizer/index.php:66
+msgid ""
+"Widgets are independent sections of content that can be placed into "
+"widgetized areas provided by your theme (commonly lled sidebars)."
+msgstr ""
+
+#: ../modules/sidebar/customizer/settings/content.php:33
+msgid "Widget Content"
+msgstr ""
+
+#: ../modules/sidebar/customizer/settings/global.php:43
+msgid "Global Sidebar"
+msgstr ""
+
+#: ../modules/sidebar/customizer/settings/global.php:62
+msgid "Global Sidebar Layout"
+msgstr ""
+
+#: ../modules/sidebar/customizer/settings/global.php:66
+msgid "Without Sidebar"
+msgstr ""
+
+#: ../modules/sidebar/customizer/settings/global.php:70
+msgid "With Left Sidebar"
+msgstr ""
+
+#: ../modules/sidebar/customizer/settings/global.php:74
+msgid "With Right Sidebar"
+msgstr ""
+
+#: ../modules/sidebar/customizer/settings/global.php:95
+msgid "Hide Standard Sidebar"
+msgstr ""
+
+#: ../modules/sidebar/customizer/settings/global.php:118
+msgid "Enable Toggle Sidebar"
+msgstr ""
+
+#: ../modules/sidebar/customizer/settings/global.php:141
+msgid "Enable option for toggle open"
+msgstr ""
+
+#: ../modules/sidebar/customizer/settings/global.php:142
+msgid "Toogle View"
+msgstr ""
+
+#: ../modules/sidebar/customizer/settings/title.php:33
+msgid "Widget Title"
+msgstr ""
+
+#: ../modules/site-icon/customizer/index.php:30
+msgid "Site Icon"
+msgstr ""
+
+#: ../modules/site-loader/customizer/index.php:40
+msgid "Loader"
+msgstr ""
+
+#: ../modules/site-loader/customizer/index.php:61
+msgid "Enable Loader"
+msgstr ""
+
+#: ../modules/site-loader/customizer/index.php:84
+msgid "Select Loader"
+msgstr ""
+
+#: ../modules/site-loader/customizer/index.php:105
+msgid "Upload Loader Image"
+msgstr ""
+
+#: ../modules/site-loader/layouts/custom-loader/index.php:40
+msgid "Custom Loader"
+msgstr ""
+
+#: ../modules/site-loader/layouts/loader-1/index.php:38
+msgid "Loader 1"
+msgstr ""
+
+#: ../modules/site-loader/layouts/transition-1/index.php:37
+msgid "Transition 1"
+msgstr ""
+
+#: ../modules/site-logo/customizer/index.php:30
+msgid "Site Logo"
+msgstr ""
+
+#: ../modules/site-logo/customizer/index.php:56
+msgid "Alternate Logo"
+msgstr ""
+
+#: ../modules/site-logo/customizer/index.php:63
+#: ../modules/site-logo/customizer/index.php:67
+msgid "Select logo"
+msgstr ""
+
+#: ../modules/site-logo/customizer/index.php:64
+msgid "Change logo"
+msgstr ""
+
+#: ../modules/site-logo/customizer/index.php:66
+msgid "No logo selected"
+msgstr ""
+
+#: ../modules/site-logo/customizer/index.php:68
+msgid "Choose logo"
+msgstr ""
+
+#: ../modules/site-popup/customizer/index.php:41
+msgid "Popup"
+msgstr ""
+
+#: ../modules/site-popup/customizer/index.php:62
+msgid "Enable Popup"
+msgstr ""
+
+#: ../modules/site-popup/customizer/index.php:98
+msgid "Select Popup"
+msgstr ""
+
+#: ../modules/site-popup/customizer/index.php:118
+msgid "Popup Display Conditions"
+msgstr ""
+
+#: ../modules/site-popup/customizer/index.php:120
+msgid "All Pages"
+msgstr ""
+
+#: ../modules/site-popup/customizer/index.php:121
+msgid "Specific Pages"
+msgstr ""
+
+#: ../modules/site-popup/customizer/index.php:157
+msgid "Select Specific Pages"
+msgstr ""
+
+#: ../modules/site-popup/customizer/index.php:177
+msgid "Exclude Specific Pages"
+msgstr ""
+
+#: ../modules/site-popup/layouts/template.php:33
+#: ../modules/site-popup/layouts/template.php:37
+msgid "No template selected for the popup."
+msgstr ""
+
+#: ../modules/site-to-top/customizer/index.php:37
+msgid "To Top"
+msgstr ""
+
+#: ../modules/site-to-top/customizer/index.php:58
+msgid "Enable To Top"
+msgstr ""
+
+#: ../modules/skin/customizer/index.php:34
+msgid "Site Skin"
+msgstr ""
+
+#: ../modules/skin/customizer/settings/background-color.php:48
+msgid "Main Background Color"
+msgstr ""
+
+#: ../modules/skin/customizer/settings/primary-color.php:48
+msgid "Primary Color"
+msgstr ""
+
+#: ../modules/skin/customizer/settings/secondary-color.php:48
+msgid "Secondary Color"
+msgstr ""
+
+#: ../modules/skin/customizer/settings/tertiary-color.php:48
+msgid "Tertiary Color"
+msgstr ""
+
+#: ../modules/typography/customizer/index.php:34
+msgid "Site Typography"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/body-typography.php:70
+msgid "Body Content Typography"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/body-typography.php:91
+msgid "Body"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/body-typography.php:128
+msgid "Heading Color"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/body-typography.php:147
+msgid "Link Color"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/body-typography.php:166
+msgid "Link Hover Color"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/body-typography.php:204
+msgid "Accent Text Color"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/h1-typography.php:51
+msgid "H1 Typography"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/h1-typography.php:72
+msgid "H1 Tag"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/h2-typography.php:50
+msgid "H2 Typography"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/h2-typography.php:71
+msgid "H2 Tag"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/h3-typography.php:50
+msgid "H3 Typography"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/h3-typography.php:71
+msgid "H3 Tag"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/h4-typography.php:50
+msgid "H4 Typography"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/h4-typography.php:71
+msgid "H4 Tag"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/h5-typography.php:50
+msgid "H5 Typography"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/h5-typography.php:71
+msgid "H5 Tag"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/h6-typography.php:50
+msgid "H6 Typography"
+msgstr ""
+
+#: ../modules/typography/customizer/settings/h6-typography.php:71
+msgid "H6 Tag"
+msgstr ""
+
+#: ../post-types/footer-post-type.php:29
+#: ../post-types/footer-post-type.php:31
+msgid "Footers"
+msgstr ""
+
+#: ../post-types/footer-post-type.php:32
+msgid "Add Footer"
+msgstr ""
+
+#: ../post-types/footer-post-type.php:33
+msgid "Add New Footer"
+msgstr ""
+
+#: ../post-types/footer-post-type.php:34
+#: ../post-types/footer-post-type.php:35
+msgid "Edit Footer"
+msgstr ""
+
+#: ../post-types/footer-post-type.php:36
+msgid "New Footer"
+msgstr ""
+
+#: ../post-types/footer-post-type.php:37
+#: ../post-types/footer-post-type.php:38
+msgid "View Footer"
+msgstr ""
+
+#: ../post-types/footer-post-type.php:39
+msgid "Search Footers"
+msgstr ""
+
+#: ../post-types/footer-post-type.php:40
+msgid "No Footers found"
+msgstr ""
+
+#: ../post-types/footer-post-type.php:41
+msgid "No Footers found in Trash"
+msgstr ""
+
+#: ../post-types/header-post-type.php:29
+#: ../post-types/header-post-type.php:31
+msgid "Headers"
+msgstr ""
+
+#: ../post-types/header-post-type.php:32
+msgid "Add Header"
+msgstr ""
+
+#: ../post-types/header-post-type.php:33
+msgid "Add New Header"
+msgstr ""
+
+#: ../post-types/header-post-type.php:34
+#: ../post-types/header-post-type.php:35
+msgid "Edit Header"
+msgstr ""
+
+#: ../post-types/header-post-type.php:36
+msgid "New Header"
+msgstr ""
+
+#: ../post-types/header-post-type.php:37
+#: ../post-types/header-post-type.php:38
+msgid "View Header"
+msgstr ""
+
+#: ../post-types/header-post-type.php:39
+msgid "Search Headers"
+msgstr ""
+
+#: ../post-types/header-post-type.php:40
+msgid "No Headers found"
+msgstr ""
+
+#: ../post-types/header-post-type.php:41
+msgid "No Headers found in Trash"
+msgstr ""

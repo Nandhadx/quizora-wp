@@ -1,0 +1,1773 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ndxstudio Directory Addon\n"
+"POT-Creation-Date: 2026-04-18 17:17+0530\n"
+"PO-Revision-Date: 2019-06-06 18:59+0530\n"
+"Last-Translator: Admin <admin@ndxstudio.com>\n"
+"Language-Team: Ndxstudio Team\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+"X-Poedit-KeywordsList: "
+"_;gettext;gettext_noop;__;_e;esc_html__;esc_html_e;esc_attr__;esc_attr_e\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SearchPath-0: ..\n"
+
+#: ../custom-post-types/listings-post-type.php:75
+#: ../custom-post-types/listings-post-type.php:77
+#: ../custom-post-types/listings-post-type.php:87
+#: ../custom-post-types/taxonomy-custom-fields.php:46
+#: ../ndxstudio-portfolio.php:78
+#, php-format
+msgid "%1$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:76
+#, php-format
+msgid "All %1$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:78
+msgid "Add New"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:79
+#, php-format
+msgid "Add New %1$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:80
+#, php-format
+msgid "Edit %1$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:81
+#, php-format
+msgid "New %1$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:82
+#, php-format
+msgid "View %1$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:83
+#, php-format
+msgid "Search %1$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:84
+#, php-format
+msgid "No %1$s found"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:85
+#, php-format
+msgid "No %1$s found in Trash"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:86
+#, php-format
+msgid "Parent %1$s:"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:93
+#, php-format
+msgid "This is custom post type %1$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:151
+#: ../custom-post-types/listings-post-type.php:164
+#, php-format
+msgid "%1$s Categories"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:152
+#: ../ndxstudio-portfolio.php:194 ../ndxstudio-portfolio.php:208
+#, php-format
+msgid "%1$s Category"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:153
+#, php-format
+msgid "Search %1$s Categories"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:154
+#, php-format
+msgid "Popular %1$s Categories"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:155
+#, php-format
+msgid "All %1$s Categories"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:156
+#: ../custom-post-types/listings-post-type.php:157
+#, php-format
+msgid "Parent %1$s Category"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:158
+#, php-format
+msgid "Edit %1$s Category"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:159
+#, php-format
+msgid "Update %1$s Category"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:160
+#, php-format
+msgid "Add New %1$s Category"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:161
+#, php-format
+msgid "New %1$s Category"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:162
+#: ../custom-post-types/listings-post-type.php:189
+msgid "Add or remove"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:163
+#: ../custom-post-types/listings-post-type.php:190
+msgid "Choose from most used"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:178
+#: ../custom-post-types/listings-post-type.php:179
+#: ../custom-post-types/listings-post-type.php:191
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:276
+#: ../ndxstudio-portfolio.php:209
+#, php-format
+msgid "%1$s %2$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:180
+#, php-format
+msgid "Search %1$s %2$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:181
+#, php-format
+msgid "Popular %1$s %2$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:182
+#, php-format
+msgid "All %1$s %2$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:183
+#: ../custom-post-types/listings-post-type.php:184
+#, php-format
+msgid "Parent %1$s %2$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:185
+#, php-format
+msgid "Edit %1$s %2$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:186
+#, php-format
+msgid "Update %1$s %2$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:187
+#, php-format
+msgid "Add New %1$s %2$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:188
+#, php-format
+msgid "New %1$s %2$s"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:313
+#, php-format
+msgid "%1$s Options"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:324
+#: ../custom-post-types/taxonomy-custom-fields.php:57
+#: ../custom-post-types/taxonomy-custom-fields.php:143
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:170
+#: ../settings/settings-archives-utils.php:131 ../utils/utils-fields.php:32
+#: ../utils/utils-fields.php:33 ../utils/utils-fields.php:59
+#: ../utils/utils-fields.php:60
+msgid "Image"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:325 ../utils/utils-fields.php:29
+#: ../utils/utils-fields.php:56
+msgid "Title"
+msgstr ""
+
+#: ../custom-post-types/listings-post-type.php:326
+msgid "Author"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/listing-default-metabox.php:16
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:34
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:34
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:40
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:34
+#: ../page-builders/elementor/widgets/single-page/feature-details-list.php:33
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:34
+#: ../page-builders/elementor/widgets/single-page/features.php:34
+#: ../page-builders/elementor/widgets/single-page/post-date.php:34
+#: ../page-builders/elementor/widgets/single-page/social-links.php:34
+#: ../page-builders/elementor/widgets/single-page/taxonomy.php:36
+#: ../page-builders/elementor/widgets/single-page/utils.php:35
+#: ../settings/settings.php:10
+msgid "General"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/listing-default-metabox.php:21
+#: ../custom-post-types/metaboxes/tabs/features.php:3
+msgid "Features"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/listing-default-metabox.php:26
+msgid "Information"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/contact-info.php:2
+msgid "Client"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/contact-info.php:8
+msgid "Services"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/contact-info.php:14
+msgid "Team"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/contact-info.php:21
+msgid "Social Details"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/features.php:9
+msgid "Note:"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/features.php:11
+msgid "Use icon or image don't use both."
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/features.php:12
+msgid ""
+"First field with numeric value is the tab id of this features item, which "
+"can be used in search form."
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/features.php:13
+#, php-format
+msgid "Don't change the order of items for other %1$s."
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/features.php:14
+#, php-format
+msgid ""
+"If anyone of the %1$s doesn't have any particular item add that with empty "
+"value, so that features search field will work correctly."
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/general.php:3
+msgid "Page Template"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/general.php:12
+msgid "Featured Item"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/general.php:20
+msgid "If you like to set this item as featured, choose \"Yes\""
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/general.php:28
+msgid "Excerpt Title"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/general.php:31
+#, php-format
+msgid "Add Excerpt title for your %1$s here."
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/general.php:36
+#: ../custom-post-types/metaboxes/tabs/general.php:49
+msgid "Select Icon"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/general.php:52
+#: ../utils/utils-fields.php:35 ../utils/utils-fields.php:62
+msgid "Remove"
+msgstr ""
+
+#: ../custom-post-types/metaboxes/tabs/general.php:56
+msgid "Upload or choose an icon from media library"
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:45
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:112
+msgid "Category"
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:61
+#: ../custom-post-types/taxonomy-custom-fields.php:72
+#: ../custom-post-types/taxonomy-custom-fields.php:151
+#: ../custom-post-types/taxonomy-custom-fields.php:169
+msgid "Add Image"
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:64
+msgid ""
+"This image will be used for \"Taxonomy\" listing or single page shortcodes."
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:68
+#: ../custom-post-types/taxonomy-custom-fields.php:161
+msgid "Icon Image"
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:75
+msgid ""
+"This icon image will be used for \"Taxonomy\" listing or single page "
+"shortcodes."
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:79
+#: ../custom-post-types/taxonomy-custom-fields.php:179
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:171
+#: ../settings/settings-archives-utils.php:132
+msgid "Icon"
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:81
+msgid ""
+"This icon will be used for \"Taxonomy\" listing or single page shortcodes."
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:85
+#: ../custom-post-types/taxonomy-custom-fields.php:190
+msgid "Icon Color"
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:87
+msgid ""
+"This icon color will be used for \"Taxonomy\" listing or single page "
+"shortcodes."
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:91
+#: ../custom-post-types/taxonomy-custom-fields.php:201
+msgid "Background Color"
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:93
+msgid ""
+"This background color will be used for \"Taxonomy\" listing or single page "
+"shortcodes."
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:152
+#: ../custom-post-types/taxonomy-custom-fields.php:170
+msgid "Remove Image"
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:155
+msgid "This image will be used for \"Taxonomy\" shortcodes."
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:173
+#, php-format
+msgid ""
+"This icon image will be used in \"Taxonomy\" shortcodes, %1$s listing & Maps."
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:184
+msgid "This icon will be used for both \"Taxonomy\" shortcodes & Maps."
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:195
+msgid "This icon color will be used for both \"Taxonomy\" shortcodes & Maps."
+msgstr ""
+
+#: ../custom-post-types/taxonomy-custom-fields.php:206
+#, php-format
+msgid ""
+"This background color will be used in \"Taxonomy\" shortcodes, %1$s listing "
+"& Maps."
+msgstr ""
+
+#: ../modules/media-images/metabox-tab-listing.php:3
+msgid "Add Images"
+msgstr ""
+
+#: ../modules/media-images/metabox-tab-listing.php:7
+#, php-format
+msgid "Add images for your %1$s here."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:18
+msgid "Portfolio - Media Images List"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:38
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:38
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:38
+#: ../page-builders/elementor/widgets/single-page/feature-details-list.php:37
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:38
+#: ../page-builders/elementor/widgets/single-page/features.php:38
+#: ../page-builders/elementor/widgets/single-page/post-date.php:38
+#: ../page-builders/elementor/widgets/single-page/social-links.php:38
+#: ../page-builders/elementor/widgets/single-page/taxonomy.php:40
+#: ../page-builders/elementor/widgets/single-page/utils.php:39
+#, php-format
+msgid "%1$s Id"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:40
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:40
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:40
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:40
+#: ../page-builders/elementor/widgets/single-page/features.php:40
+#: ../page-builders/elementor/widgets/single-page/post-date.php:40
+#: ../page-builders/elementor/widgets/single-page/social-links.php:40
+#: ../page-builders/elementor/widgets/single-page/taxonomy.php:42
+#: ../page-builders/elementor/widgets/single-page/utils.php:41
+#, php-format
+msgid ""
+"Provide %1$s id to display your item. No need to provide ID if it is used in "
+"%1$s single page."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:45
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:83
+#: ../page-builders/elementor/widgets/single-page/features.php:52
+#: ../settings/settings-archives-utils.php:71
+msgid "Columns"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:48
+msgid "One Column"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:49
+msgid "Two Column"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:50
+msgid "Three Column"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:51
+msgid "Four Column"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:52
+msgid "Five Column"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:54
+msgid "Choose any of the available column sizes."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:59
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:45
+msgid "Show Image Description"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:62
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:73
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:84
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:48
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:59
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:135
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:146
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:157
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:197
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:100
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:123
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:138
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:150
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:204
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:216
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:341
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:393
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:405
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:417
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:429
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:48
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:59
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:70
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:81
+#: ../page-builders/elementor/widgets/single-page/post-date.php:48
+#: ../page-builders/elementor/widgets/single-page/post-date.php:59
+#: ../page-builders/elementor/widgets/single-page/post-date.php:70
+#: ../page-builders/elementor/widgets/single-page/taxonomy.php:58
+#: ../page-builders/elementor/widgets/single-page/utils.php:49
+#: ../page-builders/elementor/widgets/single-page/utils.php:60
+#: ../page-builders/elementor/widgets/single-page/utils.php:71
+#: ../page-builders/elementor/widgets/single-page/utils.php:82
+#: ../page-builders/elementor/widgets/single-page/utils.php:93
+#: ../page-builders/elementor/widgets/single-page/utils.php:104
+msgid "False"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:63
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:74
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:85
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:49
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:60
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:136
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:147
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:158
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:198
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:101
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:124
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:139
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:151
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:205
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:217
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:342
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:394
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:406
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:418
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:430
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:49
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:60
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:71
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:82
+#: ../page-builders/elementor/widgets/single-page/post-date.php:49
+#: ../page-builders/elementor/widgets/single-page/post-date.php:60
+#: ../page-builders/elementor/widgets/single-page/post-date.php:71
+#: ../page-builders/elementor/widgets/single-page/taxonomy.php:59
+#: ../page-builders/elementor/widgets/single-page/utils.php:50
+#: ../page-builders/elementor/widgets/single-page/utils.php:61
+#: ../page-builders/elementor/widgets/single-page/utils.php:72
+#: ../page-builders/elementor/widgets/single-page/utils.php:83
+#: ../page-builders/elementor/widgets/single-page/utils.php:94
+#: ../page-builders/elementor/widgets/single-page/utils.php:105
+msgid "True"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:65
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:51
+msgid "Choose \"True\" if you like to show image description in carousel."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:70
+msgid "With Space"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:76
+msgid "Choose \"True\" if you like to have space between images."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:81
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:56
+msgid "Include Feature Image"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:87
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:62
+msgid "Choose \"True\" if you like to include featured image in this gallery."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:92
+msgid "Image Ids"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:94
+msgid ""
+"If you wish to display particular images only than give image positions ids "
+"separated by commas."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:99
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:67
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:247
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:89
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:59
+#: ../page-builders/elementor/widgets/single-page/features.php:66
+#: ../page-builders/elementor/widgets/single-page/post-date.php:78
+#: ../page-builders/elementor/widgets/single-page/social-links.php:45
+#: ../page-builders/elementor/widgets/single-page/taxonomy.php:66
+#: ../page-builders/elementor/widgets/single-page/utils.php:112
+msgid "Class"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images-list.php:101
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:69
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:249
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:91
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:61
+#: ../page-builders/elementor/widgets/single-page/features.php:68
+#: ../page-builders/elementor/widgets/single-page/post-date.php:80
+#: ../page-builders/elementor/widgets/single-page/social-links.php:47
+#: ../page-builders/elementor/widgets/single-page/taxonomy.php:68
+#: ../page-builders/elementor/widgets/single-page/utils.php:114
+msgid "If you wish you can add additional class name here."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:18
+msgid "Portfolio - Media Images"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:77
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:334
+msgid "Carousel Options"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:81
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:350
+msgid "Effect"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:84
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:353
+msgid "Default"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:85
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:354
+msgid "Fade"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:87
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:356
+msgid ""
+"Choose effect for your carousel. Slides Per View has to be 1 for Fade effect."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:92
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:362
+msgid "Auto Play"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:94
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:364
+msgid ""
+"Delay between transitions ( in ms ). Leave empty if you don't want to auto "
+"play."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:99
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:370
+msgid "Slides Per View"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:114
+msgid "Number slides of to show in view port."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:132
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:390
+msgid "Enable Loop Mode"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:138
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:396
+msgid "If you wish you can enable continous loop mode for your carousel."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:143
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:402
+msgid "Enable Mousewheel Control"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:149
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:408
+msgid "If you wish you can enable mouse wheel control for your carousel."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:154
+msgid "Enable Vertical Direction"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:160
+msgid "To make your slides to navigate vertically."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:165
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:235
+msgid "Pagination Type"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:168
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:111
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:169
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:238
+#: ../settings/settings-archives-utils.php:130
+msgid "None"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:169
+msgid "Bullets"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:170
+msgid "Fraction"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:171
+msgid "Progress Bar"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:172
+msgid "Scroll Bar"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:173
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:48
+msgid "Thumbnail"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:175
+msgid "Choose pagination type you like to use."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:180
+msgid "Number of Thumbnails"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:188
+msgid "Number of thumbnails to show."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:194
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:426
+msgid "Enable Arrow Pagination"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:200
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:432
+msgid "To enable arrow pagination."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:205
+msgid "Arrow Type"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:208
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:47
+#: ../settings/settings-archives-utils.php:20
+msgid "Type 1"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:209
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:48
+#: ../settings/settings-archives-utils.php:21
+msgid "Type 2"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:210
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:49
+#: ../settings/settings-archives-utils.php:22
+msgid "Type 3"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:212
+msgid "Choose arrow pagination type for your carousel."
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:217
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:438
+msgid "Space Between Sliders"
+msgstr ""
+
+#: ../modules/media-images/page-builders/elementor/sp-media-images.php:219
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:440
+msgid "Space between sliders can be given here."
+msgstr ""
+
+#: ../modules/media-images/register-module.php:49
+msgid "Media - Images"
+msgstr ""
+
+#: ../modules/media-images/shortcodes.php:154
+#: ../modules/media-images/shortcodes.php:328
+#: ../settings/settings-archives-utils.php:49
+#: ../shortcodes/shortcodes-singlepage.php:78
+msgid "Featured Image"
+msgstr ""
+
+#: ../modules/media-images/shortcodes.php:167
+#: ../modules/media-images/shortcodes.php:343
+#: ../modules/media-images/shortcodes.php:360
+msgid "Gallery Image"
+msgstr ""
+
+#: ../modules/media-images/shortcodes.php:201
+#: ../shortcodes/shortcodes-default.php:263 ../utils/utils-listings.php:748
+#: ../utils/utils.php:242
+msgid "Prev"
+msgstr ""
+
+#: ../modules/media-images/shortcodes.php:202
+#: ../shortcodes/shortcodes-default.php:264 ../utils/utils-listings.php:763
+#: ../utils/utils.php:257
+msgid "Next"
+msgstr ""
+
+#: ../modules/media-images/shortcodes.php:222
+msgid "Gallery Thumb"
+msgstr ""
+
+#: ../modules/media-images/shortcodes.php:254
+#: ../modules/media-images/shortcodes.php:380
+#: ../shortcodes/shortcodes-singlepage.php:89
+#: ../shortcodes/shortcodes-singlepage.php:122
+#: ../shortcodes/shortcodes-singlepage.php:258
+#: ../shortcodes/shortcodes-singlepage.php:331
+#: ../shortcodes/shortcodes-singlepage.php:383
+#: ../shortcodes/shortcodes-singlepage.php:492
+#: ../shortcodes/shortcodes-singlepage.php:578
+#: ../shortcodes/shortcodes-singlepage.php:654
+#, php-format
+msgid "Please provide %1$s id to display corresponding data!"
+msgstr ""
+
+#: ../modules/media-images/utils.php:37
+msgid "Media Title"
+msgstr ""
+
+#: ../modules/media-images/utils.php:54
+msgid "Upload Media"
+msgstr ""
+
+#: ../modules/media-images/utils.php:55
+msgid "Remove Media"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:19
+#, php-format
+msgid "%1$s Listing"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:44
+msgid "Type"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:51
+msgid "Choose type of layout you like to display."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:56
+msgid "Show Gallery in Image Popup"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:59
+msgid "No"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:60
+msgid "Yes"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:67
+msgid "Enable View Details Icon"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:69
+msgid "On"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:70
+msgid "Off"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:76
+msgid "Post Per Page"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:78
+msgid ""
+"Number of posts to show per page. Rest of the posts will be displayed in "
+"pagination."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:86
+#: ../page-builders/elementor/widgets/single-page/features.php:56
+#: ../settings/settings-archives-utils.php:77
+msgid "I Column"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:87
+#: ../page-builders/elementor/widgets/single-page/features.php:57
+#: ../settings/settings-archives-utils.php:78
+msgid "II Columns"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:88
+#: ../page-builders/elementor/widgets/single-page/features.php:58
+#: ../settings/settings-archives-utils.php:79
+msgid "III Columns"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:89
+#: ../page-builders/elementor/widgets/single-page/features.php:59
+msgid "IV Columns"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:91
+msgid "Number of columns you like to display your items."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:97
+#: ../settings/settings-archives-utils.php:101
+msgid "Apply Isotope"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:103
+msgid ""
+"Choose true if you like to apply isotope for your items.  Isotope won't work "
+"along with Carousel."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:108
+msgid "Isotope Filter"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:115
+msgid "Choose isotope filter you like to use."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:120
+msgid "Show Isotope Filter Count"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:130
+msgid ""
+"Choose \"True\", if you like to show total items count for all categories "
+"along with filters."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:135
+msgid "Apply Child Of"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:142
+msgid ""
+"If you wish to apply child of specified categories in filters, choose "
+"\"True\". If no categories specified in \"Filter Options\" this option won't "
+"work."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:147
+msgid "Featured Items"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:153
+msgid "Choose true if you like to display featured items."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:158
+#: ../settings/settings-archives-utils.php:114
+msgid "Excerpt Length"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:160
+msgid "Provide excerpt length here."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:166
+#: ../settings/settings-archives-utils.php:125
+msgid "Features Image or Icon"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:173
+msgid "Choose any of the option available to display features."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:179
+#: ../settings/settings-archives-utils.php:154
+msgid "Features Include"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:181
+#: ../settings/settings-archives-utils.php:159
+msgid ""
+"Give features id separated by comma. Only 4 maximum number of features "
+"allowed."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:187
+#: ../settings/settings-archives-utils.php:165
+msgid "No. Of Categories to Display"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:196
+#: ../settings/settings-archives-utils.php:189
+msgid "Number of categories you like to display on your items."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:201
+msgid "Apply Equal Height"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:208
+msgid "Apply equal height for you items."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:213
+msgid "Apply Custom Height"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:219
+msgid "Apply custom height for your entire section."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:224
+msgid "Height"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:226
+msgid "Provide height for your section in \"px\" here."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:239
+msgid "Numbered"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:240
+#: ../utils/utils-listings.php:739
+msgid "Load More"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:241
+msgid "Infinity"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:258
+msgid "Filter Options"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:262
+#, php-format
+msgid "%1$s Item Ids"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:264
+#, php-format
+msgid "Enter %1$s item ids separated by commas."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:269
+#, php-format
+msgid "%1$s Category Ids"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:271
+#, php-format
+msgid "Enter %1$s category ids separated by commas."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:278
+#, php-format
+msgid "Enter %1$s ids separated by commas"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:285
+msgid "Masonary Options"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:289
+msgid "One Column Items"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:291
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:298
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:305
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:312
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:319
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:326
+#, php-format
+msgid "Enter %1$s item positions separated by commas."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:296
+msgid "One Half Column Items"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:303
+msgid "One Third Column Items"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:310
+msgid "Two Third Column Items"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:317
+msgid "One Fourth Column Items"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:324
+msgid "Three Fourth Column Items"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:338
+msgid "Enable Carousel"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:344
+msgid ""
+"If you wish you can enable carousel for your item listings. Carousel won't "
+"work along with \"Isotope\" & \"Equal Height\" option."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:414
+msgid "Enable Bullet Pagination"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/default/class-listings-listing.php:420
+msgid "To enable bullet pagination."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:18
+msgid "Portfolio - Contact Details"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:45
+msgid "Include Email"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:51
+msgid "Choose \"True\" if you like to show email id in this shortcode."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:56
+msgid "Include Phone"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:62
+msgid "Choose \"True\" if you like to show phone in this shortcode."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:67
+msgid "Include Mobile"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:73
+msgid "Choose \"True\" if you like to show mobile in this shortcode."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:78
+msgid "Include Website"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/contact-details.php:84
+msgid "Choose \"True\" if you like to show website in this shortcode."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/feature-details-list.php:18
+msgid "Portfolio - Featured List"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/feature-details-list.php:43
+msgid "Show Client"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/feature-details-list.php:50
+msgid "Show Services"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/feature-details-list.php:57
+msgid "Show Category"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/feature-details-list.php:64
+msgid "Show Team"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/feature-details-list.php:71
+msgid "Show Social Links"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/feature-details-list.php:78
+msgid "Custom Class"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:18
+msgid "Portfolio - Featured Image"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:45
+msgid "Thumbnail Sizes"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:49
+msgid "Medium"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:50
+msgid "Medium Large"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:51
+msgid "Large"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:52
+msgid "Full"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/featured-image.php:54
+msgid "Choose any of the above image sizes."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/features.php:18
+msgid "Portfolio - Features"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/features.php:45
+msgid "Include"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/features.php:47
+msgid ""
+"If you like, you can include only certain items. Leave empty if you like to "
+"display all."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/features.php:55
+msgid "No Column"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/features.php:61
+#, php-format
+msgid "Number of columns you like to display your %1$s."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/post-date.php:18
+msgid "Portfolio - Post Date"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/post-date.php:45
+msgid "Include Post Time"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/post-date.php:51
+msgid "Choose \"True\" if you like to display post time along with date."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/post-date.php:56
+msgid "With Label"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/post-date.php:62
+msgid "Choose \"True\" if you like to display label along with date."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/post-date.php:67
+msgid "With Icon"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/post-date.php:73
+msgid "Choose \"True\" if you like to display icon along with date."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/social-links.php:18
+msgid "Portfolio - Social Links"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/taxonomy.php:18
+msgid "Portfolio - Taxonomy"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/taxonomy.php:47
+msgid "Taxonomy"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/taxonomy.php:50
+msgid "Choose type of taxonomy you would like to display."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/taxonomy.php:55
+msgid "Show Label"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/taxonomy.php:61
+msgid "Choose \"True\" if you like to show label."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:18
+msgid "Portfolio - Utils"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:46
+msgid "Show Title"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:52
+msgid "Choose \"True\" if you like to show title."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:57
+msgid "Show Favourite"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:63
+msgid "Choose \"True\" if you like to show favourite option."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:68
+msgid "Show Excerpt"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:74
+msgid "Choose \"True\" if you like to show excerpt."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:79
+msgid "Show Categories"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:85
+msgid "Choose \"True\" if you like to show categories."
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:90
+#, php-format
+msgid "Show %1$s"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:96
+#, php-format
+msgid "Choose \"True\" if you like to show %1$s"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:101
+msgid "Show Social links"
+msgstr ""
+
+#: ../page-builders/elementor/widgets/single-page/utils.php:107
+msgid "Choose \"True\" if you like to show social share option."
+msgstr ""
+
+#: ../script-and-styles.php:57 ../script-and-styles.php:176
+msgid "No Results Found!"
+msgstr ""
+
+#: ../script-and-styles.php:63
+msgid "To get GPS location please fill address."
+msgstr ""
+
+#: ../script-and-styles.php:64
+msgid "Please add latitude and longitude"
+msgstr ""
+
+#: ../script-and-styles.php:65
+msgid "Confirm to import listings"
+msgstr ""
+
+#: ../script-and-styles.php:197
+msgid "Purchased"
+msgstr ""
+
+#: ../script-and-styles.php:198
+msgid "Something Went Wrong"
+msgstr ""
+
+#: ../script-and-styles.php:199
+msgid "Please make sure you have added output shortcode."
+msgstr ""
+
+#: ../script-and-styles.php:200
+#, php-format
+msgid "%1$s Printer"
+msgstr ""
+
+#: ../script-and-styles.php:201
+msgid "Please login"
+msgstr ""
+
+#: ../script-and-styles.php:202
+msgid "No more posts to load!"
+msgstr ""
+
+#: ../settings/settings-archives-utils.php:13
+msgid "Types"
+msgstr ""
+
+#: ../settings/settings-archives-utils.php:37
+#, php-format
+msgid "Choose type for your %1$s archive pages."
+msgstr ""
+
+#: ../settings/settings-archives-utils.php:44
+msgid "Gallery"
+msgstr ""
+
+#: ../settings/settings-archives-utils.php:64
+#, php-format
+msgid "Choose gallery type for your %1$s archive pages."
+msgstr ""
+
+#: ../settings/settings-archives-utils.php:94
+#, php-format
+msgid "Choose column for your %1$s archive pages."
+msgstr ""
+
+#: ../settings/settings-archives-utils.php:108
+#, php-format
+msgid ""
+"If you like to apply isotope for your %1$s archive pages, check this options."
+msgstr ""
+
+#: ../settings/settings-archives-utils.php:119
+#, php-format
+msgid "Provide excerpt length for your %1$s archive pages."
+msgstr ""
+
+#: ../settings/settings-archives-utils.php:147
+#, php-format
+msgid "Choose features image or icon to use for your %1$s archive pages."
+msgstr ""
+
+#: ../settings/settings-archives-utils.php:196
+msgid "This setting is applicable for all archive pages."
+msgstr ""
+
+#: ../settings/settings-archives-utils.php:200
+#: ../settings/settings-general-utils.php:60
+#: ../settings/settings-label-utils.php:57
+#: ../settings/settings-permalink-utils.php:49
+msgid "Save Settings"
+msgstr ""
+
+#: ../settings/settings-general-utils.php:13
+#, php-format
+msgid "%1$s Single Page Template"
+msgstr ""
+
+#: ../settings/settings-general-utils.php:28 ../utils/utils-fields.php:177
+msgid "Custom Template"
+msgstr ""
+
+#: ../settings/settings-general-utils.php:29 ../utils/utils-fields.php:178
+msgid "Default Template"
+msgstr ""
+
+#: ../settings/settings-general-utils.php:40 ../utils/utils-fields.php:191
+#, php-format
+msgid ""
+"If you like to build your %1$s single page by your own choose \"Custom "
+"Template\" else choose one of the predefined templates created using "
+"\"Portfolio Single Page Template\"."
+msgstr ""
+
+#: ../settings/settings-general-utils.php:47
+msgid "Restrict Page View Counter Over User IP"
+msgstr ""
+
+#: ../settings/settings-general-utils.php:54
+msgid ""
+"YES! to restrict page view counter over user ip address. Second entry from "
+"same ip address will be restricted."
+msgstr ""
+
+#: ../settings/settings-label-utils.php:17
+#: ../settings/settings-label-utils.php:37
+#, php-format
+msgid "%1$s Singular Label"
+msgstr ""
+
+#: ../settings/settings-label-utils.php:21
+msgid "You can replace the \"Listing\" label as per your requirement."
+msgstr ""
+
+#: ../settings/settings-label-utils.php:27
+#: ../settings/settings-label-utils.php:47
+#, php-format
+msgid "%1$s Plural Label"
+msgstr ""
+
+#: ../settings/settings-label-utils.php:31
+msgid "You can replace the \"Listings\" label as per your requirement."
+msgstr ""
+
+#: ../settings/settings-label-utils.php:41
+msgid "You can replace the \"Amenity\" label as per your requirement."
+msgstr ""
+
+#: ../settings/settings-label-utils.php:51
+msgid "You can replace the \"Amenities\" label as per your requirement."
+msgstr ""
+
+#: ../settings/settings-permalink-utils.php:13
+#, php-format
+msgid "%1$s Slug"
+msgstr ""
+
+#: ../settings/settings-permalink-utils.php:18
+msgid ""
+"Do not use characters not allowed in links. Use, eg. listing After change go "
+"to Settings > Permalinks and click Save changes."
+msgstr ""
+
+#: ../settings/settings-permalink-utils.php:24
+#, php-format
+msgid "%1$s Category Slug"
+msgstr ""
+
+#: ../settings/settings-permalink-utils.php:29
+msgid ""
+"Do not use characters not allowed in links. Use, eg. listing-category After "
+"change go to Settings > Permalinks and click Save changes."
+msgstr ""
+
+#: ../settings/settings-permalink-utils.php:35
+#, php-format
+msgid "%1$s Amenity Slug"
+msgstr ""
+
+#: ../settings/settings-permalink-utils.php:40
+msgid ""
+"Do not use characters not allowed in links. Use, eg. listing-amenity After "
+"change go to Settings > Permalinks and click Save changes."
+msgstr ""
+
+#: ../settings/settings-permalink-utils.php:45
+msgid ""
+"Do not use characters not allowed in links. Use, eg. courses After change go "
+"to Settings > Permalinks and click Save changes."
+msgstr ""
+
+#: ../settings/settings-utils.php:16
+msgid "Options have been updated successfully!"
+msgstr ""
+
+#: ../settings/settings-utils.php:19
+msgid "No changes done!"
+msgstr ""
+
+#: ../settings/settings.php:14
+msgid "Labels"
+msgstr ""
+
+#: ../settings/settings.php:18
+msgid "Permalink"
+msgstr ""
+
+#: ../settings/settings.php:22
+msgid "Archives"
+msgstr ""
+
+#: ../shortcodes/shortcodes-singlepage.php:141
+msgid "Client: "
+msgstr ""
+
+#: ../shortcodes/shortcodes-singlepage.php:147
+msgid "Services: "
+msgstr ""
+
+#: ../shortcodes/shortcodes-singlepage.php:153
+msgid "Category: "
+msgstr ""
+
+#: ../shortcodes/shortcodes-singlepage.php:159
+msgid "Team: "
+msgstr ""
+
+#: ../shortcodes/shortcodes-singlepage.php:357
+msgid "Share:"
+msgstr ""
+
+#: ../shortcodes/shortcodes-singlepage.php:532
+msgid "Category:"
+msgstr ""
+
+#: ../shortcodes/shortcodes-singlepage.php:557
+#, php-format
+msgid "%1$s Taxonomy Image"
+msgstr ""
+
+#: ../shortcodes/shortcodes-singlepage.php:618
+msgid "Posted On: "
+msgstr ""
+
+#: ../utils/utils-admin.php:13 ../utils/utils-admin.php:34
+msgid "Image Preview"
+msgstr ""
+
+#: ../utils/utils-admin.php:15
+msgid "Image Preview Tooltip"
+msgstr ""
+
+#: ../utils/utils-fields.php:34 ../utils/utils-fields.php:61
+msgid "Upload"
+msgstr ""
+
+#: ../utils/utils-fields.php:49
+msgid "Add Feature"
+msgstr ""
+
+#: ../utils/utils-fields.php:115 ../utils/utils-fields.php:141
+msgid "Social Link"
+msgstr ""
+
+#: ../utils/utils-fields.php:130
+msgid "Add Social Item"
+msgstr ""
+
+#: ../utils/utils-fields.php:176
+msgid "Admin Option"
+msgstr ""
+
+#: ../utils/utils-fields.php:193
+#, php-format
+msgid ""
+"If you like to build your %1$s single page by your own choose \"Custom "
+"Template\" else choose one of the predefined templates created using "
+"\"Portfolio Single Page Template\". Get Admin support to build your \"Custom "
+"Template\""
+msgstr ""
+
+#: ../utils/utils-listings.php:367 ../utils/utils-listings.php:482
+msgid "No records found!"
+msgstr ""
+
+#: ../utils/utils-listings.php:433
+msgid "All"
+msgstr ""
+
+#: ../utils/utils-listings.php:538
+msgid "Featured"
+msgstr ""
+
+#: ../utils/utils-listings.php:598 ../utils/utils-listings.php:648
+msgid "View Details"
+msgstr ""
+
+#: ../utils/utils-listings.php:743
+msgid "Scroll to view more items"
+msgstr ""
+
+#: ../utils/utils-listings.php:823
+msgid "Unverified Nonce!"
+msgstr ""
+
+#: ../utils/utils-listings.php:837
+msgid "Name"
+msgstr ""
+
+#: ../utils/utils-listings.php:843
+msgid "Email"
+msgstr ""
+
+#: ../utils/utils-listings.php:846
+msgid "Email field is not valid!"
+msgstr ""
+
+#: ../utils/utils-listings.php:852
+msgid "Phone"
+msgstr ""
+
+#: ../utils/utils-listings.php:857
+msgid "Phone field is not valid!"
+msgstr ""
+
+#: ../utils/utils-listings.php:866
+msgid "Message"
+msgstr ""
+
+#: ../utils/utils-listings.php:899
+msgid "No contact emails found, contact administrator!"
+msgstr ""
+
+#: ../utils/utils-listings.php:909
+msgid " fields are Empty!"
+msgstr ""
+
+#: ../utils/utils-listings.php:1028
+#, php-format
+msgid "New message from %1$s - %2$s"
+msgstr ""
+
+#: ../utils/utils-listings.php:1030
+msgid "You have received a message from: "
+msgstr ""
+
+#: ../utils/utils-listings.php:1031
+msgid "Phone Number : "
+msgstr ""
+
+#: ../utils/utils-listings.php:1033
+#, php-format
+msgid "You can contact %1$s via email %2$s"
+msgstr ""
+
+#: ../utils/utils-listings.php:1042
+msgid "Message Sent Successfully!"
+msgstr ""
+
+#: ../utils/utils-listings.php:1050
+msgid "Something went wrong!. Please check your settings!."
+msgstr ""
+
+#: ../utils/utils-listings.php:1128
+msgid "Your subscribtion limit have been reached, please check your dashboard."
+msgstr ""
+
+#: ../utils/utils-listings.php:1139
+#, php-format
+msgid "You have already subscribed this %1$s."
+msgstr ""
+
+#: ../utils/utils-listings.php:1150
+msgid "You don't have any active package to send request."
+msgstr ""
+
+#: ../utils/utils.php:16 ../ndxstudio-portfolio.php:196
+msgid "Portfolio"
+msgstr ""
+
+#: ../utils/utils.php:17
+msgid "Portfolios"
+msgstr ""
+
+#: ../utils/utils.php:18
+msgid "Tag"
+msgstr ""
+
+#: ../utils/utils.php:19
+msgid "Tags"
+msgstr ""
+
+#: ../ndxstudio-portfolio.php:77
+msgid "Ndxstudio Portfolio Addon"
+msgstr ""
+
+#: ../ndxstudio-portfolio.php:138
+#, php-format
+msgid ""
+"%1$s requires %2$s or %3$s plugin to be installed and activated on your site"
+msgstr ""
+
+#: ../ndxstudio-portfolio.php:138
+msgid "Elementor Page Builder"
+msgstr ""
+
+#: ../ndxstudio-portfolio.php:141
+msgid "Dismiss this notice."
+msgstr ""
+
+#: ../ndxstudio-portfolio.php:156
+msgid "Portfolio Listings Single Page Template"
+msgstr ""
+
+#: ../ndxstudio-portfolio.php:196
+#, php-format
+msgid "Portfolio %1$s"
+msgstr ""

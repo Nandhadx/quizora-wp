@@ -1,0 +1,79 @@
+/*--------------------------------------------------------------*/
+    /* #region - Sticky Add-to-Cart Section */
+/*--------------------------------------------------------------*/
+
+    .ndxstudio-shop-single-sticky-addtocart-container { 
+        background-color: var(--ndxstudioBodyBGColor); float: left; opacity: 0; padding: 0 10px; 
+        position: fixed; left: 0; bottom: 0; visibility: hidden; width: 100%; 
+        -webkit-box-shadow: 0 0 10px rgba(var(--ndxstudioHeadAltColorRgb),0.15); 
+        box-shadow: 0 0 10px rgba(var(--ndxstudioHeadAltColorRgb),0.15); 
+        -webkit-transform: translateY(100%); transform: translateY(100%); 
+        -webkit-transition: all 300ms linear 0s; transition: all 300ms linear 0s; }
+
+    .ndxstudio-shop-single-sticky-addtocart-container.ndxstudio-shop-sticky-enabled { 
+        opacity: 1; visibility: visible; -webkit-transform: translateY(0); transform: translateY(0); }
+
+    .ndxstudio-shop-single-sticky-addtocart-container, #toTop.ndxstudio-shop-sticky-enabled { z-index: 99999; }
+
+    .ndxstudio-shop-single-sticky-addtocart-container .container > div,
+    .ndxstudio-shop-single-sticky-addtocart-thumbnail, .ndxstudio-shop-single-sticky-addtocart-info,
+    .ndxstudio-shop-single-sticky-addtocart-info > * { float: none; vertical-align: middle; }
+
+    .ndxstudio-shop-single-sticky-addtocart-container .container > div, .ndxstudio-shop-single-sticky-addtocart-info > * { 
+        display: inline-block; }
+
+    .ndxstudio-shop-single-sticky-addtocart-thumbnail, .ndxstudio-shop-single-sticky-addtocart-info { display: table-cell; }
+
+    .ndxstudio-shop-single-sticky-addtocart-info > *, .ndxstudio-shop-single-sticky-addtocart-section > *,
+    .ndxstudio-shop-single-sticky-addtocart-section a, .ndxstudio-shop-single-sticky-addtocart-section a.button,
+    .ndxstudio-shop-single-sticky-addtocart-section button, .ndxstudio-shop-single-sticky-addtocart-section button.button, .ndxstudio-shop-single-sticky-addtocart-section .button { margin: 5px 10px; }
+
+    .ndxstudio-shop-single-sticky-addtocart-section a, .ndxstudio-shop-single-sticky-addtocart-section a.button,
+    .ndxstudio-shop-single-sticky-addtocart-section button, .ndxstudio-shop-single-sticky-addtocart-section button.button, .ndxstudio-shop-single-sticky-addtocart-section .button { line-height: normal; padding: 0.5em 1em; }
+
+    .ndxstudio-shop-single-sticky-addtocart-container .container > div { padding: 10px 0; width: 50%; }
+
+    .ndxstudio-shop-single-sticky-addtocart-section { text-align: right; }
+
+    .ndxstudio-shop-single-sticky-addtocart-info > * { display: block; float: none !important; }
+
+    .ndxstudio-shop-single-sticky-addtocart-thumbnail { line-height: 0; max-width: 75px; width: 75px; }
+
+    .ndxstudio-shop-single-sticky-addtocart-thumbnail img { width: 100%; }
+
+    .ndxstudio-shop-single-sticky-addtocart-price ins { background: none; }
+
+    .ndxstudio-shop-single-sticky-addtocart-added { background-color: #77a464; color: var(--ndxstudioAccentTxtColor); 
+        font-size: var(--ndxstudioFontSize_Ext); line-height: normal; padding: 4px 12px; -webkit-border-radius: 3px; border-radius: 3px; }
+
+    .ndxstudio-shop-single-sticky-addtocart-section a.button.loading, .ndxstudio-shop-single-sticky-addtocart-section button.button.loading, .ndxstudio-shop-single-sticky-addtocart-section input.button.loading { padding-right: 20px; }
+
+    .ndxstudio-shop-single-sticky-addtocart-section a.add_to_cart_button.added { display: none; }
+
+    .ndxstudio-shop-single-sticky-addtocart-section a.added_to_cart.wc-forward { 
+        cursor: pointer; display: inline-block; float: none; position: relative; outline: none; }
+
+    .ndxstudio-shop-single-sticky-addtocart-section a.added_to_cart.wc-forward { color: var(--ndxstudioAccentTxtColor); }
+
+/* #endregion - Sticky Add-to-Cart Section */
+
+
+/*--------------------------------------------------------------
+ 	Responsive
+--------------------------------------------------------------*/
+
+    /*----*****---- << Mobile (Landscape) >> ----*****----*/
+
+    /* Common Styles for the devices below 767px width */
+    @media only screen and (max-width: 767px) {
+        .ndxstudio-shop-single-sticky-addtocart-container.ndxstudio-shop-sticky-enabled { display: none; }
+    }
+
+    /*----*****---- << Tablet (Portrait) >> ----*****----*/
+
+    /* Note: Design for a width of 768px */
+    @media only screen and (min-width:768px) and (max-width:1024px) {
+        .ndxstudio-shop-single-sticky-addtocart-info h3 { font-size: var(--ndxstudioFontSize_Base); }
+    }
+
+/* #endregion - Responsive */

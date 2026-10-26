@@ -1,0 +1,135 @@
+
+/* Default Template */
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-content-item { text-align: center; }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-image > span, 
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-image > a { 
+    -webkit-border-radius: var(--ndxstudioRadius_Zero); border-radius: var(--ndxstudioRadius_Zero); }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-media-group .ndxstudio-content-image-wrapper { margin-bottom: 0; }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-media-group .ndxstudio-content-image-wrapper + .ndxstudio-content-icon-wrapper { 
+    display: block; font-size: 60px; line-height: 0; margin-top: -8px; margin-bottom: -0.4em; 
+    -webkit-transform: translateY(-50%); transform: translateY(-50%); }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-content-item .ndxstudio-content-media-group .ndxstudio-content-icon-wrapper .ndxstudio-content-icon span { 
+    background-color: var(--ndxstudio-elementor-color-white); color: rgba(var(--ndxstudio-elementor-color-accent-rgb),0.85); 
+    font-size: 24px; height: 60px; width: 60px; -webkit-border-radius: 50%; border-radius: 50%; 
+    -webkit-box-shadow: 0 0 3px 0 rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.15); 
+    box-shadow: 0 0 3px 0 rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.15); }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-content-item:hover .ndxstudio-content-media-group .ndxstudio-content-icon-wrapper .ndxstudio-content-icon span { 
+    background-color: var(--ndxstudio-elementor-color-accent); color: var(--ndxstudio-elementor-color-white); }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-carousel-pagination-wrapper {
+    position: absolute;
+    bottom:150px;
+    width: 100%;
+    max-width: 1590px;
+    margin-left: auto;
+    margin-right: auto;
+    left: 0;
+    right: 0;
+    text-align:start;
+    padding:0 25px;
+}
+
+
+@media(max-width:1540px){
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-carousel-pagination-wrapper{  max-width: 1360px; padding: 0 20px; bottom:120px; }
+}
+
+@media(max-width:1280px){
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-carousel-pagination-wrapper{  max-width: 1160px;  }
+}
+
+@media(max-width:1024px){
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-carousel-pagination-wrapper{  max-width: 905px; bottom:75px;  }
+}
+
+@media(max-width:767px){
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-carousel-pagination-wrapper{  max-width: 617px; padding:0 10px;   }
+}
+
+@media(max-width:479px){
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-carousel-pagination-wrapper{  max-width: 440px; padding:0 10px;   }
+}
+
+
+/* Animation */
+
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-advanced-carousel-wrapper .swiper-slide .ndxstudio-heading-holder .ndxstudio-heading-title-wrapper .ndxstudio-heading-title, 
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-advanced-carousel-wrapper .swiper-slide .ndxstudio-heading-holder .ndxstudio-heading-content-wrapper, 
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-advanced-carousel-wrapper .swiper-slide .ndxstudio-button-holder, 
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-advanced-carousel-wrapper .swiper-slide .ndxstudio-heading-title .ndxstudio-heading-colored-elements {
+
+    opacity: 0; transform: translateY(40px) scale(0.96); filter: blur(8px); transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), filter 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-advanced-carousel-wrapper .swiper-slide.swiper-slide-active .ndxstudio-heading-holder .ndxstudio-heading-title-wrapper .ndxstudio-heading-title {
+
+    opacity: 1; transform: translateY(0) scale(1); filter: blur(0); transition-delay: 0.2s;
+}
+
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-advanced-carousel-wrapper .swiper-slide.swiper-slide-active .ndxstudio-heading-holder .ndxstudio-heading-content-wrapper {
+
+    opacity: 1; transform: translateY(0) scale(1); filter: blur(0); transition-delay: 0.6s;
+}
+
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-default .ndxstudio-advanced-carousel-wrapper .swiper-slide.swiper-slide-active .ndxstudio-button-holder {
+
+    opacity: 1; transform: translateY(0) scale(1); filter: blur(0); transition-delay: 1s;
+}
+
+
+
+
+
+
+
+/* Standard Template */
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item { 
+    text-align: center; -webkit-box-shadow: 0 0 1px 1px rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.15) inset; 
+    box-shadow: 0 0 1px 1px rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.15) inset; }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-media-group { margin-bottom: 0; }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-media-group { 
+    background-color: rgba(var(--ndxstudio-elementor-color-accent-rgb),0.25); }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-media-group,
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-group { padding: 20px; }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper,
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image,
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > a,
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > span { min-width: 100px; }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > a,
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > span { 
+    height: 100px; padding: 0; width: 100px; -webkit-border-radius: 50%; border-radius: 50%; 
+    -webkit-box-shadow: 0 0 2px rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.25); 
+    box-shadow: 0 0 2px rgba(var(--ndxstudio-elementor-color-secondary-rgb),0.25); }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > a img,
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-content-image-wrapper .ndxstudio-content-image > span img { 
+    height: 100%; object-fit: cover; object-position: center center; }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item:hover .ndxstudio-media-group { background-color: var(--ndxstudio-elementor-color-accent); }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-media-group .ndxstudio-content-title h5, 
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item .ndxstudio-media-group .ndxstudio-content-title h5 > a { 
+    color: var(--ndxstudio-elementor-color-accent); }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item:hover .ndxstudio-media-group .ndxstudio-content-title h5, 
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item:hover .ndxstudio-media-group .ndxstudio-content-title h5 > a { 
+    color: var(--ndxstudio-elementor-color-white); }
+
+.ndxstudio-advanced-carousel-holder.ndxstudio-rc-template-standard .ndxstudio-content-item:hover .ndxstudio-media-group .ndxstudio-content-title h5 > a:hover { 
+    color: var(--ndxstudio-elementor-color-black); }

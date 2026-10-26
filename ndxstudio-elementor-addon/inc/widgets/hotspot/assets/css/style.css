@@ -1,0 +1,203 @@
+/**
+    Hotspot trigger animations
+*/
+
+
+/* Animations */
+
+    @-webkit-keyframes ndxstudio-soft-beat {
+        0% { transform: scale(0.6); opacity: 0; }
+        50% { transform: scale(1.08); opacity: 1; }
+        75% { transform: scale(0.97); }
+        100% { transform: scale(1); }
+    }
+
+    @keyframes ndxstudio-soft-beat {
+        0% { transform: scale(0.6); opacity: 0; }
+        50% { transform: scale(1.08); opacity: 1; }
+        75% { transform: scale(0.97); }
+        100% { transform: scale(1); }
+    }
+
+    @-webkit-keyframes ndxstudio-expand {
+        0% { -webkit-transform: scale(.5); transform: scale(.5); opacity: 1; }
+        to { -webkit-transform: scale(1.5); transform: scale(1.5); opacity: 0; }
+    }
+
+    @keyframes ndxstudio-expand {
+        0% { -webkit-transform: scale(.5); transform: scale(.5); opacity: 1; }
+        to { -webkit-transform: scale(1.5); transform: scale(1.5); opacity: 0; }
+    }
+
+    @keyframes ripple {
+        0% { transform: scale(1); opacity: .8; }
+        45% { transform: scale(1.75); opacity: 0; border-width: 10; }
+    }
+
+
+/* Soft Beat */
+
+    .ndxstudio-hotspot-soft-beat { -webkit-animation: ndxstudio-soft-beat .7s infinite alternate; animation: ndxstudio-soft-beat .7s infinite alternate; 
+        -webkit-animation-timing-function: ease; animation-timing-function: ease; }
+
+/* Expand */
+
+    .ndxstudio-hotspot-expand:before { -webkit-animation: ndxstudio-expand 2s infinite; animation: ndxstudio-expand 2s infinite; }
+    .ndxstudio-hotspot-expand:before { position: absolute; z-index: -1; width: 100%; height: 100%; 
+        content: ''; opacity: 0; border-radius: inherit; background-color: inherit; }
+
+/* Overlay */
+
+    .ndxstudio-hotspot-overlay { -webkit-transition: opacity .2s; -o-transition: opacity .2s; transition: opacity .2s; opacity: .7; }
+    .ndxstudio-hotspot-item-active .ndxstudio-hotspot-overlay { opacity: 1; }
+
+/* Ripple */
+
+    .ndxstudio-hotspot-ripple:before { -webkit-animation: ripple 3s ease-out infinite; animation: ripple 3s ease-out infinite; }
+    .ndxstudio-hotspot-ripple:before { position: absolute; z-index: -1; width: 100%; height: 100%; 
+        content: ''; opacity: 0; border-width: 2px; border-style: solid; border-color: inherit; border-radius: inherit; }
+
+    .ndxstudio-hotspot-item-active .ndxstudio-hotspot-item-trigger.ndxstudio-hotspot-ripple:before { -webkit-animation-play-state: paused; animation-play-state: paused; }
+
+
+/**
+    Tooltip animations
+*/
+
+/* Scale */
+
+    .tippy-box[data-animation=scale][data-placement*=top] { transform-origin: bottom; }
+    .tippy-box[data-animation=scale][data-placement*=bottom] { transform-origin: top; }
+    .tippy-box[data-animation=scale][data-placement*=left] { transform-origin: right; }
+    .tippy-box[data-animation=scale][data-placement*=right] { transform-origin: left; }
+    .tippy-box[data-animation=scale][data-state=hidden] { transform: scale(.5); opacity: 0; }
+
+/* Perspective */
+
+    .tippy-box[data-animation=perspective][data-placement^=top] { transform-origin: bottom; }
+    .tippy-box[data-animation=perspective][data-placement^=top][data-state=visible] { transform: perspective(700px); }
+    .tippy-box[data-animation=perspective][data-placement^=top][data-state=hidden] { transform: perspective(700px) translateY(8px) rotateX(60deg); }
+
+    .tippy-box[data-animation=perspective][data-placement^=bottom] { transform-origin: top; }
+    .tippy-box[data-animation=perspective][data-placement^=bottom][data-state=visible] { transform: perspective(700px); }
+    .tippy-box[data-animation=perspective][data-placement^=bottom][data-state=hidden] { transform: perspective(700px) translateY(-8px) rotateX(-60deg); }
+
+    .tippy-box[data-animation=perspective][data-placement^=left] { transform-origin: right; }
+    .tippy-box[data-animation=perspective][data-placement^=left][data-state=visible] { transform: perspective(700px); }
+    .tippy-box[data-animation=perspective][data-placement^=left][data-state=hidden] { transform: perspective(700px) translateX(8px) rotateY(-60deg); }
+
+    .tippy-box[data-animation=perspective][data-placement^=right] { transform-origin: left; }
+    .tippy-box[data-animation=perspective][data-placement^=right][data-state=visible] { transform: perspective(700px); }
+    .tippy-box[data-animation=perspective][data-placement^=right][data-state=hidden] { transform: perspective(700px) translateX(-8px) rotateY(60deg); }
+
+    .tippy-box[data-animation=perspective][data-state=hidden] { opacity: 0; }
+
+/* Shift-away */
+
+    .tippy-box[data-animation=shift-away][data-state=hidden] { opacity: 0; }
+    .tippy-box[data-animation=shift-away][data-state=hidden][data-placement^=top] { transform: translateY(10px); }
+    .tippy-box[data-animation=shift-away][data-state=hidden][data-placement^=bottom] { transform: translateY(-10px); }
+    .tippy-box[data-animation=shift-away][data-state=hidden][data-placement^=left] { transform: translateX(10px); }
+    .tippy-box[data-animation=shift-away][data-state=hidden][data-placement^=right] { transform: translateX(-10px); }
+
+/* Shift-toward */
+
+    .tippy-box[data-animation=shift-toward][data-state=hidden] { opacity: 0; }
+    .tippy-box[data-animation=shift-toward][data-state=hidden][data-placement^=top] { transform: translateY(-10px); }
+    .tippy-box[data-animation=shift-toward][data-state=hidden][data-placement^=bottom] { transform: translateY(10px); }
+    .tippy-box[data-animation=shift-toward][data-state=hidden][data-placement^=left] { transform: translateX(-10px); }
+    .tippy-box[data-animation=shift-toward][data-state=hidden][data-placement^=right] { transform: translateX(10px); }
+
+
+/** 
+    Others 
+*/
+
+    .ndxstudio-hotspot-holder { position: relative; }
+    .ndxstudio-hotspot-holder .ndxstudio-hotspot-repeater-item { position: absolute; }
+
+    .ndxstudio-hotspot-item-trigger { 
+        position: relative; display: flex; align-items: center; flex-flow: row nowrap; -webkit-box-orient: horizontal; 
+        -webkit-box-direction: normal; justify-content: center; border-radius: var(--ndxstudioRadius_Full); padding: clamp(0.1875rem, 0.0212rem + 0.3469vw, 0.4375rem);/* 3 - 7 */
+        -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); 
+        cursor: pointer; -webkit-transform: translateZ(0); transform: translateZ(0); 
+        border-color: var(--ndxstudio-elementor-color-primary); background-color: rgb(var(--ndxstudioAccentTxtColorRgb),0.1);backdrop-filter: blur(7px);border: 1px solid rgb(var(--ndxstudioAccentTxtColorRgb),0.1); }
+    .ndxstudio-hotspot-item-trigger span{height: clamp(1.25rem, 0.7514rem + 1.6655vw, 2.75rem);/* 20 - 44 */ width: clamp(1.25rem, 0.7514rem + 1.6655vw, 2.75rem);/* 20 - 44 */ padding: 3px; background-color: var(--ndxstudioAccentTxtColor); border: 1px solid var(--ndxstudioBorderColor); display: flex; align-items: center; justify-content: center; border-radius: var(--ndxstudioRadius_Full);}
+
+    .ndxstudio-hotspot-item-trigger > .ndxstudio-hotspot-item-default:only-child { width: 25px; height: 25px; }
+
+    .ndxstudio-hotspot-item-trigger > .ndxstudio-hotspot-item-label { color: var(--ndxstudioAccentTxtColor); margin: 0; }
+
+    .ndxstudio-hotspot-item-trigger > *:not(:last-child) { margin: 0 10px 0 0; }
+
+
+/** 
+    Hotspot Item Default 
+*/
+
+    .ndxstudio-hotspot-item-trigger div[class*="ndxstudio-hotspot-item-"] { line-height: 1; display: inline-flex; align-items: center; 
+        justify-content: center; -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); 
+        color: var(--ndxstudio-elementor-color-white); }
+
+    .ndxstudio-hotspot-item-active .ndxstudio-hotspot-item-trigger .ndxstudio-hotspot-item-default { -webkit-transform: rotate(45deg); transform: rotate(45deg); }
+
+    
+/** 
+    Tool Tip 
+*/
+
+    .ndxstudio-hotspot-item-tooltip { display: none; visibility: hidden; }
+
+    .ndxstudio-hotspot-holder .tippy-box { 
+        padding: 0; border-radius: var(--ndxstudioRadius_Zero); background: transparent; }
+
+    .ndxstudio-hotspot-holder .tippy-box .tippy-content { 
+        padding: clamp(0.625rem, 0.4172rem + 0.694vw, 1.25rem);/* 10 - 20 */ background-color: var(--ndxstudioBodyBGColor); border-radius: var(--ndxstudioRadius_Zero); width: 280px; }
+
+    .ndxstudio-hotspot-holder .tippy-box .tippy-content > .ndxstudio-hotspot-image:not(:only-child) { 
+        display: inline-flex; margin-bottom: 20px; width: 100%; }
+    .ndxstudio-hotspot-holder .tippy-box .tippy-content > .ndxstudio-hotspot-image div{width: 100%; height: 100%;}
+    .ndxstudio-hotspot-holder .tippy-box .tippy-content > .ndxstudio-hotspot-image span{display: flex; height: 130px;}
+    .ndxstudio-hotspot-holder .tippy-box .tippy-content > .ndxstudio-hotspot-image span img{height: 100%; width: 100%; object-fit: cover; object-position: center;}
+
+    .ndxstudio-hotspot-holder .tippy-box .tippy-content h5 { 
+        color: var(--ndxstudio-elementor-color-primary); -webkit-transition: var(--ndxstudio-Ad-Transition); font-weight: var(--ndxstudioFontWeight_Ext);
+        transition: var(--ndxstudio-Ad-Transition); margin: 0 0 clamp(0.625rem, 0.4172rem + 0.694vw, 1.25rem);/* 10 - 20 */ font-size: clamp(1.125rem, 1.0971rem + 0.1274vw, 1.25rem); /* Min-18 & Max-20 */ }
+
+    .ndxstudio-hotspot-holder .tippy-box .tippy-content p { margin: 0; -webkit-transition: var(--ndxstudio-Ad-Transition); 
+        transition: var(--ndxstudio-Ad-Transition); }
+
+    .ndxstudio-hotspot-holder .tippy-box .tippy-arrow { color: var(--ndxstudioBodyBGColor); }
+
+    .ndxstudio-hotspot-holder .ndxstudio-tooltip-icons .ndxstudio-tooltip-icon-item{display: flex; gap: 10px; align-items: center; }
+    .ndxstudio-hotspot-holder .ndxstudio-tooltip-icons {display: flex; flex-wrap: wrap; align-items: start;gap: 20px; flex-direction:column; padding-bottom:20px;}
+    .ndxstudio-hotspot-holder .ndxstudio-tooltip-icons .ndxstudio-tooltip-icon-item .ndxstudio-icon,
+    .ndxstudio-hotspot-holder .ndxstudio-tooltip-icons .ndxstudio-tooltip-icon-item .ndxstudio-icon-text{color: var(--ndxstudioPrimaryColor); line-height: 1; }
+    .ndxstudio-hotspot-holder .ndxstudio-tooltip-icons .ndxstudio-tooltip-icon-item .ndxstudio-icon{font-size: var(--ndxstudioFontSize_Base);}
+    .ndxstudio-hotspot-holder .ndxstudio-tooltip-icons .ndxstudio-tooltip-icon-item .ndxstudio-icon-text a{ font-weight: var(--ndxstudioFontWeight_Base);}
+    .ndxstudio-hotspot-holder .ndxstudio-tooltip-icons .ndxstudio-tooltip-icon-item .ndxstudio-icon-text a:hover{color: rgb(var(--ndxstudioPrimaryColorRgb),0.7);}
+    .ndxstudio-hotspot-holder .tippy-content .ndxstudio-hotspot-link-2{ 
+        padding: 0; font-size: inherit; line-height: 1; color:var(--ndxstudioPrimaryColor); border: 0; position: relative; width: fit-content; display: inline; text-decoration: none; box-shadow: none; font-weight: var(--ndxstudioFontWeight_Ext);
+        background-image: linear-gradient(90deg, currentColor 50%, currentColor 50%); background-position: left calc(100% - 3px); background-size: 100% 1px; background-repeat: no-repeat; transition: background-size 0.3s ease-in-out, color 0.3s ease-in-out; background-color: transparent;
+    }
+    .ndxstudio-hotspot-holder  .tippy-content .ndxstudio-hotspot-link-2:hover{
+        color: var(--ndxstudioLinkHoverColor); background-color: transparent; background-size: 0 1px; background-position: right calc(100% - 3px);
+        background-image: linear-gradient(90deg, currentColor 50%, currentColor 50%); background-repeat: no-repeat; transition: background-size 0.3s ease-in-out, color 0.3s ease-in-out;
+    }
+
+    
+
+    @media(max-width:1024px){
+        .ndxstudio-hotspot-holder .ndxstudio-tooltip-icons{flex-direction: column; gap: 15px;}
+        .ndxstudio-hotspot-holder .tippy-box .tippy-content{width: 300px;}
+    }
+    @media(max-width:767px){
+        .ndxstudio-hotspot-item-trigger span{height: 10px; width: 10px; padding: 0;}
+        .ndxstudio-hotspot-item-trigger span img{display: none;}
+        .ndxstudio-hotspot-holder .tippy-box .tippy-content{max-width: 300px; width: 100%;}
+        .ndxstudio-hotspot-holder .tippy-box .tippy-content > .ndxstudio-hotspot-image span{height: 100%;}
+        .ndxstudio-hotspot-holder .tippy-box .tippy-content h5{grid-area: 1/2/1/3;}
+        .ndxstudio-hotspot-holder .tippy-box .ndxstudio-tooltip-icons{grid-area: 2/2/2/3;}
+        .ndxstudio-hotspot-holder .tippy-box .tippy-content > .ndxstudio-hotspot-image{margin: 0 !important; grid-area: 1/1/3/2;}
+        .ndxstudio-hotspot-holder .tippy-box .tippy-content > .ndxstudio-hotspot-image:not(:only-child){display:none;}
+    }

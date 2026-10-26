@@ -1,0 +1,43 @@
+
+/** 
+    Media - Image List Style
+*/
+
+.with-space .ndxstudio-listings-image-gallery-list { width: auto !important; margin: calc(-1 * clamp(0.3125rem, 0.1683rem + 0.641vw, 0.9375rem)); /* 5px - 15px */ }
+.with-space .ndxstudio-listings-image-gallery-list .ndxstudio-listings-image-gallery-item { padding: clamp(0.3125rem, 0.1683rem + 0.641vw, 0.9375rem); /* 5px - 15px */ }
+
+.ndxstudio-listings-image-gallery-list { display: flex; flex-wrap: wrap; }
+.ndxstudio-listings-image-gallery-list .ndxstudio-listings-image-gallery-item { box-sizing: border-box; position: relative; }
+
+.ndxstudio-listings-image-gallery-list .ndxstudio-listings-image-gallery-item img { height: 100%; object-fit: cover; object-position: center center; }
+
+.ndxstudio-listings-image-gallery-list.ndxstudio-column-1 .ndxstudio-listings-image-gallery-item { flex: 1 1 100%; }
+.ndxstudio-listings-image-gallery-list.ndxstudio-column-2 .ndxstudio-listings-image-gallery-item { flex: 1 1 50%; }
+.ndxstudio-listings-image-gallery-list.ndxstudio-column-3 .ndxstudio-listings-image-gallery-item { flex: 1 1 33.333%; }
+.ndxstudio-listings-image-gallery-list.ndxstudio-column-4 .ndxstudio-listings-image-gallery-item { flex: 1 1 25%; }
+.ndxstudio-listings-image-gallery-list.ndxstudio-column-5 .ndxstudio-listings-image-gallery-item { flex: 1 1 20%; }
+
+/** 
+    Media - Image List Swiper Style
+*/
+
+.ndxstudio-listings-image-gallery-holder .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-progress-pagination { position: relative;
+    --swiper-pagination-color: var(--ndxstudioPrimaryColor); --swiper-pagination-progressbar-bg-color: var(--ndxstudioTertiaryColor); 
+    max-width: 400px; margin: 30px auto 0px; border-radius: 20px; overflow: hidden; }
+
+.ndxstudio-listings-image-gallery-holder .ndxstudio-listings-swiper-pagination-holder .ndxstudio-swiper-scrollbar { 
+    background: var(--ndxstudioTertiaryColor); --swiper-scrollbar-drag-bg-color: var(--ndxstudioPrimaryColor);
+    max-width: 450px; margin: 0 auto; left: 50%; transform: translateX(-50%); position: relative; overflow: hidden; }
+
+
+/** 
+    @Media Query - Responsive 
+*/
+
+@media only screen and (max-width: 767px) { 
+
+    .ndxstudio-listings-image-gallery-list.ndxstudio-column-3 .ndxstudio-listings-image-gallery-item,
+    .ndxstudio-listings-image-gallery-list.ndxstudio-column-4 .ndxstudio-listings-image-gallery-item,
+    .ndxstudio-listings-image-gallery-list.ndxstudio-column-5 .ndxstudio-listings-image-gallery-item { flex: 1 1 50%; }
+
+}

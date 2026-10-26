@@ -1,0 +1,15 @@
+.customize-control-ndxstudio-responsive-number .customize-control-title { width: 100%; }
+.customize-control-ndxstudio-responsive-number .customize-control-title,
+.customize-control-ndxstudio-responsive-number .ndxstudio-responsive-number-switcher { display: inline-block; vertical-align: middle; }
+.customize-control-ndxstudio-responsive-number .customize-control-title .item-reset { float: right; font-size: 15px; position: relative; top: 5px; }
+.customize-control-ndxstudio-responsive-number .item-reset:hover, .customize-control-ndxstudio-responsive-number .item-reset:focus { color: red; }
+.customize-control .ndxstudio-responsive-number-switcher { margin-left:5px; position: relative; top: -1px; width:auto; }
+.customize-control.ndxstudio-responsive-number-switcher-open .ndxstudio-responsive-number-switcher li { display:block; }
+.customize-control .ndxstudio-responsive-number-switcher li { float:left; margin:0; }
+.customize-control .ndxstudio-responsive-number-switcher li button { float: left; height:20px; width:20px; background-color:#a4afb7; position:relative; margin-left:5px; margin-bottom: auto; margin-top: auto; color:#fff; font-size:10px; text-align:center; border-radius:50%; border:0; outline:0; -webkit-transition:background-color .5s; transition:background-color .5s; cursor:pointer; padding:0; }
+.customize-control .ndxstudio-responsive-number-switcher li button:hover { background-color:#c2cbd2; }
+.customize-control .ndxstudio-responsive-number-switcher li button.active { background-color:#13aff0; }
+.customize-control .ndxstudio-responsive-number-switcher li button i { width:auto; height:auto; font-size:inherit; line-height:18px; }
+.customize-control-ndxstudio-responsive-number .control-wrap:not(.active) { display: none; }
+.customize-control-ndxstudio-responsive-number .wrapper .ndxstudio-responsive-select { width: 50px; margin: 0; padding: .1em; margin-left: 2px; }
+.customize-control-ndxstudio-responsive-number .wrapper input { width: calc(100% - 52px); float: left; }

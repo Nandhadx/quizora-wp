@@ -1,0 +1,476 @@
+
+/* ==========================================================================
+    Table of Contents
+========================================================================== */
+
+
+/*--------------------------------------------------------------
+    Grid Container & Main Content Layouts
+--------------------------------------------------------------*/
+
+    .wrapper { clear: both; float: left; margin: 0; padding: 0; width: 100%; }
+    .inner-wrapper { float: left; margin: 0; padding: 0; overflow: clip; width: 100%; }
+
+    .container { clear: both; margin: 0 auto; position: relative; width: 100%; max-width: 1580px; padding: 0 30px; }
+
+	.wp-block-cover__inner-container, 
+	.alignwide .wp-block-group__inner-container, 
+	.alignfull .wp-block-group__inner-container { margin-left: auto; margin-right: auto; max-width: 1520px; }
+
+
+	#main { clear: both; display: block; float: left; margin: 0; padding: 0; width: 100%; }
+
+	#primary { width: 1100px; margin: 0; padding: 0; float: none; display: inline-block; position: relative; }
+	#primary.content-full-width { width: 100%; }
+	#primary.with-left-sidebar { float: right; margin-left: 70px; /*overflow: hidden;*/ }
+	#primary.with-right-sidebar { float: left; margin-right: 70px; /*overflow: hidden;*/ }
+
+	#secondary { width: 490px; margin:0; padding:0; position:relative; z-index:1; }
+
+	#secondary-right, #secondary.secondary-has-right-sidebar { float: right; }
+	#secondary-left, #secondary.secondary-has-left-sidebar { float: left; }
+
+	#secondary.secondary-has-both-sidebar { margin: 0; }
+
+	.page-template-tpl-fullwidth-php #primary { padding-bottom: 0; }
+	#primary.content-full-width, body.search-no-results #primary.content-full-width { min-height: 68vh; }
+	.woocommerce-cart.woocommerce-page #primary.content-full-width, body.search-no-results #primary.content-full-width { min-height: auto; }
+
+	#primary > *:last-child { margin-bottom: 170px; position: relative; float: left; width: 100%; }
+	
+	
+	/* Side navigation */
+	
+	#primary { width: calc(100% - 570px); /*overflow: hidden;*/ }
+	.elementor-section.elementor-section-stretched { width: 100% !important; left: 0 !important; }
+
+
+/*--------------------------------------------------------------
+    Grid Columns
+--------------------------------------------------------------*/
+
+	.column { margin: 0 0  0 2%; float:left; min-height:1px; position:relative; }
+	.column.first { clear:both; margin-left: 0; }
+	.column.ndxstudio-full-width, .column.ndxstudio-one-column { margin-left: 0; }
+
+	.ndxstudio-full-width, .ndxstudio-one-column { width:100%; }
+
+	.ndxstudio-one-half, .ndxstudio-three-sixth { width: 49%; }
+	.ndxstudio-one-third, .ndxstudio-two-sixth { width: 32%; }
+	.ndxstudio-two-third, .ndxstudio-four-sixth { width: 66.66%; }
+
+	.ndxstudio-one-fourth { width: 23.5%; }
+	.ndxstudio-three-fourth { width: 74.5%; }
+
+	.ndxstudio-one-fifth { width: 18.4%; }
+	.ndxstudio-two-fifth { width: 38.8%; }
+	.ndxstudio-three-fifth { width: 59.2%; }
+	.ndxstudio-four-fifth { width: 79.6%; }
+
+	.ndxstudio-one-sixth { width: 15%; }
+	.ndxstudio-five-sixth { width: 83%; }
+
+	.column.no-space { margin-left: 0; margin-right: 0; }
+
+	.column.no-space.ndxstudio-one-half, .column.no-space.ndxstudio-three-sixth { width: 50%; }
+	.column.no-space.ndxstudio-one-third, .column.no-space.ndxstudio-two-sixth { width: 33.33%; }
+	.column.no-space.ndxstudio-two-third, .column.no-space.ndxstudio-four-sixth { width: 66.66%; }
+
+	.column.no-space.ndxstudio-one-fourth { width: 25%; }
+	.column.no-space.ndxstudio-three-fourth { width: 75%; }
+
+	.column.no-space.ndxstudio-one-fifth { width: 20%; }
+	.column.no-space.ndxstudio-two-fifth { width: 40%; }
+	.column.no-space.ndxstudio-three-fifth { width: 60%; }
+	.column.no-space.ndxstudio-four-fifth { width: 80%; }
+
+	.column.no-space.ndxstudio-one-sixth { width: 16.66%; }
+	.column.no-space.ndxstudio-five-sixth { width: 83.33%; }
+
+	.ndxstudio-col { float: left; margin: 0; min-height: 1px; padding: 0 15px; position: relative; }
+
+	.column img { display:inherit; height:auto; max-width:100%; }
+
+
+
+/*--------------------------------------------------------------
+	Responsive
+--------------------------------------------------------------*/
+
+	@media only screen and (min-width:1541px) and (max-width:1724px) {
+
+		/*----*****---- << Custom Columns >> ----*****----*/
+
+		.ndxstudio-col-hxlg-12 { width: 100%; }
+		.ndxstudio-col-hxlg-11 { width: 91.66666667%; }
+		.ndxstudio-col-hxlg-10 { width: 83.33333333%; }
+		.ndxstudio-col-hxlg-9 { width: 75%; }
+		.ndxstudio-col-hxlg-8 { width: 66.66666667%; }
+		.ndxstudio-col-hxlg-7 { width: 58.33333333%; }
+		.ndxstudio-col-hxlg-6 { width: 50%; }
+		.ndxstudio-col-hxlg-5 { width: 41.66666667%; }
+		.ndxstudio-col-hxlg-4 { width: 33.33333333%; }
+		.ndxstudio-col-hxlg-3 { width: 25%; }
+		.ndxstudio-col-hxlg-2 { width: 16.66666667%; }
+		.ndxstudio-col-hxlg-1 { width: 8.33333333%; }
+
+		.ndxstudio-col-hxlg-1b5 { width: 20%; }
+		.ndxstudio-col-hxlg-2b5 { width: 40%; }
+		.ndxstudio-col-hxlg-3b5 { width: 60%; }
+		.ndxstudio-col-hxlg-4b5 { width: 80%; }
+
+		.ndxstudio-col-hxlg-offset-12 { margin-left: 100% }
+		.ndxstudio-col-hxlg-offset-11 { margin-left: 91.66666667% }
+		.ndxstudio-col-hxlg-offset-10 { margin-left: 83.33333333% }
+		.ndxstudio-col-hxlg-offset-9 { margin-left: 75% }
+		.ndxstudio-col-hxlg-offset-8 { margin-left: 66.66666667% }
+		.ndxstudio-col-hxlg-offset-7 { margin-left: 58.33333333% }
+		.ndxstudio-col-hxlg-offset-6 { margin-left: 50% }
+		.ndxstudio-col-hxlg-offset-5 { margin-left: 41.66666667% }
+		.ndxstudio-col-hxlg-offset-4 { margin-left: 33.33333333% }
+		.ndxstudio-col-hxlg-offset-3 { margin-left: 25% }
+		.ndxstudio-col-hxlg-offset-2 { margin-left: 16.66666667% }
+		.ndxstudio-col-hxlg-offset-1 { margin-left: 8.33333333% }
+		.ndxstudio-col-hxlg-offset-0 { margin-left: 0 }
+
+	}
+
+	@media only screen and (max-width:1540px) {
+
+		#primary.with-left-sidebar { margin-left: 30px; }
+		#primary.with-right-sidebar { margin-right: 30px; }
+
+	}
+
+	@media only screen and (min-width:1281px) {
+
+		/*----*****---- << Custom Columns >> ----*****----*/
+		.ndxstudio-col-lg-12 { width: 100%; }
+		.ndxstudio-col-lg-11 { width: 91.66666667%; }
+		.ndxstudio-col-lg-10 { width: 83.33333333%; }
+		.ndxstudio-col-lg-9 { width: 75%; }
+		.ndxstudio-col-lg-8 { width: 66.66666667%; }
+		.ndxstudio-col-lg-7 { width: 58.33333333%; }
+		.ndxstudio-col-lg-6 { width: 50%; }
+		.ndxstudio-col-lg-5 { width: 41.66666667%; }
+		.ndxstudio-col-lg-4 { width: 33.33333333%; }
+		.ndxstudio-col-lg-3 { width: 25%; }
+		.ndxstudio-col-lg-2 { width: 16.66666667%; }
+		.ndxstudio-col-lg-1 { width: 8.33333333%; }
+
+		.ndxstudio-col-lg-1b5 { width: 20%; }
+		.ndxstudio-col-lg-2b5 { width: 40%; }
+		.ndxstudio-col-lg-3b5 { width: 60%; }
+		.ndxstudio-col-lg-4b5 { width: 80%; }
+
+	}
+
+	/*----*****---- << Laptop/Notebook >> ----*****----*/
+
+	@media only screen and (min-width:1281px) and (max-width:1540px) {
+
+		/*----*****---- <<Container >> ----*****----*/
+		.container { width: 100%; max-width: 1360px; padding: 0 30px; }
+
+		.wp-block-cover__inner-container, .alignwide .wp-block-group__inner-container, .alignfull .wp-block-group__inner-container { max-width: 1080px; }
+
+		#primary { width: calc(100% - 430px); }
+		#secondary { width:400px; }
+
+		/*----*****---- << Custom Columns >> ----*****----*/
+
+		.ndxstudio-col-qxlg-12 { width: 100%; }
+		.ndxstudio-col-qxlg-11 { width: 91.66666667%; }
+		.ndxstudio-col-qxlg-10 { width: 83.33333333%; }
+		.ndxstudio-col-qxlg-9 { width: 75%; }
+		.ndxstudio-col-qxlg-8 { width: 66.66666667%; }
+		.ndxstudio-col-qxlg-7 { width: 58.33333333%; }
+		.ndxstudio-col-qxlg-6 { width: 50%; }
+		.ndxstudio-col-qxlg-5 { width: 41.66666667%; }
+		.ndxstudio-col-qxlg-4 { width: 33.33333333%; }
+		.ndxstudio-col-qxlg-3 { width: 25%; }
+		.ndxstudio-col-qxlg-2 { width: 16.66666667%; }
+		.ndxstudio-col-qxlg-1 { width: 8.33333333%; }
+
+		.ndxstudio-col-qxlg-1b5 { width: 20%; }
+		.ndxstudio-col-qxlg-2b5 { width: 40%; }
+		.ndxstudio-col-qxlg-3b5 { width: 60%; }
+		.ndxstudio-col-qxlg-4b5 { width: 80%; }
+
+		.ndxstudio-col-qxlg-offset-12 { margin-left: 100% }
+		.ndxstudio-col-qxlg-offset-11 { margin-left: 91.66666667% }
+		.ndxstudio-col-qxlg-offset-10 { margin-left: 83.33333333% }
+		.ndxstudio-col-qxlg-offset-9 { margin-left: 75% }
+		.ndxstudio-col-qxlg-offset-8 { margin-left: 66.66666667% }
+		.ndxstudio-col-qxlg-offset-7 { margin-left: 58.33333333% }
+		.ndxstudio-col-qxlg-offset-6 { margin-left: 50% }
+		.ndxstudio-col-qxlg-offset-5 { margin-left: 41.66666667% }
+		.ndxstudio-col-qxlg-offset-4 { margin-left: 33.33333333% }
+		.ndxstudio-col-qxlg-offset-3 { margin-left: 25% }
+		.ndxstudio-col-qxlg-offset-2 { margin-left: 16.66666667% }
+		.ndxstudio-col-qxlg-offset-1 { margin-left: 8.33333333% }
+		.ndxstudio-col-qxlg-offset-0 { margin-left: 0 }
+
+	}
+
+	/*----*****---- << Tablet (Landscape) >> ----*****----*/
+
+	/* Note: Design for a width of 960px */
+    @media only screen and (min-width:1025px) and (max-width:1280px) {
+
+		/*----*****---- << Container >> ----*****----*/
+		.container { width: 100%; max-width: 1160px; padding: 0 30px; }
+
+		.wp-block-cover__inner-container, .alignwide .wp-block-group__inner-container, .alignfull .wp-block-group__inner-container { max-width:900px; }
+
+		#primary {width: calc(100% - 380px); }
+		#secondary { width:350px; }
+
+		/*----*****---- << Custom Columns >> ----*****----*/
+		.ndxstudio-col-md-12 { width: 100%; }
+		.ndxstudio-col-md-11 { width: 91.66666667%; }
+		.ndxstudio-col-md-10 { width: 83.33333333%; }
+		.ndxstudio-col-md-9 { width: 75%; }
+		.ndxstudio-col-md-8 { width: 66.66666667%; }
+		.ndxstudio-col-md-7 { width: 58.33333333%; }
+		.ndxstudio-col-md-6 { width: 50%; }
+		.ndxstudio-col-md-5 { width: 41.66666667%; }
+		.ndxstudio-col-md-4 { width: 33.33333333%; }
+		.ndxstudio-col-md-3 { width: 25%; }
+		.ndxstudio-col-md-2 { width: 16.66666667%; }
+		.ndxstudio-col-md-1 { width: 8.33333333%; }
+
+		.ndxstudio-col-md-1b5 { width: 20%; }
+		.ndxstudio-col-md-2b5 { width: 40%; }
+		.ndxstudio-col-md-3b5 { width: 60%; }
+		.ndxstudio-col-md-4b5 { width: 80%; }
+
+		.ndxstudio-col-md-offset-12 { margin-left: 100% }
+		.ndxstudio-col-md-offset-11 { margin-left: 91.66666667% }
+		.ndxstudio-col-md-offset-10 { margin-left: 83.33333333% }
+		.ndxstudio-col-md-offset-9 { margin-left: 75% }
+		.ndxstudio-col-md-offset-8 { margin-left: 66.66666667% }
+		.ndxstudio-col-md-offset-7 { margin-left: 58.33333333% }
+		.ndxstudio-col-md-offset-6 { margin-left: 50% }
+		.ndxstudio-col-md-offset-5 { margin-left: 41.66666667% }
+		.ndxstudio-col-md-offset-4 { margin-left: 33.33333333% }
+		.ndxstudio-col-md-offset-3 { margin-left: 25% }
+		.ndxstudio-col-md-offset-2 { margin-left: 16.66666667% }
+		.ndxstudio-col-md-offset-1 { margin-left: 8.33333333% }
+		.ndxstudio-col-md-offset-0 { margin-left: 0 }
+
+	}
+
+
+	/*----*****---- << Tablet (Portrait) >> ----*****----*/
+
+	/* Note: Design for a width of 768px */
+	@media only screen and (min-width:768px) and (max-width:1024px) {
+  
+
+		/*----*****---- << Container >> ----*****----*/
+		.container { width: 100%; max-width: 910px; padding: 0 30px; }
+
+		.wp-block-cover__inner-container, .alignwide .wp-block-group__inner-container, .alignfull .wp-block-group__inner-container { max-width:710px; }
+
+
+		/*----*****---- << Content >> ----*****----*/
+		#primary { width:100%; }
+		#primary.with-left-sidebar { margin-left:0; width: 100%; max-width: 770px; margin-left: auto; float: none; display: block; margin-right: auto; }
+		#primary.with-right-sidebar { margin-right:0; width: 100%; max-width: 770px; margin-left: auto; float: none; display: block; margin-right: auto; }
+		#secondary { width:100%; max-width: 770px; margin-left: auto; float: none; display: block; margin-right: auto; }
+
+		#secondary-left, #secondary.secondary-has-left-sidebar,
+		#secondary.secondary-has-right-sidebar { float: none; clear: both; }
+		/* .ndxstudio-one-third{ width:50%; } */
+		
+
+		/* #primary.with-left-sidebar, #primary.with-right-sidebar { margin-bottom: 50px; } */
+
+		/*----*****---- << Custom Columns >> ----*****----*/
+		.ndxstudio-col-sm-12 { width: 100%; }
+		.ndxstudio-col-sm-11 { width: 91.66666667%; }
+		.ndxstudio-col-sm-10 { width: 83.33333333%; }
+		.ndxstudio-col-sm-9 { width: 75%; }
+		.ndxstudio-col-sm-8 { width: 66.66666667%; }
+		.ndxstudio-col-sm-7 { width: 58.33333333%; }
+		.ndxstudio-col-sm-6 { width: 50%; }
+		.ndxstudio-col-sm-5 { width: 41.66666667%; }
+		.ndxstudio-col-sm-4 { width: 33.33333333%; }
+		.ndxstudio-col-sm-3 { width: 25%; }
+		.ndxstudio-col-sm-2 { width: 16.66666667%; }
+		.ndxstudio-col-sm-1 { width: 8.33333333%; }
+
+		.ndxstudio-col-sm-1b5 { width: 20%; }
+		.ndxstudio-col-sm-2b5 { width: 40%; }
+		.ndxstudio-col-sm-3b5 { width: 60%; }
+		.ndxstudio-col-sm-4b5 { width: 80%; }
+
+		.ndxstudio-col-sm-offset-12 { margin-left: 100% }
+		.ndxstudio-col-sm-offset-11 { margin-left: 91.66666667% }
+		.ndxstudio-col-sm-offset-10 { margin-left: 83.33333333% }
+		.ndxstudio-col-sm-offset-9 { margin-left: 75% }
+		.ndxstudio-col-sm-offset-8 { margin-left: 66.66666667% }
+		.ndxstudio-col-sm-offset-7 { margin-left: 58.33333333% }
+		.ndxstudio-col-sm-offset-6 { margin-left: 50% }
+		.ndxstudio-col-sm-offset-5 { margin-left: 41.66666667% }
+		.ndxstudio-col-sm-offset-4 { margin-left: 33.33333333% }
+		.ndxstudio-col-sm-offset-3 { margin-left: 25% }
+		.ndxstudio-col-sm-offset-2 { margin-left: 16.66666667% }
+		.ndxstudio-col-sm-offset-1 { margin-left: 8.33333333% }
+		.ndxstudio-col-sm-offset-0 { margin-left: 0 }
+
+	}
+
+
+	/*----*****---- << Mobile (Landscape) >> ----*****----*/
+
+	/* Common Styles for the devices below 767px width */
+	@media only screen and (max-width: 767px) {
+
+		/*----*****---- << Content >> ----*****----*/
+	   #primary { width:100%; }
+	   #primary.with-left-sidebar { margin-left:0; width: 100%; max-width: 770px; margin-left: auto; float: none; display: block; margin-right: auto; }
+	   #primary.with-right-sidebar { margin-right:0; width: 100%; max-width: 770px; margin-left: auto; float: none; display: block; margin-right: auto; }
+	   #secondary { width:100%; max-width: 770px; margin-left: auto; float: none; display: block; margin-right: auto; }
+	   #secondary.secondary-has-right-sidebar { float: none; clear: both; }
+
+	   /* #primary.with-left-sidebar, #primary.with-right-sidebar { margin-bottom: 50px; } */
+
+
+	   /*----*****---- << Column >> ----*****----*/
+	   .column { margin-left: 0; }
+	   .column { margin-bottom: 20px; }
+
+	   .column, .column.no-space,
+
+	   .ndxstudio-one-half, .ndxstudio-three-sixth, .column.no-space.ndxstudio-one-half, .column.no-space.ndxstudio-three-sixth,
+	   .ndxstudio-one-third, .ndxstudio-two-sixth, .column.no-space.ndxstudio-one-third, .column.no-space.ndxstudio-two-sixth,
+	   .ndxstudio-two-third, .ndxstudio-four-sixth, .column.no-space.ndxstudio-two-third, .column.no-space.ndxstudio-four-sixth,
+
+	   .ndxstudio-one-fourth, .column.no-space.ndxstudio-one-fourth,
+	   .ndxstudio-three-fourth, .column.no-space.ndxstudio-three-fourth,
+
+	   .ndxstudio-one-fifth, .column.no-space.ndxstudio-one-fifth,
+	   .ndxstudio-two-fifth, .column.no-space.ndxstudio-two-fifth,
+	   .ndxstudio-three-fifth, .column.no-space.ndxstudio-three-fifth,
+	   .ndxstudio-four-fifth, .column.no-space.ndxstudio-four-fifth,
+
+	   .ndxstudio-one-sixth, .column.no-space.ndxstudio-one-sixth,
+	   .ndxstudio-five-sixth, .column.no-space.ndxstudio-five-sixth
+
+	   .ndxstudio-col, div[class*="ndxstudio-col"], section[class*="ndxstudio-col"], li[class*="ndxstudio-col"] { width: 100%; }
+
+	}
+
+
+	/*----*****---- << Mobile (Landscape) >> ----*****----*/
+
+    /* Note: Design for a width of 480px */
+	@media only screen and (min-width: 480px) and (max-width: 767px) {
+
+		/*----*****---- << Container >> ----*****----*/
+		.container { width: 100%; max-width: 620px; padding: 0 20px; }
+
+		.wp-block-cover__inner-container, .alignwide .wp-block-group__inner-container, .alignfull .wp-block-group__inner-container { max-width:420px; }
+
+
+		/*----*****---- << Custom Columns >> ----*****----*/
+		.ndxstudio-col-xs-12 { width: 100%; }
+		.ndxstudio-col-xs-11 { width: 91.66666667%; }
+		.ndxstudio-col-xs-10 { width: 83.33333333%; }
+		.ndxstudio-col-xs-9 { width: 75%; }
+		.ndxstudio-col-xs-8 { width: 66.66666667%; }
+		.ndxstudio-col-xs-7 { width: 58.33333333%; }
+		.ndxstudio-col-xs-6 { width: 50%; }
+		.ndxstudio-col-xs-5 { width: 41.66666667%; }
+		.ndxstudio-col-xs-4 { width: 33.33333333%; }
+		.ndxstudio-col-xs-3 { width: 25%; }
+		.ndxstudio-col-xs-2 { width: 16.66666667%; }
+		.ndxstudio-col-xs-1 { width: 8.33333333%; }
+
+		.ndxstudio-col-xs-1b5 { width: 20%; }
+		.ndxstudio-col-xs-2b5 { width: 40%; }
+		.ndxstudio-col-xs-3b5 { width: 60%; }
+		.ndxstudio-col-xs-4b5 { width: 80%; }
+
+		.ndxstudio-col-xs-offset-12 { margin-left: 100% }
+		.ndxstudio-col-xs-offset-11 { margin-left: 91.66666667% }
+		.ndxstudio-col-xs-offset-10 { margin-left: 83.33333333% }
+		.ndxstudio-col-xs-offset-9 { margin-left: 75% }
+		.ndxstudio-col-xs-offset-8 { margin-left: 66.66666667% }
+		.ndxstudio-col-xs-offset-7 { margin-left: 58.33333333% }
+		.ndxstudio-col-xs-offset-6 { margin-left: 50% }
+		.ndxstudio-col-xs-offset-5 { margin-left: 41.66666667% }
+		.ndxstudio-col-xs-offset-4 { margin-left: 33.33333333% }
+		.ndxstudio-col-xs-offset-3 { margin-left: 25% }
+		.ndxstudio-col-xs-offset-2 { margin-left: 16.66666667% }
+		.ndxstudio-col-xs-offset-1 { margin-left: 8.33333333% }
+		.ndxstudio-col-xs-offset-0 { margin-left: 0 }
+
+
+	}
+
+	/*----*****---- << Mobile - Portrait >> ----*****----*/
+
+	/* Common Styles for the devices below 479px width */
+	@media only screen and (max-width: 479px) {
+
+		/* .ndxstudio-col, div[class*="ndxstudio-col"]:not(.ndxstudio-column) , section[class*="ndxstudio-col"], li[class*="ndxstudio-col"] { width: 100% !important; } */
+
+	}
+
+	/* Mobile Portrait Size to Mobile Landscape Size (devices and browsers) */
+	@media only screen and (min-width: 320px) and (max-width: 479px) {
+
+		/*----*****---- << Container >> ----*****----*/
+		.container { width: 100%; max-width: 440px; padding: 0 20px; }
+
+		.wp-block-cover__inner-container, .alignwide .wp-block-group__inner-container, .alignfull .wp-block-group__inner-container { max-width:290px; }
+
+
+	}
+
+	/* Mobile Portrait Size to Mobile Landscape Size (devices and browsers) */
+	@media only screen and (max-width: 319px) {
+
+		/*----*****---- << Container >> ----*****----*/
+		.container { width: 100%; padding: 0 20px; }
+
+		.wp-block-cover__inner-container, .alignwide .wp-block-group__inner-container, .alignfull .wp-block-group__inner-container { max-width:200px; }
+
+	}
+
+/**
+	Main - Default-Value
+*/
+
+	@media only screen and (min-width:1281px) and (max-width:1540px) { #primary > *:last-child { margin: 0 0 150px; } }
+	@media only screen and (min-width:1025px) and (max-width:1280px) { #primary > *:last-child { margin: 0 0 120px; } }
+	@media only screen and (min-width:768px) and (max-width:1024px) { #primary > *:last-child { margin: 0 0 100px; } }
+	@media only screen and (min-width:480px) and (max-width:767px) { #primary > *:last-child { margin: 0 0 80px; } }
+	@media only screen and (max-width: 479px) { #primary > *:last-child { margin: 0 0 60px; } }
+
+
+
+/*--------------------------------------------------------------
+    Header Height
+--------------------------------------------------------------*/
+
+.e-con.e-parent.ndxstudio-header-with-section:first-child {margin-top: calc(calc(var(--header-height) / -1) - 150px);}
+
+@media only screen and (min-width:1281px) and (max-width:1540px) { 
+    .e-con.e-parent.ndxstudio-header-with-section:first-child {margin-top: calc(calc(var(--header-height) / -1) - 130px);}
+}
+@media only screen and (min-width:1025px) and (max-width:1280px) { 
+    .e-con.e-parent.ndxstudio-header-with-section:first-child {margin-top: calc(calc(var(--header-height) / -1) - 100px);}
+}
+@media only screen and (min-width:768px) and (max-width:1024px) { 
+    .e-con.e-parent.ndxstudio-header-with-section:first-child {margin-top: calc(calc(var(--header-height) / -1) - 80px);}
+}
+@media only screen and (min-width:480px) and (max-width:767px) { 
+    .e-con.e-parent.ndxstudio-header-with-section:first-child {margin-top: calc(calc(var(--header-height) / -1) - 80px);}
+}
+@media only screen and (max-width: 479px) { 
+    .e-con.e-parent.ndxstudio-header-with-section:first-child { margin-top: calc(calc(var(--header-height) / -1) - 60px); }
+}

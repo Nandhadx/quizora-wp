@@ -1,0 +1,565 @@
+@font-face {
+  font-family: 'Quizora Icons';
+  src: url('../font/ndxstudio-icons.eot?76449145');
+  src: url('../font/ndxstudio-icons.eot?76449145#iefix') format('embedded-opentype'),
+       url('../font/ndxstudio-icons.woff2?76449145') format('woff2'),
+       url('../font/ndxstudio-icons.woff?76449145') format('woff'),
+       url('../font/ndxstudio-icons.ttf?76449145') format('truetype'),
+       url('../font/ndxstudio-icons.svg?76449145#ndxstudio-icons') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+/* Chrome hack: SVG is rendered more smooth in Windozze. 100% magic, uncomment if you need it. */
+/* Note, that will break hinting! In other OS-es font will be not as sharp as it could be */
+/*
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  @font-face {
+    font-family: 'Quizora Icons';
+    src: url('../font/ndxstudio-icons.svg?76449145#ndxstudio-icons') format('svg');
+  }
+}
+*/
+
+ [class^="ndxstudioicon-"]:before, [class*=" ndxstudioicon-"]:before {
+  font-family: "Quizora Icons";
+  font-style: normal;
+  font-weight: normal;
+  speak: never;
+
+  display: inline-block;
+  text-decoration: inherit;
+  width: 1em;
+  margin-right: .2em;
+  text-align: center;
+  /* opacity: .8; */
+
+  /* For safety - reset parent styles, that can break glyph codes*/
+  font-variant: normal;
+  text-transform: none;
+
+  /* fix buttons height, for twitter bootstrap */
+  line-height: 1em;
+
+  /* Animation center compensation - margins should be symmetric */
+  /* remove if not needed */
+  margin-left: .2em;
+
+  /* you can be more comfortable with increased icons size */
+  /* font-size: 120%; */
+
+  /* Font smoothing. That was taken from TWBS */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Uncomment for 3D effect */
+  /* text-shadow: 1px 1px 1px rgba(127, 127, 127, 0.3); */
+}
+
+.ndxstudioicon-music:before { content: '\e801'; } /* '' */
+.ndxstudioicon-search:before { content: '\e802'; } /* '' */
+.ndxstudioicon-envelope-o:before { content: '\e803'; } /* '' */
+.ndxstudioicon-heart:before { content: '\e804'; } /* '' */
+.ndxstudioicon-heart-o:before { content: '\e805'; } /* '' */
+.ndxstudioicon-star:before { content: '\e806'; } /* '' */
+.ndxstudioicon-star-o:before { content: '\e807'; } /* '' */
+.ndxstudioicon-star-half:before { content: '\e808'; } /* '' */
+.ndxstudioicon-user:before { content: '\e809'; } /* '' */
+.ndxstudioicon-users:before { content: '\e80a'; } /* '' */
+.ndxstudioicon-film:before { content: '\e80b'; } /* '' */
+.ndxstudioicon-video-camera:before { content: '\e80c'; } /* '' */
+.ndxstudioicon-picture-o:before { content: '\e80d'; } /* '' */
+.ndxstudioicon-camera:before { content: '\e80e'; } /* '' */
+.ndxstudioicon-camera-retro:before { content: '\e80f'; } /* '' */
+.ndxstudioicon-th-large:before { content: '\e810'; } /* '' */
+.ndxstudioicon-th:before { content: '\e811'; } /* '' */
+.ndxstudioicon-th-list:before { content: '\e812'; } /* '' */
+.ndxstudioicon-check:before { content: '\e813'; } /* '' */
+.ndxstudioicon-check-circle:before { content: '\e814'; } /* '' */
+.ndxstudioicon-check-circle-o:before { content: '\e815'; } /* '' */
+.ndxstudioicon-times:before { content: '\e816'; } /* '' */
+.ndxstudioicon-times-circle:before { content: '\e817'; } /* '' */
+.ndxstudioicon-times-circle-o:before { content: '\e818'; } /* '' */
+.ndxstudioicon-plus:before { content: '\e819'; } /* '' */
+.ndxstudioicon-plus-circle:before { content: '\e81a'; } /* '' */
+.ndxstudioicon-minus:before { content: '\e81b'; } /* '' */
+.ndxstudioicon-minus-circle:before { content: '\e81c'; } /* '' */
+.ndxstudioicon-question-circle:before { content: '\e81d'; } /* '' */
+.ndxstudioicon-info-circle:before { content: '\e81e'; } /* '' */
+.ndxstudioicon-home:before { content: '\e81f'; } /* '' */
+.ndxstudioicon-link:before { content: '\e820'; } /* '' */
+.ndxstudioicon-paperclip:before { content: '\e821'; } /* '' */
+.ndxstudioicon-lock:before { content: '\e822'; } /* '' */
+.ndxstudioicon-unlock:before { content: '\e823'; } /* '' */
+.ndxstudioicon-thumb-tack:before { content: '\e824'; } /* '' */
+.ndxstudioicon-eye:before { content: '\e825'; } /* '' */
+.ndxstudioicon-eye-slash:before { content: '\e826'; } /* '' */
+.ndxstudioicon-tag:before { content: '\e827'; } /* '' */
+.ndxstudioicon-tags:before { content: '\e828'; } /* '' */
+.ndxstudioicon-bookmark:before { content: '\e829'; } /* '' */
+.ndxstudioicon-flag:before { content: '\e82a'; } /* '' */
+.ndxstudioicon-thumbs-o-up:before { content: '\e82b'; } /* '' */
+.ndxstudioicon-thumbs-o-down:before { content: '\e82c'; } /* '' */
+.ndxstudioicon-share:before { content: '\e82f'; } /* '' */
+.ndxstudioicon-share-square-o:before { content: '\e830'; } /* '' */
+.ndxstudioicon-pencil:before { content: '\e831'; } /* '' */
+.ndxstudioicon-edit:before { content: '\e832'; } /* '' */
+.ndxstudioicon-print:before { content: '\e834'; } /* '' */
+.ndxstudioicon-comment:before { content: '\e835'; } /* '' */
+.ndxstudioicon-comments:before { content: '\e836'; } /* '' */
+.ndxstudioicon-bell-o:before { content: '\e837'; } /* '' */
+.ndxstudioicon-exclamation-triangle:before { content: '\e838'; } /* '' */
+.ndxstudioicon-exclamation-circle:before { content: '\e839'; } /* '' */
+.ndxstudioicon-map-marker:before { content: '\e83a'; } /* '' */
+.ndxstudioicon-file-o:before { content: '\e83c'; } /* '' */
+.ndxstudioicon-folder:before { content: '\e83d'; } /* '' */
+.ndxstudioicon-folder-open:before { content: '\e83e'; } /* '' */
+.ndxstudioicon-phone:before { content: '\e83f'; } /* '' */
+.ndxstudioicon-cog:before { content: '\e840'; } /* '' */
+.ndxstudioicon-cogs:before { content: '\e841'; } /* '' */
+.ndxstudioicon-wrench:before { content: '\e842'; } /* '' */
+.ndxstudioicon-shopping-cart:before { content: '\e843'; } /* '' */
+.ndxstudioicon-calendar:before { content: '\e844'; } /* '' */
+.ndxstudioicon-sign-in:before { content: '\e845'; } /* '' */
+.ndxstudioicon-sign-out:before { content: '\e846'; } /* '' */
+.ndxstudioicon-headphones:before { content: '\e848'; } /* '' */
+.ndxstudioicon-clock-o:before { content: '\e849'; } /* '' */
+.ndxstudioicon-ban:before { content: '\e84a'; } /* '' */
+.ndxstudioicon-expand:before { content: '\e84b'; } /* '' */
+.ndxstudioicon-compress:before { content: '\e84c'; } /* '' */
+.ndxstudioicon-arrows-v:before { content: '\e84d'; } /* '' */
+.ndxstudioicon-arrows-h:before { content: '\e84e'; } /* '' */
+.ndxstudioicon-search-plus:before { content: '\e84f'; } /* '' */
+.ndxstudioicon-search-minus:before { content: '\e850'; } /* '' */
+.ndxstudioicon-caret-down:before { content: '\e851'; } /* '' */
+.ndxstudioicon-caret-up:before { content: '\e852'; } /* '' */
+.ndxstudioicon-caret-left:before { content: '\e853'; } /* '' */
+.ndxstudioicon-caret-right:before { content: '\e854'; } /* '' */
+.ndxstudioicon-chevron-down:before { content: '\e855'; } /* '' */
+.ndxstudioicon-chevron-left:before { content: '\e856'; } /* '' */
+.ndxstudioicon-chevron-right:before { content: '\e857'; } /* '' */
+.ndxstudioicon-chevron-up:before { content: '\e858'; } /* '' */
+.ndxstudioicon-arrow-down:before { content: '\e859'; } /* '' */
+.ndxstudioicon-arrow-left:before { content: '\e85a'; } /* '' */
+.ndxstudioicon-arrow-right:before { content: '\e85b'; } /* '' */
+.ndxstudioicon-arrow-up:before { content: '\e85c'; } /* '' */
+.ndxstudioicon-arrow-circle-o-down:before { content: '\e861'; } /* '' */
+.ndxstudioicon-arrow-circle-o-up:before { content: '\e862'; } /* '' */
+.ndxstudioicon-repeat:before { content: '\e864'; } /* '' */
+.ndxstudioicon-undo:before { content: '\e865'; } /* '' */
+.ndxstudioicon-random:before { content: '\e866'; } /* '' */
+.ndxstudioicon-play:before { content: '\e867'; } /* '' */
+.ndxstudioicon-play-circle-o:before { content: '\e868'; } /* '' */
+.ndxstudioicon-stop:before { content: '\e869'; } /* '' */
+.ndxstudioicon-pause:before { content: '\e86a'; } /* '' */
+.ndxstudioicon-trophy:before { content: '\e874'; } /* '' */
+.ndxstudioicon-globe:before { content: '\e875'; } /* '' */
+.ndxstudioicon-cloud:before { content: '\e876'; } /* '' */
+.ndxstudioicon-list:before { content: '\e883'; } /* '' */
+.ndxstudioicon-outdent:before { content: '\e884'; } /* '' */
+.ndxstudioicon-indent:before { content: '\e885'; } /* '' */
+.ndxstudioicon-book:before { content: '\e88c'; } /* '' */
+.ndxstudioicon-asterisk:before { content: '\e890'; } /* '' */
+.ndxstudioicon-gift:before { content: '\e891'; } /* '' */
+.ndxstudioicon-magnet:before { content: '\e893'; } /* '' */
+.ndxstudioicon-bar-chart:before { content: '\e894'; } /* '' */
+.ndxstudioicon-inbox:before { content: '\e89a'; } /* '' */
+.ndxstudioicon-move:before { content: '\f047'; } /* '' */
+.ndxstudioicon-external-link:before { content: '\f08e'; } /* '' */
+.ndxstudioicon-bookmark-o:before { content: '\f097'; } /* '' */
+.ndxstudioicon-phone-square:before { content: '\f098'; } /* '' */
+.ndxstudio-icon-ext-x-icon:before { content: '\f099'; } /* '' */
+.ndxstudioicon-facebook:before { content: '\f09a'; } /* '' */
+.ndxstudioicon-github:before { content: '\f09b'; } /* '' */
+.ndxstudioicon-rss:before { content: '\f09e'; } /* '' */
+.ndxstudioicon-certificate:before { content: '\f0a3'; } /* '' */
+.ndxstudioicon-arrow-circle-left:before { content: '\f0a8'; } /* '' */
+.ndxstudioicon-arrow-circle-right:before { content: '\f0a9'; } /* '' */
+.ndxstudioicon-arrow-circle-up:before { content: '\f0aa'; } /* '' */
+.ndxstudioicon-arrow-circle-down:before { content: '\f0ab'; } /* '' */
+.ndxstudioicon-filter:before { content: '\f0b0'; } /* '' */
+.ndxstudioicon-arrows-alt:before { content: '\f0b2'; } /* '' */
+.ndxstudioicon-files-o:before { content: '\f0c5'; } /* '' */
+.ndxstudioicon-bars:before { content: '\f0c9'; } /* '' */
+.ndxstudioicon-list-ul:before { content: '\f0ca'; } /* '' */
+.ndxstudioicon-list-ol:before { content: '\f0cb'; } /* '' */
+.ndxstudioicon-table:before { content: '\f0ce'; } /* '' */
+.ndxstudioicon-pinterest:before { content: '\f0d2'; } /* '' */
+.ndxstudioicon-pinterest-square:before { content: '\f0d3'; } /* '' */
+.ndxstudioicon-money:before { content: '\f0d6'; } /* '' */
+.ndxstudioicon-sort:before { content: '\f0dc'; } /* '' */
+.ndxstudioicon-sort-down:before { content: '\f0dd'; } /* '' */
+.ndxstudioicon-sort-up:before { content: '\f0de'; } /* '' */
+.ndxstudioicon-envelope:before { content: '\f0e0'; } /* '' */
+.ndxstudioicon-linkedin:before { content: '\f0e1'; } /* '' */
+.ndxstudioicon-comment-o:before { content: '\f0e5'; } /* '' */
+.ndxstudioicon-comments-o:before { content: '\f0e6'; } /* '' */
+.ndxstudioicon-sitemap:before { content: '\f0e8'; } /* '' */
+.ndxstudioicon-paste:before { content: '\f0ea'; } /* '' */
+.ndxstudioicon-lightbulb-o:before { content: '\f0eb'; } /* '' */
+.ndxstudioicon-exchange:before { content: '\f0ec'; } /* '' */
+.ndxstudioicon-bell:before { content: '\f0f3'; } /* '' */
+.ndxstudioicon-file-text-o:before { content: '\f0f6'; } /* '' */
+.ndxstudioicon-plus-square:before { content: '\f0fe'; } /* '' */
+.ndxstudioicon-angle-double-left:before { content: '\f100'; } /* '' */
+.ndxstudioicon-angle-double-right:before { content: '\f101'; } /* '' */
+.ndxstudioicon-angle-double-up:before { content: '\f102'; } /* '' */
+.ndxstudioicon-angle-double-down:before { content: '\f103'; } /* '' */
+.ndxstudioicon-angle-left:before { content: '\f104'; } /* '' */
+.ndxstudioicon-angle-right:before { content: '\f105'; } /* '' */
+.ndxstudioicon-angle-up:before { content: '\f106'; } /* '' */
+.ndxstudioicon-angle-down:before { content: '\f107'; } /* '' */
+.ndxstudioicon-desktop:before { content: '\f108'; } /* '' */
+.ndxstudioicon-laptop:before { content: '\f109'; } /* '' */
+.ndxstudioicon-tablet:before { content: '\f10a'; } /* '' */
+.ndxstudioicon-mobile:before { content: '\f10b'; } /* '' */
+.ndxstudioicon-circle-o:before { content: '\f10c'; } /* '' */
+.ndxstudioicon-quote-left:before { content: '\f10d'; } /* '' */
+.ndxstudioicon-quote-right:before { content: '\f10e'; } /* '' */
+.ndxstudioicon-spinner:before { content: '\f110'; } /* '' */
+.ndxstudioicon-circle:before { content: '\f111'; } /* '' */
+.ndxstudioicon-mail-reply:before { content: '\f112'; } /* '' */
+.ndxstudioicon-github-alt:before { content: '\f113'; } /* '' */
+.ndxstudioicon-folder-o:before { content: '\f114'; } /* '' */
+.ndxstudioicon-folder-open-o:before { content: '\f115'; } /* '' */
+.ndxstudioicon-flag-o:before { content: '\f11d'; } /* '' */
+.ndxstudioicon-mail-reply-all:before { content: '\f122'; } /* '' */
+.ndxstudioicon-star-half-o:before { content: '\f123'; } /* '' */
+.ndxstudioicon-location-arrow:before { content: '\f124'; } /* '' */
+.ndxstudioicon-unlink:before { content: '\f127'; } /* '' */
+.ndxstudioicon-question:before { content: '\f128'; } /* '' */
+.ndxstudioicon-info:before { content: '\f129'; } /* '' */
+.ndxstudioicon-exclamation:before { content: '\f12a'; } /* '' */
+.ndxstudioicon-puzzle-piece:before { content: '\f12e'; } /* '' */
+.ndxstudioicon-microphone:before { content: '\f130'; } /* '' */
+.ndxstudioicon-calendar-o:before { content: '\f133'; } /* '' */
+.ndxstudioicon-chevron-circle-left:before { content: '\f137'; } /* '' */
+.ndxstudioicon-chevron-circle-right:before { content: '\f138'; } /* '' */
+.ndxstudioicon-chevron-circle-up:before { content: '\f139'; } /* '' */
+.ndxstudioicon-chevron-circle-down:before { content: '\f13a'; } /* '' */
+.ndxstudioicon-unlock-alt:before { content: '\f13e'; } /* '' */
+.ndxstudioicon-ellipsis-h:before { content: '\f141'; } /* '' */
+.ndxstudioicon-ellipsis-v:before { content: '\f142'; } /* '' */
+.ndxstudioicon-rss-square:before { content: '\f143'; } /* '' */
+.ndxstudioicon-play-circle:before { content: '\f144'; } /* '' */
+.ndxstudioicon-minus-square:before { content: '\f146'; } /* '' */
+.ndxstudioicon-minus-square-o:before { content: '\f147'; } /* '' */
+.ndxstudioicon-level-up:before { content: '\f148'; } /* '' */
+.ndxstudioicon-level-down:before { content: '\f149'; } /* '' */
+.ndxstudioicon-check-square:before { content: '\f14a'; } /* '' */
+.ndxstudioicon-pencil-square:before { content: '\f14b'; } /* '' */
+.ndxstudioicon-external-link-square:before { content: '\f14c'; } /* '' */
+.ndxstudioicon-compass:before { content: '\f14e'; } /* '' */
+.ndxstudioicon-caret-square-o-down:before { content: '\f150'; } /* '' */
+.ndxstudioicon-caret-square-o-up:before { content: '\f151'; } /* '' */
+.ndxstudioicon-caret-square-o-right:before { content: '\f152'; } /* '' */
+.ndxstudioicon-euro:before { content: '\f153'; } /* '' */
+.ndxstudioicon-pound:before { content: '\f154'; } /* '' */
+.ndxstudioicon-dollar:before { content: '\f155'; } /* '' */
+.ndxstudioicon-rupee:before { content: '\f156'; } /* '' */
+.ndxstudioicon-file:before { content: '\f15b'; } /* '' */
+.ndxstudioicon-file-text:before { content: '\f15c'; } /* '' */
+.ndxstudioicon-sort-amount-up:before { content: '\f160'; } /* '' */
+.ndxstudioicon-sort-amount-down:before { content: '\f161'; } /* '' */
+.ndxstudioicon-thumbs-up:before { content: '\f164'; } /* '' */
+.ndxstudioicon-thumbs-down:before { content: '\f165'; } /* '' */
+.ndxstudioicon-youtube:before { content: '\f167'; } /* '' */
+.ndxstudioicon-youtube-play:before { content: '\f16a'; } /* '' */
+.ndxstudioicon-dropbox:before { content: '\f16b'; } /* '' */
+.ndxstudioicon-instagram:before { content: '\f16d'; } /* '' */
+.ndxstudioicon-flickr:before { content: '\f16e'; } /* '' */
+.ndxstudioicon-tumblr:before { content: '\f173'; } /* '' */
+.ndxstudioicon-tumblr-square:before { content: '\f174'; } /* '' */
+.ndxstudioicon-long-arrow-down:before { content: '\f175'; } /* '' */
+.ndxstudioicon-long-arrow-up:before { content: '\f176'; } /* '' */
+.ndxstudioicon-long-arrow-left:before { content: '\f177'; } /* '' */
+.ndxstudioicon-long-arrow-right:before { content: '\f178'; } /* '' */
+.ndxstudioicon-android:before { content: '\f17b'; } /* '' */
+.ndxstudioicon-dribble:before { content: '\f17d'; } /* '' */
+.ndxstudioicon-skype:before { content: '\f17e'; } /* '' */
+.ndxstudioicon-trello:before { content: '\f181'; } /* '' */
+.ndxstudioicon-archive:before { content: '\f187'; } /* '' */
+.ndxstudioicon-arrow-circle-o-right:before { content: '\f18e'; } /* '' */
+.ndxstudioicon-arrow-circle-o-left:before { content: '\f190'; } /* '' */
+.ndxstudioicon-caret-square-o-left:before { content: '\f191'; } /* '' */
+.ndxstudioicon-dot-circle-o:before { content: '\f192'; } /* '' */
+.ndxstudioicon-vimeo-square:before { content: '\f194'; } /* '' */
+.ndxstudioicon-plus-square-o:before { content: '\f196'; } /* '' */
+.ndxstudioicon-slack:before { content: '\f198'; } /* '' */
+.ndxstudioicon-envelope-square:before { content: '\f199'; } /* '' */
+.ndxstudioicon-wordpress:before { content: '\f19a'; } /* '' */
+.ndxstudioicon-yahoo:before { content: '\f19e'; } /* '' */
+.ndxstudioicon-google:before { content: '\f1a0'; } /* '' */
+.ndxstudioicon-delicious:before { content: '\f1a5'; } /* '' */
+.ndxstudioicon-digg:before { content: '\f1a6'; } /* '' */
+.ndxstudioicon-language:before { content: '\f1ab'; } /* '' */
+.ndxstudioicon-fax:before { content: '\f1ac'; } /* '' */
+.ndxstudioicon-cubes:before { content: '\f1b3'; } /* '' */
+.ndxstudioicon-behance:before { content: '\f1b4'; } /* '' */
+.ndxstudioicon-behance-square:before { content: '\f1b5'; } /* '' */
+.ndxstudioicon-file-pdf-o:before { content: '\f1c1'; } /* '' */
+.ndxstudioicon-file-word-o:before { content: '\f1c2'; } /* '' */
+.ndxstudioicon-file-excel-o:before { content: '\f1c3'; } /* '' */
+.ndxstudioicon-file-powerpoint-o:before { content: '\f1c4'; } /* '' */
+.ndxstudioicon-file-image-o:before { content: '\f1c5'; } /* '' */
+.ndxstudioicon-file-archive-o:before { content: '\f1c6'; } /* '' */
+.ndxstudioicon-file-audio-o:before { content: '\f1c7'; } /* '' */
+.ndxstudioicon-file-video-o:before { content: '\f1c8'; } /* '' */
+.ndxstudioicon-file-code-o:before { content: '\f1c9'; } /* '' */
+.ndxstudioicon-life-ring:before { content: '\f1cd'; } /* '' */
+.ndxstudioicon-circle-o-notch:before { content: '\f1ce'; } /* '' */
+.ndxstudioicon-git-square:before { content: '\f1d2'; } /* '' */
+.ndxstudioicon-git:before { content: '\f1d3'; } /* '' */
+.ndxstudioicon-paper-plane:before { content: '\f1d8'; } /* '' */
+.ndxstudioicon-paper-plane-o:before { content: '\f1d9'; } /* '' */
+.ndxstudioicon-history:before { content: '\f1da'; } /* '' */
+.ndxstudioicon-sliders:before { content: '\f1de'; } /* '' */
+.ndxstudioicon-share-alt:before { content: '\f1e0'; } /* '' */
+.ndxstudioicon-share-alt-square:before { content: '\f1e1'; } /* '' */
+.ndxstudioicon-newspaper:before { content: '\f1ea'; } /* '' */
+.ndxstudioicon-copyright:before { content: '\f1f9'; } /* '' */
+.ndxstudioicon-at:before { content: '\f1fa'; } /* '' */
+.ndxstudioicon-eyedropper:before { content: '\f1fb'; } /* '' */
+.ndxstudioicon-brush:before { content: '\f1fc'; } /* '' */
+.ndxstudioicon-area-chart:before { content: '\f1fe'; } /* '' */
+.ndxstudioicon-pie-chart:before { content: '\f200'; } /* '' */
+.ndxstudioicon-line-chart:before { content: '\f201'; } /* '' */
+.ndxstudioicon-lastfm:before { content: '\f202'; } /* '' */
+.ndxstudioicon-lastfm-square:before { content: '\f203'; } /* '' */
+.ndxstudioicon-shirtsinbulk:before { content: '\f214'; } /* '' */
+.ndxstudioicon-cart-plus:before { content: '\f217'; } /* '' */
+.ndxstudioicon-cart-arrow-down:before { content: '\f218'; } /* '' */
+.ndxstudioicon-pinterest-p:before { content: '\f231'; } /* '' */
+.ndxstudioicon-whatsapp:before { content: '\f232'; } /* '' */
+.ndxstudioicon-user-plus:before { content: '\f234'; } /* '' */
+.ndxstudioicon-user-times:before { content: '\f235'; } /* '' */
+.ndxstudioicon-opencart:before { content: '\f23d'; } /* '' */
+.ndxstudioicon-television:before { content: '\f26c'; } /* '' */
+.ndxstudioicon-calendar-plus-o:before { content: '\f271'; } /* '' */
+.ndxstudioicon-calendar-minus-o:before { content: '\f272'; } /* '' */
+.ndxstudioicon-calendar-times-o:before { content: '\f273'; } /* '' */
+.ndxstudioicon-calendar-check-o:before { content: '\f274'; } /* '' */
+.ndxstudioicon-map-pin:before { content: '\f276'; } /* '' */
+.ndxstudioicon-map-signs:before { content: '\f277'; } /* '' */
+.ndxstudioicon-map-o:before { content: '\f278'; } /* '' */
+.ndxstudioicon-map:before { content: '\f279'; } /* '' */
+.ndxstudioicon-commenting:before { content: '\f27a'; } /* '' */
+.ndxstudioicon-commenting-o:before { content: '\f27b'; } /* '' */
+.ndxstudioicon-vimeo:before { content: '\f27d'; } /* '' */
+.ndxstudioicon-shopping-bag:before { content: '\f290'; } /* '' */
+.ndxstudioicon-shopping-basket:before { content: '\f291'; } /* '' */
+.ndxstudioicon-hashtag:before { content: '\f292'; } /* '' */
+.ndxstudioicon-percent:before { content: '\f295'; } /* '' */
+.ndxstudioicon-envelope-open:before { content: '\f2b6'; } /* '' */
+.ndxstudioicon-envelope-open-o:before { content: '\f2b7'; } /* '' */
+.ndxstudioicon-user-circle:before { content: '\f2bd'; } /* '' */
+.ndxstudioicon-user-circle-o:before { content: '\f2be'; } /* '' */
+.ndxstudioicon-user-o:before { content: '\f2c0'; } /* '' */
+.ndxstudioicon-telegram:before { content: '\f2c6'; } /* '' */
+.ndxstudioicon-window-close:before { content: '\f2d3'; } /* '' */
+.ndxstudioicon-github-square:before { content: '\f300'; } /* '' */
+.ndxstudio-icon-ext-x-icon-square:before { content: '\f304'; } /* '' */
+.ndxstudioicon-facebook-square:before { content: '\f308'; } /* '' */
+.ndxstudioicon-linkedin-square:before { content: '\f30c'; } /* '' */
+
+
+/*--------------------------------------------------------------*/
+  /* #region - Ext Icons */
+/*--------------------------------------------------------------*/
+
+  @font-face {
+    font-family: 'Ext Icons';
+    src: url('../font/ext-icons.eot?70837484');
+    src: url('../font/ext-icons.eot?70837484#iefix') format('embedded-opentype'),
+        url('../font/ext-icons.woff2?70837484') format('woff2'),
+        url('../font/ext-icons.woff?70837484') format('woff'),
+        url('../font/ext-icons.ttf?70837484') format('truetype'),
+        url('../font/ext-icons.svg?70837484#ext-icons') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+  }
+  /* Chrome hack: SVG is rendered more smooth in Windozze. 100% magic, uncomment if you need it. */
+  /* Note, that will break hinting! In other OS-es font will be not as sharp as it could be */
+  /*
+  @media screen and (-webkit-min-device-pixel-ratio:0) {
+    @font-face {
+      font-family: 'Ext Icons';
+      src: url('../font/ext-icons.svg?70837484#ext-icons') format('svg');
+    }
+  }
+  */
+
+  [class^="exticon-"]:before, [class*=" exticon-"]:before {
+    font-family: "Ext Icons";
+    font-style: normal;
+    font-weight: normal;
+    speak: never;
+
+    display: inline-block;
+    text-decoration: inherit;
+    width: 1em;
+    margin-right: .2em;
+    text-align: center;
+    /* opacity: .8; */
+
+    /* For safety - reset parent styles, that can break glyph codes*/
+    font-variant: normal;
+    text-transform: none;
+
+    /* fix buttons height, for twitter bootstrap */
+    line-height: 1em;
+
+    /* Animation center compensation - margins should be symmetric */
+    /* remove if not needed */
+    margin-left: .2em;
+
+    /* you can be more comfortable with increased icons size */
+    /* font-size: 120%; */
+
+    /* Font smoothing. That was taken from TWBS */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    /* Uncomment for 3D effect */
+    /* text-shadow: 1px 1px 1px rgba(127, 127, 127, 0.3); */
+  }
+
+  .exticon-gridcol-ii:before { content: '\e816'; } /* '' */
+  .exticon-gridcol-iii:before { content: '\e819'; } /* '' */
+  .exticon-gridcol-iv:before { content: '\e801'; } /* '' */
+  .exticon-list-view:before { content: '\e815'; } /* '' */
+  .exticon-list-left:before { content: '\e814'; } /* '' */
+  .exticon-list-right:before { content: '\e812'; } /* '' */
+  .exticon-shopbag-plus:before { content: '\e807'; } /* '' */
+  .exticon-shopbag-plus-fill:before { content: '\e81a'; } /* '' */
+  .exticon-shopbag-view:before { content: '\e80f'; } /* '' */
+  .exticon-shopbag-view-fill:before { content: '\e804'; } /* '' */
+  .exticon-shopbag-option:before { content: '\e81b'; } /* '' */
+  .exticon-heartfill-plus:before { content: '\e802'; } /* '' */
+  .exticon-heartfill:before { content: '\e803'; } /* '' */
+  .exticon-heartfill-alt:before { content: '\e80d'; } /* '' */
+  .exticon-sizeguide:before { content: '\e808'; } /* '' */
+  .exticon-sizeguide-alt:before { content: '\e809'; } /* '' */
+  .exticon-sizescale:before { content: '\e80a'; } /* '' */
+  .exticon-sizescale-alt:before { content: '\e80b'; } /* '' */
+  .exticon-external:before { content: '\e80c'; } /* '' */
+  .exticon-eye:before { content: '\e80e'; } /* '' */
+  .exticon-list:before { content: '\e818'; } /* '' */
+  .exticon-navarrow-more:before { content: '\e806'; } /* '' */
+  .exticon-magnifier:before { content: '\e813'; } /* '' */
+  .exticon-stacked:before { content: '\e817'; } /* '' */
+
+/* #endregion - Shop Icons */
+
+/* Ext-added Frame Work Icons-starts*/
+@font-face {
+  font-family: 'ndxstudio-ext-icon';
+  src: url('../font/ndxstudio-ext-icon.eot?23488262');
+  src: url('../font/ndxstudio-ext-icon.eot?23488262#iefix') format('embedded-opentype'),
+       url('../font/ndxstudio-ext-icon.woff2?23488262') format('woff2'),
+       url('../font/ndxstudio-ext-icon.woff?23488262') format('woff'),
+       url('../font/ndxstudio-ext-icon.ttf?23488262') format('truetype'),
+       url('../font/ndxstudio-ext-icon.svg?23488262#ndxstudio-ext-icon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+/* Chrome hack: SVG is rendered more smooth in Windozze. 100% magic, uncomment if you need it. */
+/* Note, that will break hinting! In other OS-es font will be not as sharp as it could be */
+/*
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  @font-face {
+    font-family: 'ndxstudio-ext-icon';
+    src: url('../font/ndxstudio-ext-icon.svg?23488262#ndxstudio-ext-icon') format('svg');
+  }
+}
+*/
+[class^="ndxstudio-icon-ext"]:before, [class*=" ndxstudio-icon-ext-"]:before {
+  font-family: "ndxstudio-ext-icon";
+  font-style: normal;
+  font-weight: normal;
+  speak: never;
+  display: inline-block;
+  text-decoration: inherit;
+  width: 1em;
+  margin-right: .2em;
+  text-align: center;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1em;
+  margin-left: .2em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ndxstudio-icon-ext-triangle-left:before { content: '\e802'; } /* '' */
+.ndxstudio-icon-ext-triangle-right:before { content: '\e803'; } /* '' */
+.ndxstudio-icon-ext-x-icon:before { content: '\e804'; } /* '' */
+
+
+
+/* New-icons */
+
+
+
+
+@font-face {
+  font-family: 'quizora-new-icons';
+  src: url('../font/quizora-new-icons.eot?71950746');
+  src: url('../font/quizora-new-icons.eot?71950746#iefix') format('embedded-opentype'),
+       url('../font/quizora-new-icons.woff2?71950746') format('woff2'),
+       url('../font/quizora-new-icons.woff?71950746') format('woff'),
+       url('../font/quizora-new-icons.ttf?71950746') format('truetype'),
+       url('../font/quizora-new-icons.svg?71950746#quizora-new-icons') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+/* Chrome hack: SVG is rendered more smooth in Windozze. 100% magic, uncomment if you need it. */
+/* Note, that will break hinting! In other OS-es font will be not as sharp as it could be */
+/*
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  @font-face {
+    font-family: 'quizora-new-icons';
+    src: url('../font/quizora-new-icons.svg?71950746#quizora-new-icons') format('svg');
+  }
+}
+*/
+[class^="ndxstudio-icons-"]:before, [class*=" ndxstudio-icons-"]:before {
+  font-family: "quizora-new-icons";
+  font-style: normal;
+  font-weight: normal;
+  speak: never;
+
+  display: inline-block;
+  text-decoration: inherit;
+  width: 1em;
+  margin-right: .2em;
+  text-align: center;
+  /* opacity: .8; */
+
+  /* For safety - reset parent styles, that can break glyph codes*/
+  font-variant: normal;
+  text-transform: none;
+
+  /* fix buttons height, for twitter bootstrap */
+  line-height: 1em;
+
+  /* Animation center compensation - margins should be symmetric */
+  /* remove if not needed */
+  margin-left: .2em;
+
+  /* you can be more comfortable with increased icons size */
+  /* font-size: 120%; */
+
+  /* Font smoothing. That was taken from TWBS */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Uncomment for 3D effect */
+  /* text-shadow: 1px 1px 1px rgba(127, 127, 127, 0.3); */
+}
+
+.ndxstudio-icons-btn-right-arrow:before { content: '\e800'; } /* '' */
+.ndxstudio-icons-btn-left-arrow:before { content: '\e801'; } /* '' */
+

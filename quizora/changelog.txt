@@ -1,0 +1,7 @@
+*** Quizora WordPress Theme Changelog ***
+
+06/01/2026 - Version 1.0.0
+
+    * First release!
+    * Demo content added
+    * WPML config file updated 

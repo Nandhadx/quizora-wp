@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg">
+<metadata>Copyright (C) 2026 by original authors @ fontello.com</metadata>
+<defs>
+<font id="quizora-new-icons" horiz-adv-x="1000" >
+<font-face font-family="quizora-new-icons" font-weight="400" font-stretch="normal" units-per-em="1000" ascent="850" descent="-150" />
+<missing-glyph horiz-adv-x="1000" />
+<glyph glyph-name="btn-right-arrow" unicode="&#xe800;" d="M81 311h-40v79h39v-40-39z m838 78c22 0 39-18 39-39 0-22-18-39-39-39v39 39z m-838-39v39h838v-39-39h-838v39z m409-485l-56 56 430 429-430 429 56 56 457-457c7-7 12-17 12-28s-4-20-12-28l-457-457z" horiz-adv-x="1000" />
+
+<glyph glyph-name="btn-left-arrow" unicode="&#xe801;" d="M919 350v39h39v-79h-39v40z m-838 0v-39c-22 0-39 18-39 39 0 22 18 39 39 39v-39z m838-39h-838v39 39h838v-39-39z m-866 11c-8 8-12 18-12 28s4 20 12 28l457 457 56-56-430-429 429-429-55-56-457 457z" horiz-adv-x="1000" />
+</font>
+</defs>
+</svg>

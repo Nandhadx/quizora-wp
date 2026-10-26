@@ -1,0 +1,115 @@
+/**
+    Accordion & Toggle Transition
+*/
+
+.ndxstudio-accordion-toggle-holder,
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder,
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder .ndxstudio-accordion-toggle-icon {
+    -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); }
+
+/**
+    Accordion & Toggle Common
+*/
+
+.ndxstudio-accordion-toggle-holder { overflow: hidden; width: 100%; margin: 0 auto; }
+
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder,
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-description { 
+    background-image: none; border-radius: 0px; }
+
+.ndxstudio-accordion-toggle-holder:not(.ndxstudio-template-bordered) .ndxstudio-accordion-toggle-wrapper:not(:last-child) { 
+    margin-bottom: 20px; }
+
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-wrapper { 
+    display: flex; flex-wrap: wrap; width: 100%; }
+
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder { 
+    font-size: 1.2rem; line-height: normal; position: relative; display: flex; 
+    width: 100%; margin: 0 auto; padding: 18px clamp(1.25rem, 1.0838rem + 0.5552vw, 1.75rem);/*28-20*/ cursor: pointer; }
+
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder .ndxstudio-accordion-toggle-title { 
+    display: flex; font-family: var(--ndxstudio-elementor-typo-primary-font-family); flex-grow: 1; overflow-wrap: break-word; text-transform: capitalize; word-break: break-word; align-items: flex-end; margin: 0;}
+
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder .ndxstudio-accordion-toggle-title div[class*='-title-prefix'] { 
+    line-height: normal; position: relative; margin: 0 10px 0 0; padding: 0 5px 0 0; display: inline-block; }
+
+/* .ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder .ndxstudio-accordion-toggle-title div[class*='-title-prefix']:not(.icon):before {
+    content: ''; position: absolute; width: 3px; height: 3px; top: 16px; right: 0; bottom: auto; left: auto; background: currentColor; } */
+
+.ndxstudio-accordion-toggle-holder[class*='-expand-collapse-position-start'] .ndxstudio-accordion-toggle-title-holder { 
+    flex-direction: row-reverse; justify-content: start; }
+
+.ndxstudio-accordion-toggle-holder[class*='-expand-collapse-position-start'] .ndxstudio-accordion-toggle-title-holder .ndxstudio-accordion-toggle-icon { 
+    margin: 0 20px 0 0; }
+
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-description { 
+    padding: 14px 28px; font-size: 1rem; width: 100%; 
+    font-family: var(--ndxstudio-elementor-typo-text-font-family); background: transparent; }
+
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-description p {margin: 0;}
+
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder .ndxstudio-accordion-toggle-icon { 
+    position: relative; display: flex; flex-shrink: 0; width: 17px; height: 17px; margin-left: 15px; margin-top: 7px; }
+
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder .ndxstudio-accordion-toggle-icon > div { 
+    position: absolute; top: 0; right: 0; bottom: 0; left: 0; display: flex; 
+    align-items: center; justify-content: flex-end; margin: auto; }
+
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder.ui-state-active .ndxstudio-accordion-toggle-icon [class*='-toggle-icon-expand'] { opacity: 0; }
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder .ndxstudio-accordion-toggle-icon [class*='-toggle-icon-expand'] { opacity: 1; }
+
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder.ui-state-active .ndxstudio-accordion-toggle-icon [class*='-toggle-icon-collapse'] { opacity: 1; }
+.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder .ndxstudio-accordion-toggle-icon [class*='-toggle-icon-collapse'] { opacity: 0; }
+
+
+/** 
+    Template Classic 
+*/
+
+.ndxstudio-template-classic .ndxstudio-accordion-toggle-wrapper { 
+    position: relative; overflow: hidden; background-color: var(--ndxstudioTertiaryColor); 
+    -webkit-border-radius: var(--ndxstudioRadius_Zero); border-radius: var(--ndxstudioRadius_Zero); }
+
+.ndxstudio-template-classic .ndxstudio-accordion-toggle-title-holder { 
+    border: none; background-color: transparent; color: var(--ndxstudio-elementor-color-primary); }
+
+.ndxstudio-template-classic .ndxstudio-accordion-toggle-description { border: none; padding: 0 28px 20px; }
+
+
+
+/** 
+    Template Bordered 
+*/
+
+.ndxstudio-template-bordered .ndxstudio-accordion-toggle-wrapper { margin-bottom: 0; }
+
+.ndxstudio-template-bordered .ndxstudio-accordion-toggle-title-holder { color: var(--ndxstudio-elementor-color-primary); }
+.ndxstudio-dark-bg .ndxstudio-template-bordered .ndxstudio-accordion-toggle-title-holder { color: var(--ndxstudio-elementor-color-white); }
+
+
+.ndxstudio-template-bordered .ndxstudio-accordion-toggle-description {
+    padding: 0 0 30px;  }
+
+.ndxstudio-template-bordered .ndxstudio-accordion-toggle-wrapper:last-child .ndxstudio-accordion-toggle-description { border-top: 0; }
+
+.ndxstudio-template-bordered .ndxstudio-accordion-toggle-wrapper:not(:last-child) .ndxstudio-accordion-toggle-description { border-bottom: 0; }
+.ndxstudio-template-bordered .ndxstudio-accordion-toggle-wrapper:first-child .ndxstudio-accordion-toggle-title-holder{padding-top: 0;}
+.ndxstudio-template-bordered .ndxstudio-accordion-toggle-wrapper:last-child .ndxstudio-accordion-toggle-title-holder{padding-bottom: 0;}
+.ndxstudio-template-bordered .ndxstudio-accordion-toggle-wrapper:last-child .ndxstudio-accordion-toggle-description{padding-bottom: 0;padding-top: 20px;}
+
+.ndxstudio-template-bordered .ndxstudio-accordion-toggle-title-holder.ui-state-hover,
+.ndxstudio-template-bordered .ndxstudio-accordion-toggle-title-holder.ui-state-active { color: var(--ndxstudio-elementor-color-primary);  }
+.ndxstudio-template-bordered.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-title-holder{padding: 30px 0; backface-visibility: hidden;}
+ .ndxstudio-template-bordered .ndxstudio-accordion-toggle-title-holder.ui-state-active{padding-bottom: 20px;}
+ .ndxstudio-template-bordered.ndxstudio-accordion-toggle-holder .ndxstudio-accordion-toggle-description p{ padding-right: 6%; }
+
+
+
+/* Keep only ONE border — consistent red */
+
+.ndxstudio-template-bordered .ndxstudio-accordion-toggle-wrapper:not(:last-child){ border-bottom: 1px solid var(--ndxstudioBorderColor); }
+
+/* Optional – if jQuery UI is adding corner borders, kill those too */
+
+.ndxstudio-template-bordered .ui-corner-all, .ndxstudio-template-bordered .ui-corner-top, .ndxstudio-template-bordered .ui-corner-bottom { 
+    background: transparent; box-shadow: none !important; }

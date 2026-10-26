@@ -1,0 +1,86 @@
+/*--------------------------------------------------------------*/
+    /* #region - Products Listing */
+/*--------------------------------------------------------------*/
+
+    /*----*****---- << Product Pagination >> ----*****----*/
+
+    .ndxstudio-product-pagination { clear: both; float: left; margin: 30px 0 10px; padding: 0; text-align: center; width:100%; }
+
+    .ndxstudio-product-pagination ul { float:left; margin: 0; padding: 0; }
+
+    .ndxstudio-product-pagination ul li, .ndxstudio-product-pagination .prev-post, .ndxstudio-product-pagination .next-post { 
+        display: inline-block; float: none; margin: 0; line-height: 1.5em; padding: 0; }
+
+    .ndxstudio-product-pagination .prev-post a span { margin-right: 0; display: inline-flex; }
+    .ndxstudio-product-pagination .next-post a span { margin-left: 0; display: inline-flex; }
+
+    .woocommerce .ndxstudio-product-pagination ul { clear: none; display: inline-block; float: none; }
+
+
+/* Product Listing with grid */
+
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products:not(.products-apply-isotope) .product .ndxstudio-col { 
+        width: 100% !important; }
+
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products:not(.products-apply-isotope, .swiper-wrapper) { margin: 0; }
+
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products:not(.products-apply-isotope, .swiper-wrapper) .product .ndxstudio-col { 
+        padding: 0; }
+
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products:not(.products-apply-isotope, .swiper-wrapper) .product .ndxstudio-col .product-wrapper { margin: 0; }
+
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper) { 
+        display: grid; gap: 30px; width: 100%; margin: 0; }
+
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-5"]:not(.products-apply-isotope, .swiper-wrapper),
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper).ndxstudio-column-4 { grid-template-columns: repeat(5,1fr); }
+
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-4"]:not(.products-apply-isotope, .swiper-wrapper),
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper).ndxstudio-column-4 { grid-template-columns: repeat(4,1fr); }
+
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-3"]:not(.products-apply-isotope, .swiper-wrapper),
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper).ndxstudio-column-3 { grid-template-columns: repeat(3,1fr); }
+
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-2"]:not(.products-apply-isotope, .swiper-wrapper),
+    .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper).ndxstudio-column-2 { grid-template-columns: repeat(2,1fr); }
+
+
+    @media only screen and (min-width:1281px) and (max-width:1540px) {
+        .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper) { grid-template-columns: repeat(4,1fr); }
+
+        .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-3"]:not(.products-apply-isotope, .swiper-wrapper),
+        .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper).ndxstudio-column-3 { grid-template-columns: repeat(3,1fr); }
+        .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-2"]:not(.products-apply-isotope, .swiper-wrapper),
+        .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper).ndxstudio-column-2 { grid-template-columns: repeat(2,1fr); }
+    }
+
+    @media only screen and (min-width:1025px) and (max-width:1280px) { 
+        .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper) { grid-template-columns: repeat(4,1fr); }
+
+        .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-3"]:not(.products-apply-isotope, .swiper-wrapper),
+        .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper).ndxstudio-column-3 { grid-template-columns: repeat(3,1fr); }
+        .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-2"]:not(.products-apply-isotope, .swiper-wrapper),
+        .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper).ndxstudio-column-2 { grid-template-columns: repeat(2,1fr); }
+    }
+
+    @media only screen and (min-width:481px) and (max-width:1024px) {
+        .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper) { grid-template-columns: repeat(2,1fr); }
+    }
+
+    @media only screen and (max-width:480px) {
+        .elementor-widget-ndxstudio-shop-products .woocommerce ul.products[class*="column-"]:not(.products-apply-isotope, .swiper-wrapper) { grid-template-columns: repeat(1,1fr); }
+    }
+
+
+/* #endregion - Products Listing */
+
+/*--------------------------------------------------------------
+    Accents
+--------------------------------------------------------------*/
+
+	/*----*****---- <<  Primary >> ----*****----*/
+    .ndxstudio-product-pagination ul li a:hover, .ndxstudio-product-pagination ul li span.current,
+    .ndxstudio-product-pagination .prev-post a:hover, .ndxstudio-product-pagination .next-post a:hover { 
+        background-color: var(--ndxstudioPrimaryColor); }
+
+/* #endregion - Accents */

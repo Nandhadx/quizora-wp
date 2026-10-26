@@ -1,0 +1,19 @@
+.quizora-motion-animation-disabled .elementor-invisible {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.quizora-motion-animation-disabled .elementor-widget.animated,
+.quizora-motion-animation-disabled .elementor-widget[data-settings*="animation"] {
+    animation: none !important;
+    transition: none !important;
+}
+
+.quizora-motion-animation-disabled .elementor-motion-effects-element {
+    transform: none !important;
+}
+
+.quizora-motion-animation-disabled [class*="elementor-animation"] {
+    animation: none !important;
+    transition: none !important;
+}

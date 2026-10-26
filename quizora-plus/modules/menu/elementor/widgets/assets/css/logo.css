@@ -1,0 +1,27 @@
+
+/*--------------------------------------------------------------
+   Logo
+--------------------------------------------------------------*/
+
+.ndxstudio-logo-container a {
+    color: inherit;
+}
+
+.ndxstudio-logo-container a img {
+    display: inline-block;
+    vertical-align: middle;
+    vertical-align: middle;
+}
+
+.ndxstudio-logo-container a .site-title {
+    color: var(--ndxstudioHeadAltColor);
+    clear: both;
+    display: block;
+    font-family: var(--ndxstudioFontTypo_Alt);
+    font-size: var(--ndxstudioFontSize_H2);
+    font-weight: bold;
+    line-height: 1.1;
+    transition: inherit;
+}
+
+.ndxstudio-logo-container a:hover .site-title { color: inherit; }

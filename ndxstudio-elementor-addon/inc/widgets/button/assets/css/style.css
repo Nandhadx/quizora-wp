@@ -1,0 +1,346 @@
+.ndxstudio-button-holder { 
+    display: inline-flex; position: relative; -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); }
+
+.ndxstudio-button { 
+    border: 1px solid transparent; display: inline-flex; align-items: center; font-size: 1em; letter-spacing: 0; 
+    line-height: normal; margin: 0; overflow: visible; position: relative; z-index: 0; text-decoration: none; 
+    text-transform: none; -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); }
+
+.ndxstudio-button, .ndxstudio-button-holder .ndxstudio-button { 
+    display: inline-flex; background-color: var(--ndxstudio-elementor-color-accent); color: var(--ndxstudio-elementor-color-white); 
+    justify-content: center; text-align: center; }
+
+.ndxstudio-dark-bg .ndxstudio-button, .ndxstudio-dark-bg .ndxstudio-button-holder .ndxstudio-button{
+    background-color: var(--ndxstudio-elementor-color-white,var(--ndxstudioAccentTxtColor)) ;
+    color: var(--ndxstudioPrimaryColor);
+}
+
+.ndxstudio-button .ndxstudio-button-text, 
+.ndxstudio-button .ndxstudio-button-icon { vertical-align: top; }
+
+.ndxstudio-button .ndxstudio-button-text { display: inline-grid; align-content: center; text-align: left; z-index: 2; gap: 8px; height: 100%;text-transform: capitalize; transition: var(--ndxstudio-Ad-Transition); }
+.ndxstudio-template-textual.ndxstudio-button-icon-before .ndxstudio-button .ndxstudio-button-text {padding-right: 24px;} 
+.ndxstudio-button:hover .ndxstudio-button-text{color: rgb(var(--ndxstudioPrimaryColorRgb),0.6);}
+.ndxstudio-dark-bg .ndxstudio-button:hover .ndxstudio-button-text{color:  rgb(var(--ndxstudioAccentTxtColorRgb),0.6);}
+.ndxstudio-button:hover .ndxstudio-button-icon + .ndxstudio-button-text{color: var(--ndxstudioAccentTxtColor);}
+.ndxstudio-dark-bg .ndxstudio-button:hover .ndxstudio-button-icon + .ndxstudio-button-text{color: var(--ndxstudioPrimaryColor);}
+.ndxstudio-button-holder.ndxstudio-button-size-sm .ndxstudio-button .ndxstudio-button-icon{ height: 46px; width: 46px; font-size: var(--ndxstudioFontSize_Base);}
+.ndxstudio-button-holder.ndxstudio-button-size-sm.ndxstudio-template-textual.ndxstudio-button-icon-before .ndxstudio-button::before{width: 46px;}
+.ndxstudio-button-holder.ndxstudio-button-size-lg .ndxstudio-button .ndxstudio-button-icon{ height: 66px; width: 66px;font-size: var(--ndxstudioFontSize_H5);}
+.ndxstudio-button-holder.ndxstudio-button-size-lg.ndxstudio-template-textual.ndxstudio-button-icon-before .ndxstudio-button::before{width: 66px;}
+.ndxstudio-button .ndxstudio-button-icon {    
+    height: 56px;
+    width: 56px;
+    color: var(--ndxstudioAccentTxtColor);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: calc(var(--ndxstudioFontSize_Base) + 2px);
+    border-radius: var(--ndxstudioRadius_Full);
+    -webkit-transition: var(--ndxstudio-Ad-Transition); 
+    transition: var(--ndxstudio-Ad-Transition);
+    z-index: 3;
+}
+.ndxstudio-button .ndxstudio-button-icon svg{ transform: translateX(0px); transition: var(--ndxstudio-Ad-Transition);}
+.ndxstudio-button:hover .ndxstudio-button-icon svg{ transform: translateX(5px);}
+
+.ndxstudio-dark-bg .ndxstudio-button .ndxstudio-button-icon{  color: var(--ndxstudioPrimaryColor); background-color: var(--ndxstudioAccentTxtColor);}
+
+.ndxstudio-button .ndxstudio-button-icon span { 
+    display: inherit; align-items: center; position: relative; 
+    -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); }
+
+.ndxstudio-button .ndxstudio-button-text .ndxstudio-button-subtext {     
+    display: block; font-size: 0.7em; letter-spacing: 1px; text-transform: uppercase; margin-top: -2px; }
+
+.ndxstudio-button-holder.ndxstudio-button-size-sm .ndxstudio-button { 
+    font-size: var(--ndxstudioFontSize_Ext); padding: var(--ndxstudioPadding_MiniBtn); 
+    font-family: var(--ndxstudio-elementor-typo-text-font-family); 
+    font-weight: var(--ndxstudioFontWeight_Ext); line-height: var(--ndxstudioLineHeight_Base); }
+
+.ndxstudio-button-holder.ndxstudio-button-size-nm .ndxstudio-button { 
+    font-size: var(--ndxstudioFontSize_Base); padding: var(--ndxstudioPadding_Btn); 
+    font-family: var(--ndxstudio-elementor-typo-text-font-family); 
+    font-weight: var(--ndxstudioFontWeight_Ext); line-height: var(--ndxstudioLineHeight_Base); }
+
+.ndxstudio-button-holder.ndxstudio-button-size-lg .ndxstudio-button { 
+    font-size: var(--ndxstudioFontSize_H6); padding: var(--ndxstudioPadding_MaxiBtn); 
+    font-family: var(--ndxstudio-elementor-typo-text-font-family); 
+    font-weight: var(--ndxstudioFontWeight_Ext); line-height: var(--ndxstudioLineHeight_Base); }
+
+.elementor-align-justify .ndxstudio-button-holder, .elementor-align-justify .ndxstudio-button-holder .ndxstudio-button { width: 100%; }
+
+.ndxstudio-button-holder.ndxstudio-button-icon-after .ndxstudio-button .ndxstudio-button-icon { margin-left: 8px; }
+.ndxstudio-button-holder.ndxstudio-button-icon-before-after .ndxstudio-button .ndxstudio-button-text { margin-left: 8px; margin-right: 8px; }
+
+
+/***** Button Options Styles *****/
+
+.ndxstudio-button-holder.ndxstudio-button-style-overline:before,
+.ndxstudio-button-holder.ndxstudio-button-style-line-through .ndxstudio-button .ndxstudio-button-text > span:before { 
+    content: ""; display: inline !important; height: 1px; pointer-events: none; 
+    position: absolute; bottom: 0; left: 0; right: 0; top: 0; 
+    width: auto; -webkit-transition: inherit; transition: inherit; }
+
+.ndxstudio-button-holder.ndxstudio-button-style-overline .ndxstudio-button { margin-top: 3px; }
+
+.ndxstudio-button-holder.ndxstudio-button-style-overline:before { bottom: auto; top: 0; }
+
+.ndxstudio-button-holder.ndxstudio-button-style-overline:before { 
+    color: var(--ndxstudio-elementor-color-accent); background-color: currentColor; background-image: inherit; }
+
+.ndxstudio-button-holder.ndxstudio-button-style-underline:focus:before,
+.ndxstudio-button-holder.ndxstudio-button-style-overline:focus:before,
+.ndxstudio-button-holder.ndxstudio-button-style-overline:hover:before { 
+    color: var(--ndxstudio-elementor-color-primary); background-color: currentColor; background-image: inherit; }
+
+.ndxstudio-dark-bg .ndxstudio-button-holder.ndxstudio-button-style-underline:before, .ndxstudio-dark-bg .ndxstudio-button-holder.ndxstudio-button-style-overline:before{
+    color: var(--ndxstudioAccentTxtColor);
+}
+
+.ndxstudio-button-holder.ndxstudio-button-style-line-through .ndxstudio-button .ndxstudio-button-text > span { position: relative; }
+
+.ndxstudio-button-holder.ndxstudio-button-style-line-through .ndxstudio-button .ndxstudio-button-text > span:before { 
+    background-color: currentColor; margin: auto; -webkit-transform: translateY(100%); transform: translateY(100%); }
+
+
+/** Template - Filled With Default Style **/
+
+.ndxstudio-button-holder.ndxstudio-template-filled[class*="ndxstudio-button-style-default"] .ndxstudio-button .ndxstudio-button-icon span {     
+    font-size: var(--ndxstudioFontSize_Ext); width: auto; height: auto; padding: 7px; 
+    display: inline-flex; align-items: center; justify-content: center; background-color: var(--ndxstudioAccentTxtColor); 
+    color: var(--ndxstudioPrimaryColor); -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); 
+    -webkit-border-radius: var(--ndxstudioRadius_Part); border-radius: var(--ndxstudioRadius_Part); }
+
+.ndxstudio-button-holder.ndxstudio-template-filled[class*="ndxstudio-button-style-default"] .ndxstudio-button:hover .ndxstudio-button-icon span {     
+    background-color: var(--ndxstudioPrimaryColor); color: var(--ndxstudioAccentTxtColor); }
+
+.ndxstudio-dark-bg .ndxstudio-button-holder.ndxstudio-template-filled .ndxstudio-button .ndxstudio-button-icon span{ background:var(--ndxstudioPrimaryColor); color: var(--ndxstudioAccentTxtColor); }
+
+.ndxstudio-dark-bg .ndxstudio-button-holder.ndxstudio-template-filled .ndxstudio-button:focus .ndxstudio-button-icon span,
+.ndxstudio-dark-bg .ndxstudio-button-holder.ndxstudio-template-filled .ndxstudio-button:hover .ndxstudio-button-icon span{background: var(--ndxstudioAccentTxtColor);  color: var(--ndxstudioPrimaryColor);  }
+
+
+/** Template - Bordered **/
+
+.ndxstudio-button-holder.ndxstudio-template-bordered .ndxstudio-button { background: none !important; border-color: currentColor; border-width: 1px; border-style: solid; }
+
+.ndxstudio-button-holder.ndxstudio-template-bordered .ndxstudio-button:not(:focus), 
+.ndxstudio-button-holder.ndxstudio-template-bordered .ndxstudio-button:not(:hover) { color: var(--ndxstudio-elementor-color-accent); }
+
+.ndxstudio-button-holder.ndxstudio-template-bordered .ndxstudio-button:focus, 
+.ndxstudio-button-holder.ndxstudio-template-bordered .ndxstudio-button:hover { color: var(--ndxstudio-elementor-color-primary); }
+
+.ndxstudio-dark-bg .ndxstudio-button-holder.ndxstudio-template-bordered .ndxstudio-button:not(:focus), 
+.ndxstudio-dark-bg .ndxstudio-button-holder.ndxstudio-template-bordered .ndxstudio-button:not(:hover){ color: var(--ndxstudioAccentTxtColor); }
+
+.ndxstudio-dark-bg .ndxstudio-button-holder.ndxstudio-template-bordered .ndxstudio-button:focus, 
+.ndxstudio-dark-bg .ndxstudio-button-holder.ndxstudio-template-bordered .ndxstudio-button:hover{ color: var(--ndxstudioLinkHoverColor); }
+
+/** Template - Textual **/
+
+.ndxstudio-button-holder.ndxstudio-template-textual .ndxstudio-button { 
+    border-width: 0; padding: 0;display: flex; gap: 10px; position: relative; overflow: hidden; align-items: center;  border-radius: var(--ndxstudioRadius_Part); transition: var(--ndxstudio-Ad-Transition);--webkit-transition:var(--ndxstudio-Ad-Transition); }
+    .ndxstudio-button-holder.ndxstudio-template-textual.ndxstudio-button-icon-before .ndxstudio-button{transition: var(--ndxstudio-Ad-Transition);--webkit-transition:var(--ndxstudio-Ad-Transition);}
+.ndxstudio-button-holder.ndxstudio-template-textual.ndxstudio-button-icon-before .ndxstudio-button::before{
+    content: '';
+    height: 100%;
+    width: 56px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: currentColor;
+    z-index: 0;
+    color: inherit;
+    border-radius: inherit;
+    transition: var(--ndxstudio-Ad-Transition);
+    }
+.ndxstudio-button-holder.ndxstudio-template-textual.ndxstudio-button-icon-before .ndxstudio-button:hover::before{background-color: var(--ndxstudioPrimaryColor);}
+.ndxstudio-dark-bg .ndxstudio-button-holder.ndxstudio-template-textual.ndxstudio-button-icon-before .ndxstudio-button::before{background-color: var(--ndxstudioAccentTxtColor);}
+.ndxstudio-button-holder.ndxstudio-template-textual .ndxstudio-button:hover::before{width: 100% !important;}
+.ndxstudio-button-holder.ndxstudio-template-textual .ndxstudio-button:not(:focus), 
+.ndxstudio-button-holder.ndxstudio-template-textual .ndxstudio-button:not(:hover) { 
+ border-width: 0; color: var(--ndxstudio-elementor-color-accent); background-color: transparent; }
+.ndxstudio-dark-bg .ndxstudio-button-holder.ndxstudio-template-textual .ndxstudio-button:not(:focus), 
+.ndxstudio-dark-bg .ndxstudio-button-holder.ndxstudio-template-textual .ndxstudio-button:not(:hover){ color: var(--ndxstudioAccentTxtColor); }    
+
+
+/** Template - Wave **/
+
+:root { --ndxstudio-Hover-Radius: 1.6vmax; --ndxstudio-Hover-Radius-Large: 6vmax; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-wave"]:not(.ndxstudio-template-textual) .ndxstudio-button {
+    position: relative; overflow: hidden; -webkit-border-radius: 0 var(--ndxstudio-Hover-Radius); 
+    border-radius: 0 var(--ndxstudio-Hover-Radius); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-wave"]:not(.ndxstudio-template-textual) .ndxstudio-button:hover { 
+    -webkit-border-radius: 0 var(--ndxstudioRadius_Zero); border-radius: 0 var(--ndxstudioRadius_Zero); }
+
+
+/** Template - Icon Animation **/
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"] .ndxstudio-button { 
+    position: relative; padding: 0; 
+    -webkit-border-radius: var(--ndxstudioRadius_Zero); border-radius: var(--ndxstudioRadius_Zero); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"] .ndxstudio-button:not(:focus), 
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"] .ndxstudio-button:not(:hover) { 
+    background: none !important; border-width: 0; color: var(--ndxstudio-elementor-color-accent); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"] .ndxstudio-button:focus, 
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"] .ndxstudio-button:hover { 
+    background: none !important; border-width: 0; color: var(--ndxstudio-elementor-color-primary);
+    -webkit-box-shadow: none; box-shadow: none; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"]:not(.ndxstudio-template-textual) .ndxstudio-button .ndxstudio-button-text {
+    background-color: var(--ndxstudio-elementor-color-accent); color: var(--ndxstudio-elementor-color-white);
+    -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); 
+    -webkit-border-radius: var(--ndxstudioRadius_Part); border-radius: var(--ndxstudioRadius_Part); margin: 0; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"]:not(.ndxstudio-template-textual) .ndxstudio-button:hover .ndxstudio-button-text {
+    background-color: var(--ndxstudioSecondaryColor); color: var(--ndxstudio-elementor-color-white); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-size-lg:not(.ndxstudio-template-textual) .ndxstudio-button .ndxstudio-button-text {
+    padding: var(--ndxstudioPadding_MaxiBtn); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-size-nm:not(.ndxstudio-template-textual) .ndxstudio-button .ndxstudio-button-text {
+    padding: var(--ndxstudioPadding_Btn); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-size-sm:not(.ndxstudio-template-textual) .ndxstudio-button .ndxstudio-button-text {
+    padding: var(--ndxstudioPadding_MiniBtn); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"] .ndxstudio-button .ndxstudio-button-icon { 
+    pointer-events: none; backface-visibility: hidden; isolation: isolate; will-change: transform; margin: 0; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"]:not(.ndxstudio-template-textual) .ndxstudio-button .ndxstudio-button-icon span {     
+    font-size: var(--ndxstudioFontSize_Base); width: 60px; height: 60px; 
+    display: inline-flex; align-items: center; justify-content: center; 
+    background-color: var(--ndxstudio-elementor-color-accent); color: var(--ndxstudio-elementor-color-white);
+    -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); 
+    -webkit-border-radius: var(--ndxstudioRadius_Part); border-radius: var(--ndxstudioRadius_Part); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"]:not(.ndxstudio-template-textual) .ndxstudio-button:hover .ndxstudio-button-icon span {     
+    background-color: var(--ndxstudioSecondaryColor); color: var(--ndxstudio-elementor-color-white); }
+
+
+/* For Border Template Styles */
+
+.ndxstudio-button-holder.ndxstudio-template-bordered[class*="ndxstudio-button-style-icon-animation"] .ndxstudio-button .ndxstudio-button-text {
+    background-color: inherit; color: inherit; border: 1px solid var(--ndxstudioSecondaryColor); }
+
+.ndxstudio-button-holder.ndxstudio-template-bordered[class*="ndxstudio-button-style-icon-animation"] .ndxstudio-button .ndxstudio-button-icon span { 
+    background-color: inherit; color: inherit; border: 1px solid var(--ndxstudioSecondaryColor); }
+
+.ndxstudio-button-holder.ndxstudio-template-bordered[class*="ndxstudio-button-style-icon-animation"] .ndxstudio-button:hover .ndxstudio-button-text,
+.ndxstudio-button-holder.ndxstudio-template-bordered[class*="ndxstudio-button-style-icon-animation"] .ndxstudio-button:hover .ndxstudio-button-icon span {
+    background-color: inherit; color: inherit; border-color: var(--ndxstudioLinkHoverColor); }
+
+
+/* For Textual Template Styles */
+
+.ndxstudio-button-holder.ndxstudio-template-textual[class*="ndxstudio-button-style-icon-animation"] .ndxstudio-button .ndxstudio-button-text { margin: 0; }
+
+.ndxstudio-button-holder.ndxstudio-template-textual[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-icon-before-after .ndxstudio-button .ndxstudio-button-text {
+    margin-left: -35px; }
+
+.ndxstudio-button-holder.ndxstudio-template-textual[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-icon-before-after .ndxstudio-button:hover .ndxstudio-button-text {
+    -webkit-transform: translateX(35px); transform: translateX(35px); }
+
+.ndxstudio-button-holder.ndxstudio-template-textual[class*="ndxstudio-button-style-icon-animation"] .ndxstudio-button .ndxstudio-button-icon span {
+    font-size: var(--ndxstudioFontSize_Base); width: 35px; height: 35px; 
+    display: inline-flex; align-items: center; justify-content: center;
+    -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); }
+
+
+/* For Twice Icon Anim */
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-icon-before-after .ndxstudio-button .ndxstudio-button-icon:first-child {
+    -webkit-transform: translateX(-50px) scale(0.8) scaleX(1.2); transform: translateX(-50px) scale(0.8) scaleX(1.2); 
+    opacity: 0; visibility: hidden; -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-icon-before-after .ndxstudio-button:hover .ndxstudio-button-icon:first-child {
+    -webkit-transform: translateX(0) scale(1) scaleX(1); 
+    transform: translateX(0) scale(1) scaleX(1); opacity: 1; visibility: visible; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-icon-before-after .ndxstudio-button .ndxstudio-button-icon:last-child {
+    -webkit-transform: translateX(0) scale(1) scaleX(1); transform: translateX(0) scale(1) scaleX(1); 
+    opacity: 1; visibility: visible; -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-icon-before-after .ndxstudio-button:hover .ndxstudio-button-icon:last-child {
+    -webkit-transform: translateX(50px) scale(0.8) scaleX(1.2); 
+    transform: translateX(50px) scale(0.8) scaleX(1.2); opacity: 0; visibility: hidden; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-icon-before-after .ndxstudio-button .ndxstudio-button-text {
+    margin-left: -60px; -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-icon-before-after .ndxstudio-button:hover .ndxstudio-button-text {
+    -webkit-transform: translateX(60px); transform: translateX(60px); }
+
+/* For Single Icon Anim */
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-icon-before .ndxstudio-button .ndxstudio-button-icon,
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-icon-after .ndxstudio-button .ndxstudio-button-icon {
+    -webkit-transform: rotate(-45deg); transform: rotate(-45deg);
+    -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-icon-before .ndxstudio-button:hover .ndxstudio-button-icon,
+.ndxstudio-button-holder[class*="ndxstudio-button-style-icon-animation"].ndxstudio-button-icon-after .ndxstudio-button:hover .ndxstudio-button-icon {
+    -webkit-transform: rotate(0); transform: rotate(0);
+    -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); }
+
+
+
+/** Template - Creative Default **/
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-creative-default"] .ndxstudio-button { position: relative; overflow: hidden; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-creative-default"] .ndxstudio-button .ndxstudio-button-text-wrapper {
+    position: relative;overflow: hidden; display: inline-grid; align-content: center; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-creative-default"] .ndxstudio-button .ndxstudio-button-text-wrapper span.ndxstudio-button-text {
+    backface-visibility: hidden; will-change: transform; isolation: isolate; clear: both; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-creative-default"] .ndxstudio-button .ndxstudio-button-text-wrapper span.ndxstudio-button-text:first-child {
+    grid-area: 1/1; -webkit-transform: translateY(0) skewX(0deg) scaleY(1); 
+    transform: translateY(0) skewX(0deg) scaleY(1); opacity: 1; 
+    transition: all 1s ease; transition-timing-function: cubic-bezier(.15,.85,.31,1); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-creative-default"] .ndxstudio-button:hover .ndxstudio-button-text-wrapper span.ndxstudio-button-text:first-child { 
+    -webkit-transform: translateY(-200%) skewY(-5deg) scaleY(1.1); 
+    transform: translateY(-200%) skewY(-5deg) scaleY(1.1); transition-delay: .1s; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-creative-default"] .ndxstudio-button .ndxstudio-button-text-wrapper span.ndxstudio-button-text:last-child { 
+    grid-area: 1/1; -webkit-transform: translateY(200%) skewY(10deg) scaleY(1.1); 
+    transform: translateY(200%) skewY(10deg) scaleY(1.1); opacity: 1; 
+    transition: all 1s ease; transition-timing-function: cubic-bezier(.15,.85,.31,1); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-creative-default"] .ndxstudio-button:hover .ndxstudio-button-text-wrapper span.ndxstudio-button-text:last-child { 
+    -webkit-transform: translateY(0%) skewX(0deg) scaleY(1); transform: translateY(0%) skewX(0deg) scaleY(1); }
+
+
+/** Template - Rounded With Animation **/
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-rounded-animation"]:not(.ndxstudio-template-textual) .ndxstudio-button { 
+    position: relative; overflow: hidden; width: auto; height: auto; aspect-ratio: 1; 
+    line-height: normal; padding: 30px; display: inline-flex; flex-direction: column; align-items: center; 
+    justify-content: center; gap: 10px; border: none; -webkit-border-radius: var(--ndxstudioRadius_Full); 
+    border-radius: var(--ndxstudioRadius_Full); }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-rounded-animation"].ndxstudio-button-size-lg:not(.ndxstudio-template-textual) .ndxstudio-button {
+    width: 170px; height: 170px; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-rounded-animation"].ndxstudio-button-size-nm:not(.ndxstudio-template-textual) .ndxstudio-button {
+    width: 150px; height: 150px; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-rounded-animation"].ndxstudio-button-size-sm:not(.ndxstudio-template-textual) .ndxstudio-button {
+    width: 130px; height: 130px; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-rounded-animation"]:not(.ndxstudio-template-textual) .ndxstudio-button .ndxstudio-button-icon { margin: 0; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-rounded-animation"]:not(.ndxstudio-template-textual) .ndxstudio-button .ndxstudio-button-text-wrapper .ndxstudio_button_animation {     
+    display: block; position: absolute; width: 0; height: 0; -webkit-transform: translate(-50%, -50%); 
+    transform: translate(-50%, -50%); -webkit-transition: width 0.3s ease-in-out, height 0.3s ease-in-out; 
+    transition: width 0.3s ease-in-out, height 0.3s ease-in-out; -webkit-border-radius: 50%; border-radius: 50%; z-index: -1; }
+
+.ndxstudio-button-holder[class*="ndxstudio-button-style-rounded-animation"]:not(.ndxstudio-template-textual) .ndxstudio-button:hover .ndxstudio-button-text-wrapper .ndxstudio_button_animation { 
+    width: 120vh; height: 120vh; }

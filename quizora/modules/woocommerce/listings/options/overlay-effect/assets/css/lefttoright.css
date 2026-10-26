@@ -1,0 +1,15 @@
+/*--------------------------------------------------------------*/
+    /* #region - Product Thumb Overlay Effects */
+/*--------------------------------------------------------------*/
+
+    .woocommerce ul.products li.product .product-thumb .image .product-thumb-overlay { 
+        height: 100%; position: relative; z-index: 1; }
+
+    .woocommerce ul.products.product-overlay-lefttoright li.product .product-thumb .image .product-thumb-overlay { 
+        display: block; position: absolute; width: 0; height: 100%; top: 0; right: auto; bottom: 0; left: 0; 
+        background-color: rgba(var(--ndxstudioHeadAltColorRgb), 0.3); opacity: 0; margin: 0 auto; }
+        
+    .woocommerce ul.products.product-overlay-lefttoright li.product:hover .product-thumb .image .product-thumb-overlay { 
+        width: 100%; opacity: 1; }
+
+/* #endregion - Product Thumb Overlay Effects */        

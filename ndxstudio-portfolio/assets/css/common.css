@@ -1,0 +1,488 @@
+ul { margin: 0; padding: 0; }
+li { margin: 0 0 10px; padding-bottom: 0; }
+
+ins { text-decoration: none; color: inherit; background: none; }
+
+.ndxstudio-hr-invisible { float: left; width: 100%; height: 30px; }
+
+*[class*='ndxstudio-empty-space-'] { float: left; width: 100%; }
+
+.ndxstudio-empty-space-5 { margin-bottom: 5px; }
+.ndxstudio-empty-space-10 { margin-bottom: 10px; }
+.ndxstudio-empty-space-15 { margin-bottom: 15px; }
+.ndxstudio-empty-space-20 { margin-bottom: 20px; }
+.ndxstudio-empty-space-25 { margin-bottom: 25px; }
+.ndxstudio-empty-space-30 { margin-bottom: 30px; }
+.ndxstudio-empty-space-35 { margin-bottom: 35px; }
+.ndxstudio-empty-space-40 { margin-bottom: 40px; }
+.ndxstudio-empty-space-45 { margin-bottom: 45px; }
+.ndxstudio-empty-space-50 { margin-bottom: 50px; }
+
+
+/* Transitions */
+
+.ndxstudio-pagination.ndxstudio-ajax-pagination .prev-post a span,
+.ndxstudio-pagination.ndxstudio-ajax-pagination .next-post a span,
+.ndxstudio-pagination.ndxstudio-ajax-pagination .prev-post a,
+.ndxstudio-pagination.ndxstudio-ajax-pagination .next-post a,
+
+.ndxstudio-listings-item-wrapper,
+.ndxstudio-listings-item-wrapper .ndxstudio-listings-taxonomy-container li a:before,
+.ndxstudio-listings-item-wrapper .ndxstudio-listings-item-top-section .ndxstudio-listings-feature-image-holder:before,
+.ndxstudio-listings-item-wrapper .ndxstudio-listings-item-top-section .ndxstudio-listings-image-gallery .swiper-slide:before,
+.ndxstudio-listings-item-wrapper .ndxstudio-listings-item-top-section .ndxstudio-listings-item-top-section-content > div,
+.ndxstudio-sf-orderby-field-holder ul.ndxstudio-sf-orderby-list li a,
+.ndxstudio-user-list-item.type1,
+.ndxstudio-user-list-item.type1 .ndxstudio-user-item-meta-data,
+.ndxstudio-user-list-item.type1 .ndxstudio-user-sociallinks-list,
+.ndxstudio-user-list-item.type3 .ndxstudio-user-contactdetails-list li span,
+
+.ndxstudio-listings-item-wrapper .ndxstudio-listings-item-top-section .ndxstudio-listings-item-ad-section,
+.ndxstudio-listings-item-wrapper .ndxstudio-listings-item-top-section .ndxstudio-listings-featured-item-container,
+.ndxstudio-listings-item-wrapper.type1.has-post-thumbnail .ndxstudio-listings-item-top-section .ndxstudio-listings-item-top-section-content .ndxstudio-listings-utils-item-holder .ndxstudio-listings-utils-item:first-child > * span,
+.ndxstudio-listings-item-wrapper.type1:not(.has-post-thumbnail) .ndxstudio-listings-item-top-section .ndxstudio-listings-item-top-section-content .ndxstudio-listings-utils-item-holder .ndxstudio-listings-utils-item:first-child > * span,
+.ndxstudio-listings-item-wrapper.type2 .ndxstudio-listings-item-top-section div.ndxstudio-listings-item-ad-section:before,
+.ndxstudio-listings-item-wrapper.type2 .ndxstudio-listings-item-top-section div.ndxstudio-listings-item-ad-section:after,
+.ndxstudio-listings-item-wrapper.type2 .ndxstudio-listings-item-top-section .ndxstudio-listings-featured-item-container a:after,
+.ndxstudio-listings-item-wrapper.type2 .ndxstudio-listings-item-top-section .ndxstudio-listings-featured-item-container a:before,
+.ndxstudio-listings-item-wrapper.type3 .ndxstudio-listings-item-top-section div.ndxstudio-listings-item-ad-section:before,
+.ndxstudio-listings-item-wrapper.type3 .ndxstudio-listings-item-top-section div.ndxstudio-listings-featured-item-container a:before,
+.ndxstudio-listings-item-wrapper.type3.ndxstudio-list .ndxstudio-listings-item-top-section div.ndxstudio-listings-item-ad-section:after,
+.ndxstudio-listings-item-wrapper.type3.ndxstudio-list .ndxstudio-listings-item-top-section div.ndxstudio-listings-featured-item-container a:after,
+.ndxstudio-listings-item-wrapper.type3 .ndxstudio-listings-item-bottom-section-content ul.ndxstudio-listings-taxonomy-list li a span.ndxstudio-listings-taxonomy-image:before,
+
+.ndxstudio-listings-floorplan-top-section .ndxstudio-listings-floorplan-expand-bottom-section,
+.ndxstudio-listings-utils-container .ndxstudio-listings-utils-item.ndxstudio-listings-utils-print .ndxstudio-listings-utils-print-item span,
+.ndxstudio-user-list-item.type3 .ndxstudio-user-item-meta-data .ndxstudio-listings-social-share-container .ndxstudio-listings-social-share-item-icon span,
+.ndxstudio-user-list-item.type3 .ndxstudio-user-item-meta-data .ndxstudio-listings-utils-favourite .ndxstudio-listings-utils-favourite-author span,
+.ndxstudio-listings-nearby-places-container .ndxstudio-listings-nearby-places-item .ndxstudio-listings-nearby-places-image,
+.ndxstudio-listings-social-share-container .ndxstudio-listings-social-share-list,
+.ndxstudio-user-list-item.type3 .ndxstudio-user-item-meta-data .ndxstudio-listings-social-share-container .ndxstudio-listings-social-share-list,
+[class*='ndxstudio-listings-utils-'] .ndxstudio-listings-taxonomy-container .ndxstudio-listings-taxonomy-list li a span,
+.ndxstudio-listings-contactdetails-container[class*='type'] .ndxstudio-listings-contactdetails-list > li > span,
+.ndxstudio-listings-social-share-container.type1 .ndxstudio-listings-social-share-list li a span
+{
+    -webkit-transition: var(--ndxstudio-Ad-Transition);
+       -moz-transition: var(--ndxstudio-Ad-Transition);
+            transition: var(--ndxstudio-Ad-Transition);
+}
+
+/* .ndxstudio-container input[type='submit'], .ndxstudio-container input[type='reset'], .ndxstudio-container input[type='button'], .ndxstudio-container button[type='button'], .ndxstudio-container button:not(.dismissButton), .ndxstudio-container .button, .ndxstudio-container a.button, */
+form.lidd_mc_form .lidd_mc_input input[type='submit'],
+.custom-button-style,
+.ndxstudio-dashbord-container .ndxstudio-packages-container .ndxstudio-packages-item-wrapper .ndxstudio-packagelist-details .ndxstudio-item-status-details .ndxstudio-proceed-button a.custom-button-style,
+.ndxstudio-packages-item-wrapper.type2 .ndxstudio-item-status-details .added_to_cart,
+.ndxstudio-packages-item-wrapper.type3 .ndxstudio-item-status-details .added_to_cart,
+.ndxstudio-dashbord-inbox-listing-conversation-wrapper ul.ndxstudio-dashbord-inbox-conversation-list li .ndxstudio-dashbord-inbox-conversation-reply-wrapper .ndxstudio-inbox-conversation-reply-submit,
+.single-ndxstudio_packages .ndxstudio-payment-details a.added_to_cart,
+.ndxstudio-listings-address-directions
+{
+    font-family: unset;
+    font-size: 16px;
+    font-weight: 600;
+
+    display: inline-block;
+
+    margin: 20px 5px 0 0;
+    padding: 19px 40px;
+
+    cursor: pointer;
+    text-decoration: none;
+    letter-spacing: normal;
+    text-transform: capitalize;
+
+    border: none;
+}
+
+/* .ndxstudio-container { margin: auto; } .ndxstudio-container .custom-button-style { margin-top: 0; } */
+
+/* .custom-button-style span { margin-right: 10px; } */
+
+.ui-selectable-helper,
+.ui-sortable-helper { border: none !important; }
+
+.ndxstudio-no-margin-bottom p,
+.ndxstudio-no-margin-bottom .elementor-widget-container { line-height: normal; display: block; margin-bottom: 0; }
+
+
+/*--------------------------------------------------------------
+	2.0 - Columns
+--------------------------------------------------------------*/
+
+.ndxstudio-column { position: relative; float: left; min-height: 1px; margin: 0 0 0 2%; }
+
+.ndxstudio-column.first { clear: both; margin-left: 0; }
+
+.ndxstudio-one-column { width: 100%; }
+.ndxstudio-one-half { width: 49%; }
+.ndxstudio-one-third { width: 32%; }
+.ndxstudio-two-third { width: 66%; }
+.ndxstudio-one-fourth { width: 23.5%; }
+.ndxstudio-three-fourth { width: 74.5%; }
+.ndxstudio-one-fifth { width: 18.4%; }
+.ndxstudio-two-fifth { width: 38.8%; }
+.ndxstudio-three-fifth { width: 59.2%; }
+.ndxstudio-four-fifth { width: 79.6%; }
+.ndxstudio-one-sixth { width: 15%; }
+.ndxstudio-two-sixth { width: 32%; }
+.ndxstudio-three-sixth { width: 49%; }
+.ndxstudio-four-sixth { width: 66%; }
+.ndxstudio-five-sixth { width: 83%; }
+
+.ndxstudio-column.wpb_column.ndxstudio-one-fifth { width: 18.4%; }
+.wpb_column.ndxstudio-one-fifth { width: 20%; }
+.wpb_column.ndxstudio-two-fifth { width: 40%; }
+.wpb_column.ndxstudio-three-fifth { width: 60%; }
+
+.ndxstudio-one-half iframe,
+.ndxstudio-one-third iframe,
+.ndxstudio-one-fourth iframe,
+.ndxstudio-three-fourth iframe,
+.ndxstudio-two-third iframe,
+iframe { max-width: 100%; }
+
+.ndxstudio-column.no-space { margin-right: 0; margin-left: 0; }
+.ndxstudio-column.no-space.ndxstudio-one-fourth { width: 24.982%; }
+.ndxstudio-column.no-space.ndxstudio-one-third { width: 33.333333%; }
+.ndxstudio-column.no-space.ndxstudio-one-half { width: 50%; }
+.ndxstudio-column.no-space.ndxstudio-one-fifth, .wpb_column.no-space.ndxstudio-one-fifth { width: 20%; }
+.ndxstudio-column.no-space.ndxstudio-one-sixth { width: 16.666%; }
+.ndxstudio-column.no-space.ndxstudio-three-fourth { width: 75%; }
+.ndxstudio-column.no-space.ndxstudio-two-third { width: 66.666666%; }
+
+.ndxstudio-column.no-space.ndxstudio-four-fifth,
+.wpb_column.no-space.ndxstudio-four-fifth { width: 80%; }
+
+.ndxstudio-column.no-space.ndxstudio-three-fifth,
+.wpb_column.no-space.ndxstudio-three-fifth { width: 60%; }
+
+.ndxstudio-column.no-space.ndxstudio-two-fifth,
+.wpb_column.no-space.ndxstudio-two-fifth { width: 40%; }
+
+.ndxstudio-column.no-space.ndxstudio-two-sixth { width: 33.2%; }
+.ndxstudio-column.no-space.ndxstudio-three-sixth { width: 49.98%; }
+.ndxstudio-column.no-space.ndxstudio-four-sixth { width: 66.4%; }
+.ndxstudio-column.no-space.ndxstudio-five-sixth { width: 83%; }
+
+
+
+/*--------------------------------------------------------------
+	Ajax Pagination
+--------------------------------------------------------------*/
+
+.ndxstudio-pagination.ndxstudio-ajax-pagination { display: flex; float: left; align-content: center; flex-wrap: wrap; 
+    justify-content: center; width: 100%; margin-top: 20px; text-align: center; }
+
+.ndxstudio-pagination.ndxstudio-ajax-pagination ul.page-numbers,
+.ndxstudio-pagination.ndxstudio-ajax-pagination ul.page-numbers li { display: inline-block; float: none; margin: 0 0 2px; padding: 0; }
+
+.ndxstudio-pagination.ndxstudio-ajax-pagination .prev-post,
+.ndxstudio-pagination.ndxstudio-ajax-pagination .next-post { display: inline-block; float: none; width: auto; margin: 0 4px; }
+
+.ndxstudio-pagination.ndxstudio-ajax-pagination .prev-post a,
+.ndxstudio-pagination.ndxstudio-ajax-pagination .next-post a,
+.ndxstudio-pagination.ndxstudio-ajax-pagination ul.page-numbers li span,
+.ndxstudio-pagination.ndxstudio-ajax-pagination ul.page-numbers li a { font-size: 16px; line-height: 36px; display: inline-block; 
+    float: none; width: 40px; height: 40px; padding: 0; text-decoration: none; color: #ffffff; border: 2px solid; }
+
+.ndxstudio-pagination.ndxstudio-ajax-pagination ul.page-numbers li span,
+.ndxstudio-pagination.ndxstudio-ajax-pagination ul.page-numbers li a:hover,
+.ndxstudio-pagination.ndxstudio-ajax-pagination .prev-post a:hover,
+.ndxstudio-pagination.ndxstudio-ajax-pagination .next-post a:hover { background: none; }
+
+.ndxstudio-pagination.ndxstudio-ajax-pagination ul.page-numbers li:focus,
+.ndxstudio-pagination.ndxstudio-ajax-pagination ul.page-numbers li:hover { outline: none; }
+
+.ndxstudio-pagination.ndxstudio-ajax-pagination .prev-post a,
+.ndxstudio-pagination.ndxstudio-ajax-pagination .next-post a { font-size: 0; }
+
+.ndxstudio-pagination.ndxstudio-ajax-pagination .prev-post a span,
+.ndxstudio-pagination.ndxstudio-ajax-pagination .next-post a span { font-size: 16px; line-height: 36px; }
+
+
+/* Carousel Styles */
+
+div[class*='-output-data-container'] { position: relative; }
+
+div[class*='-output-data-container'] .ndxstudio-ajax-load-image { position: absolute; z-index: 2; top: 0; left: 0; 
+    width: 100%; height: 100%; background: rgba(255, 255, 255, .8); }
+
+div[class*='-output-data-container'].ndxstudio-content-scroll .ndxstudio-ajax-load-image { opacity: 0; }
+
+@-webkit-keyframes rotate-forever
+{
+    0%
+    {
+        -webkit-transform: rotate(0deg);
+           -moz-transform: rotate(0deg);
+            -ms-transform: rotate(0deg);
+             -o-transform: rotate(0deg);
+                transform: rotate(0deg);
+    }
+    100%
+    {
+        -webkit-transform: rotate(360deg);
+           -moz-transform: rotate(360deg);
+            -ms-transform: rotate(360deg);
+             -o-transform: rotate(360deg);
+                transform: rotate(360deg);
+    }
+}
+
+@keyframes rotate-forever
+{
+    0%
+    {
+        -webkit-transform: rotate(0deg);
+           -moz-transform: rotate(0deg);
+            -ms-transform: rotate(0deg);
+             -o-transform: rotate(0deg);
+                transform: rotate(0deg);
+    }
+    100%
+    {
+        -webkit-transform: rotate(360deg);
+           -moz-transform: rotate(360deg);
+            -ms-transform: rotate(360deg);
+             -o-transform: rotate(360deg);
+                transform: rotate(360deg);
+    }
+}
+
+div[class*='-output-data-container']:not(.ndxstudio-content-scroll) .ndxstudio-ajax-load-image .ndxstudio-loader-inner
+{
+    position: absolute;
+    top: calc(50% - 23px);
+    left: calc(50% - 23px);
+
+    display: inline-block;
+
+    width: 60px;
+    height: 60px;
+
+    -webkit-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+    -webkit-animation-name: rotate-forever;
+       -moz-animation-name: rotate-forever;
+            animation-name: rotate-forever;
+    -webkit-animation-duration: .75s;
+       -moz-animation-duration: .75s;
+            animation-duration: .75s;
+    -webkit-animation-timing-function: linear;
+       -moz-animation-timing-function: linear;
+            animation-timing-function: linear;
+    -webkit-animation-iteration-count: infinite;
+       -moz-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+
+    border: 3px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+}
+
+div[class*='-output-data-container'] div[class*='-output-data-container'] div[class*='-output-data-holder'],
+div[class*='-output-data-container'] div.ndxstudio-package-output-data-holder[data-applyisotope*='true'] { margin: 0 -30px; }
+
+div[class*='-output-data-container'][data-enablecarousel*='true'] div[class*='package-output-data-holder'] { margin: 0; }
+
+/* div[class*='-output-data-container'] div[data-applyisotope*='true'] { margin: 0 -45px; } */
+
+div[class*='-output-data-container'] .swiper-slide.type1 .ndxstudio-listings-image-gallery-holder .swiper-wrapper,
+div[class*='-output-data-container'] .swiper-slide.type2 .ndxstudio-listings-image-gallery-holder .swiper-wrapper { height: auto !important; }
+
+div[class*='-output-data-container'] .swiper-slide.type3 .ndxstudio-listings-image-gallery-holder .swiper-wrapper { height: 100% !important; }
+
+div[class*='-output-data-container'] .swiper-slide .ndxstudio-listings-image-gallery-holder .swiper-slide { float: left; width: 100%; margin-right: 0; }
+
+div[class*='-output-data-container'] div[data-applyisotope*='true'] .ndxstudio-one-column.ndxstudio-column { padding: 0 15px; }
+
+
+div[class*='-output-data-container'] div[class*='-output-data-holder'] > .swiper.swiper-fade .swiper-wrapper .swiper-slide { opacity: 0 !important; }
+
+div[class*='-output-data-container'] div[class*='-output-data-holder'] > .swiper.swiper-fade .swiper-wrapper .swiper-slide.swiper-slide-active { opacity: 1 !important; }
+
+/* div[class*='-output-data-container'] div[class*='-output-data-holder'] > .ndxstudio-listings-container,
+div[class*='-output-data-container'] div[class*='-output-data-holder'] > .ndxstudio-packages-container { margin: 0 45px; } */
+
+/* div[class*='-output-data-container'] div[class*='-output-data-holder'] > .ndxstudio-listings-container.swiper { margin: 0 -20px; } */
+
+div[class*='-output-data-container'] div[class*='-output-data-holder'] > .swiper { padding: 0px; }
+
+div[class*='-output-data-container'] div[class*='-output-data-holder'] > .swiper .swiper-wrapper .ndxstudio-column { margin-left: 0; }
+
+div[class*='-output-data-container'] div[class*='-output-data-holder'] > .ndxstudio-packages-container.swiper { float: left; width: 100%; margin: 0 0 0 0; padding: 0 0 45px; }
+
+div[class*='-output-data-container'] div[class*='-output-data-holder'] > .ndxstudio-packages-container.swiper .swiper-wrapper .ndxstudio-packages-item-wrapper { box-shadow: none; }
+
+div[class*='-output-data-container'] div[class*='-output-data-holder'] > .ndxstudio-packages-container.swiper .swiper-wrapper .ndxstudio-column.type2,
+div[class*='-output-data-container'] div[class*='-output-data-holder'] > .ndxstudio-packages-container.swiper .swiper-wrapper .ndxstudio-column.type3 { float: left; width: 100%; }
+
+div[class*='-output-data-container'].ndxstudio-listings-sidebar-widget div[class*='-output-data-holder'] > .ndxstudio-listings-container { margin: 0 30px; padding: 0; }
+
+div[class*='-output-data-container'].ndxstudio-listings-sidebar-widget div[class*='-output-data-holder'] > .ndxstudio-listings-container .ndxstudio-listings-item-wrapper { box-shadow: none; }
+
+
+/* Bullet Pagination */
+
+div[class*='-output-data-container'] .ndxstudio-swiper-pagination-holder .ndxstudio-swiper-bullet-pagination.swiper-pagination-bullets .swiper-pagination-bullet { 
+    -webkit-transition: var(--ndxstudio-Ad-Transition); -moz-transition: var(--ndxstudio-Ad-Transition); -ms-transition: var(--ndxstudio-Ad-Transition); 
+    -o-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); }
+
+div[class*='-output-data-container'] .ndxstudio-swiper-pagination-holder { float: left; width: 100%; margin: 60px 0 auto; }
+
+div[class*='-output-data-container'] .ndxstudio-swiper-pagination-holder .ndxstudio-swiper-bullet-pagination { 
+    position: static; margin: 0 0 15px; cursor: auto; text-align: center; }
+
+div[class*='-output-data-container'] .ndxstudio-swiper-pagination-holder .ndxstudio-swiper-bullet-pagination.swiper-pagination-bullets .swiper-pagination-bullet { 
+    width: 10px; height: 10px; margin: 0 4px; -webkit-border-radius: 50%; border-radius: 50%; padding: 0px; }
+
+div[class*='-output-data-container'] .ndxstudio-swiper-pagination-holder .ndxstudio-swiper-bullet-pagination.swiper-pagination-bullets .swiper-pagination-bullet:hover { 
+    opacity: 1; }
+
+div[class*='-output-data-container'] .ndxstudio-swiper-pagination-holder .ndxstudio-swiper-bullet-pagination.swiper-pagination-bullets .swiper-pagination-bullet-active { 
+    width: 25px; -webkit-border-radius: 1em; border-radius: 1em; }
+
+
+/* Arrow Pagination */
+
+.ndxstudio-swiper-arrow-pagination { display: flex; align-items: center; justify-content: center; text-align: center; }
+
+.ndxstudio-swiper-arrow-pagination a { font-size: 0; line-height: 38px; width: 40px; height: 40px; margin: 0 2px; 
+    text-align: center; border-width: 1px; border-style: solid; }
+
+.ndxstudio-swiper-arrow-pagination a:before { font-family: Material-Design-Iconic-Font; font-size: 24px; 
+    position: relative; display: block; content: '\f2ea'; }
+
+.ndxstudio-swiper-arrow-pagination a:last-child:before { -webkit-transform: scaleX(-1); transform: scaleX(-1); }
+
+
+/* Other Colors */
+
+/* .ndxstudio-container input[type='submit'], .ndxstudio-container input[type='reset'], .ndxstudio-container input[type='button'], .ndxstudio-container button[type='button'], .ndxstudio-container button:not(.dismissButton), .ndxstudio-container button.dismissButton:hover, .ndxstudio-container .button, .ndxstudio-container a.button, */
+.custom-button-style,
+.custom-button-style:hover,
+.custom-button-style:focus,
+.ndxstudio-dashbord-container .ndxstudio-packages-container .ndxstudio-packages-item-wrapper .ndxstudio-packagelist-details .ndxstudio-item-status-details .ndxstudio-proceed-button a.custom-button-style,
+.ndxstudio-packages-item-wrapper.type1 .ndxstudio-packagelist-view-details-button:hover span,
+.ndxstudio-packages-item-wrapper.type1 .ndxstudio-item-status-details .ndxstudio-proceed-button .custom-button-style:hover span,
+.ndxstudio-packages-item-wrapper.type1 .ndxstudio-item-status-details .ndxstudio-proceed-button .added_to_cart:hover:before,
+.ndxstudio-packages-item-wrapper.type2 .ndxstudio-packagelist-view-details .custom-button-style:hover span,
+.ndxstudio-packages-item-wrapper.type2 .ndxstudio-item-status-details .custom-button-style:hover,
+.ndxstudio-packages-item-wrapper.type2 .ndxstudio-item-status-details .added_to_cart:hover,
+.ndxstudio-packages-item-wrapper.type3 .ndxstudio-item-status-details .custom-button-style:hover,
+.ndxstudio-packages-item-wrapper.type3 .ndxstudio-item-status-details .added_to_cart:hover,
+.ndxstudio-packages-item-wrapper.type3 .ndxstudio-packagelist-view-details .custom-button-style:hover,
+.ndxstudio-packages-item-wrapper.type3 .ndxstudio-item-status-details .ndxstudio-purchased:hover,
+.ndxstudio-sf-orderby-field-holder ul.ndxstudio-sf-orderby-list li a:hover,
+.ndxstudio-sf-orderby-field-holder ul.ndxstudio-sf-orderby-list li a.active,
+.ndxstudio-user-list-item.type1 .ndxstudio-user-sociallinks-list li a:hover,
+
+.ndxstudio-listings-item-wrapper .ndxstudio-listings-item-top-section .ndxstudio-listings-featured-item-container,
+.ndxstudio-listings-item-wrapper .ndxstudio-listings-item-top-section .ndxstudio-listings-item-ad-section,
+.ndxstudio-listings-item-wrapper.type1.has-post-thumbnail .ndxstudio-listings-item-top-section .ndxstudio-listings-item-top-section-content > div.ndxstudio-listings-utils-item-holder .ndxstudio-listings-utils-item > * > span,
+.ndxstudio-dashbord-inbox-listing-conversation-wrapper ul.ndxstudio-dashbord-inbox-conversation-list li .ndxstudio-dashbord-inbox-conversation-reply-wrapper .ndxstudio-inbox-conversation-reply-submit,
+.ndxstudio-listings-floorplan-top-section .ndxstudio-listings-floorplan-expand-bottom-section,
+.single-ndxstudio_packages .ndxstudio-payment-details a.added_to_cart,
+.ndxstudio-user-list-item.type3 .ndxstudio-user-item-meta-data .ndxstudio-listings-social-share-container.active .ndxstudio-listings-social-share-item-icon span,
+.ndxstudio-user-list-item.type3 .ndxstudio-user-item-meta-data .ndxstudio-listings-social-share-container .ndxstudio-listings-social-share-item-icon:hover span,
+.ndxstudio-user-list-item.type3 .ndxstudio-user-item-meta-data .ndxstudio-listings-utils-favourite .ndxstudio-listings-utils-favourite-author:hover span
+{
+    color: #ffffff;
+}
+
+
+/** 
+    @ Taxonomy Style
+*/
+
+.ndxstudio-listings-taxonomy-container ul { margin: 0; padding: 0; list-style: none; }
+
+
+
+/*--------------------------------------------------------------
+	Responsive
+--------------------------------------------------------------*/
+
+
+/*----*****---- << Small Monitor >> ----*****----*/
+
+
+/* Note: Design for a width of 1440px */
+
+@media only screen and (min-width:1281px) and (max-width:1440px) { }
+
+
+/*----*****---- << Tablet (Landscape) >> ----*****----*/
+
+
+/* Note: Design for a width of 960px */
+
+@media only screen and (min-width:1025px) and (max-width:1280px) { }
+
+
+/*----*****---- << Tablet (Portrait) >> ----*****----*/
+
+
+/* Note: Design for a width of 768px */
+
+@media only screen and (min-width:768px) and (max-width:1024px) { }
+
+@media only screen and (max-width: 767px) {
+    
+    .ndxstudio-column,
+    .ndxstudio-one-fourth,
+    .ndxstudio-one-half,
+    .ndxstudio-one-third,
+    .ndxstudio-three-fourth,
+    .ndxstudio-two-third,
+    .ndxstudio-one-fifth,
+    .ndxstudio-four-fifth,
+    .ndxstudio-three-fifth,
+    .ndxstudio-two-fifth,
+    .ndxstudio-one-sixth,
+    .ndxstudio-two-sixth,
+    .ndxstudio-three-sixth,
+    .ndxstudio-four-sixth,
+    .ndxstudio-five-sixth,
+    .column.no-space.ndxstudio-one-fourth,
+    .column.no-space.ndxstudio-one-third,
+    .column.no-space.ndxstudio-one-half,
+    .column.no-space.ndxstudio-one-fifth,
+    .column.no-space.ndxstudio-one-sixth,
+    .column.no-space.ndxstudio-three-fourth,
+    .column.no-space.ndxstudio-two-third,
+    .column.no-space.ndxstudio-four-fifth,
+    .column.no-space.ndxstudio-three-fifth,
+    .column.no-space.ndxstudio-two-fifth,
+    .column.no-space.ndxstudio-two-sixth,
+    .column.no-space.ndxstudio-three-sixth,
+    .column.no-space.ndxstudio-four-sixth,
+    .column.no-space.ndxstudio-five-sixth { width: 100%; }
+}
+
+
+/*Upload Items Container*/
+
+.ndxstudio-upload-media-items-container input[type='button'],
+input.ndxstudio-generate-mls-number { font-weight: 600; margin-right: 10px; }
+
+
+/*----*****---- << Mobile (Landscape) >> ----*****----*/
+
+
+/* Note: Design for a width of 480px */
+
+@media only screen and (min-width: 480px) and (max-width: 767px) { }
+
+@media only screen and (max-width: 479px) {
+    
+    .ndxstudio-dashboard-container td,
+    .ndxstudio-dashboard-container tbody th { padding: 10px 4px; }
+}
+
+
+/* Mobile Portrait Size to Mobile Landscape Size (devices and browsers) */
+
+@media only screen and (min-width: 320px) and (max-width: 479px) { }
+
+@media only screen and (max-width: 319px) { }

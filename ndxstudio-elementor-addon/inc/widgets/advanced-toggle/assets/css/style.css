@@ -1,0 +1,30 @@
+
+/**
+    Advanced Toggle Switcher
+*/
+
+.ndxstudio-advanced-toggle-switcher-container { display: flex; align-items: center; justify-content: center; margin: 0 0 30px; }
+
+.ndxstudio-advanced-toggle-switcher-container .ndxstudio-advanced-checkbox-toggle { margin: 0 26px; -webkit-appearance: none; appearance: none; 
+    background-color: var(--ndxstudioTertiaryColor); cursor: pointer; width: 80px; height: 40px; display: block; 
+    border-radius: 100px; position: relative; }
+
+.ndxstudio-advanced-toggle-switcher-container .ndxstudio-advanced-checkbox-toggle:after { content: ''; position: absolute; pointer-events: none;
+    top: 5px; left: 5px; width: 30px; height: 30px; color: var(--ndxstudio-elementor-color-accent); border-radius: 90px; 
+    transition: .3s; background-color: currentColor; }
+
+.ndxstudio-advanced-toggle-switcher-container .ndxstudio-advanced-checkbox-toggle:checked:after { left: calc(100% - 5px); transform: translateX(-100%); }
+.ndxstudio-advanced-toggle-switcher-container .ndxstudio-advanced-checkbox-toggle:active:after { width: 60%; }
+
+
+.ndxstudio-advanced-toggle-container .ndxstudio-advanced-toggle-switcher-container .ndxstudio-advanced-toggle-title { 
+    font-size: 18px; color: var(--ndxstudio-elementor-color-primary); margin: 0px; }
+
+.ndxstudio-dark-bg .ndxstudio-advanced-toggle-container .ndxstudio-advanced-toggle-switcher-container .ndxstudio-advanced-toggle-title { color: var(--ndxstudio-elementor-color-white); }
+
+/** 
+    RTL Support
+*/
+
+body.rtl .ndxstudio-advanced-toggle-switcher-container .ndxstudio-advanced-checkbox-toggle:after { left: calc(100% - 5px); transform: translateX(-100%); }
+body.rtl .ndxstudio-advanced-toggle-switcher-container .ndxstudio-advanced-checkbox-toggle:checked:after { left: 5px; transform: translateX(0); }

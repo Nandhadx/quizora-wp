@@ -1,0 +1,94 @@
+/*--------------------------------------------------------------
+    404 Error / Not-found Page
+--------------------------------------------------------------*/
+
+	.error404, 
+	.error404 > .wrapper { width: 100%; height: 100%; }
+	.error404 > .wrapper { display: flex;  }
+
+	.error404 .center-content-wrapper { width: 100%; height: 100%; display: flex; 
+		flex-direction: column; align-items: center; justify-content: center; }
+
+	.error404 .center-content-wrapper > .error-box-inner { display: flex; flex-direction: column; align-items: center; max-width: 850px; text-align: center; }
+
+	.error404 .center-content-wrapper > .error-box-inner .ndxstudio-404-mainTitle { 
+		font-size: clamp(1.75rem, 1.4713rem + 1.2739vw, 3rem); /* Min-28 & Max-48 */
+		line-height: var(--ndxstudioLineHeight_Alt); font-weight: normal; color: var(--ndxstudioPrimaryColor); }
+
+	.error404 .error-box-inner *:where(h1, h2, h3, h4, h5, h6) { color: var(--ndxstudioHeadAltColor); 
+		margin: 0 0 clamp(1rem, 0.95rem + 0.25vw, 1.25rem); /* 16px - 20px */ line-height: normal; }
+	.error404 .center-content-wrapper > .error-box-inner .ndxstudio-404-title { display: none; }
+	.error404 .center-content-wrapper > .error-box-inner .ndxstudio-404-content { margin-bottom: clamp(1.875rem, 1.75rem + 0.625vw, 2.5rem); /* 30px - 40px */ }
+	.error404 .center-content-wrapper > .error-box-inner img { margin-bottom: clamp(1.875rem, 1.75rem + 0.625vw, 2.5rem); /* 30px - 40px */ }
+	.error404 .ndxstudio-button, 
+	.error404 .ndxstudio-button.type1 { display: inline-block; padding: var(--ndxstudioPadding_Btn); letter-spacing: 0; }
+
+    .error404 .container { height: 100%; text-align: center; }
+	.error404 .ndxstudio-button {
+		padding: 0;
+		padding-right: 24px;
+    	display: flex;
+    	gap: 10px;
+    	position: relative;
+    	overflow: hidden;
+    	align-items: center;
+		width: fit-content;
+		font-weight: var(--ndxstudioFontWeight_Ext);
+    	border-radius: var(--ndxstudioRadius_Part);
+    	transition: var(--ndxstudio-Ad-Transition);
+    	--webkit-transition: var(--ndxstudio-Ad-Transition);
+		z-index: 1;
+	}
+	.error404 .ndxstudio-button:before {
+		content: "";
+		position: relative;
+		height: 56px;
+    	width: 56px;
+    	background-color: var(--ndxstudioAccentTxtColor);
+    	display: flex;
+    	align-items: center;
+    	justify-content: center;
+		-webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M8.1,53.9H4.1v-7.9h3.9V50V53.9z M91.9,46.1c2.2,0,3.9,1.8,3.9,3.9c0,2.2-1.8,3.9-3.9,3.9V50V46.1z M8.1,50v-3.9h83.8V50 v3.9H8.1V50z M49,98.5l-5.6-5.6L86.4,50L43.4,7.1L49,1.5l45.7,45.7c0.7,0.7,1.2,1.7,1.2,2.8s-0.4,2-1.2,2.8L49,98.5z'%3E%3C/path%3E%3C/svg%3E");
+		mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M8.1,53.9H4.1v-7.9h3.9V50V53.9z M91.9,46.1c2.2,0,3.9,1.8,3.9,3.9c0,2.2-1.8,3.9-3.9,3.9V50V46.1z M8.1,50v-3.9h83.8V50 v3.9H8.1V50z M49,98.5l-5.6-5.6L86.4,50L43.4,7.1L49,1.5l45.7,45.7c0.7,0.7,1.2,1.7,1.2,2.8s-0.4,2-1.2,2.8L49,98.5z'%3E%3C/path%3E%3C/svg%3E");
+    	-webkit-mask-size: 18px 100%;
+		mask-size: 18px 100%;
+		-webkit-mask-repeat: no-repeat;
+		mask-repeat: no-repeat;
+		-webkit-mask-position: center;
+		mask-position: center;
+    	border-radius: var(--ndxstudioRadius_Full);
+    	-webkit-transition: var(--ndxstudio-Ad-Transition);
+    	transition: var(--ndxstudio-Ad-Transition);
+    	z-index: 1;
+	}
+	.error404 .ndxstudio-button:after {
+		content: '';
+    	height: 100%;
+    	width: 56px;
+    	position: absolute;
+    	left: 0;
+    	top: 0;
+    	background-color: var(--ndxstudioPrimaryColor);
+    	z-index: -1;
+    	color: inherit;
+    	border-radius: inherit;
+    	transition: var(--ndxstudio-Ad-Transition);
+	}
+	.error404 .ndxstudio-button:hover:after { width: 100%; }
+
+/*--------------------------------------------------------------
+    Default Colors
+--------------------------------------------------------------*/
+
+	.error404 .ndxstudio-dark-bg { background: var(--ndxstudioHeadAltColor); }
+
+	.error404 .ndxstudio-button, 
+	.error404 .ndxstudio-button.type1 { color: var(--ndxstudioHeadAltColor); }
+
+	.error404 .ndxstudio-button { background-color: transparent; }
+	.error404 .ndxstudio-button.type1:hover,
+	.error404 .ndxstudio-button:hover { color: var(--ndxstudioAccentTxtColor); background-color: transparent; }
+
+@media (max-width: 1280px) {
+	.error404 .center-content-wrapper > .error-box-inner img { width: 500px; }
+}

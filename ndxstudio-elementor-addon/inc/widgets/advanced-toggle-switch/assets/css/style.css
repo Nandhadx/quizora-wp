@@ -1,0 +1,72 @@
+/**
+    Advanced Toggle Switcher
+*/
+
+.ndxstudio-advanced-toggle-switch-switcher-container { display: flex; align-items:center; justify-content:start; height:100%; }
+
+.ndxstudio-advanced-toggle-switch-switcher-container .ndxstudio-advanced-checkbox-toggle {
+  margin: 0 20px;
+  -webkit-appearance: none;
+  appearance: none;
+  background-color: var(--ndxstudioPrimaryColor);
+  cursor: pointer;
+  width: 80px;
+  height: 40px;
+  display: block;
+  border: 1px solid var(--ndxstudioHeadAltColor);
+  border-radius:var(--ndxstudioRadius_Part);
+  position: relative;
+  transition: background-color 0.5s ease-in-out;
+}
+
+.ndxstudio-dark-bg .ndxstudio-advanced-toggle-switch-switcher-container .ndxstudio-advanced-checkbox-toggle { border-color: var(--ndxstudioAccentTxtColor); }
+
+.ndxstudio-advanced-toggle-switch-switcher-container .ndxstudio-advanced-checkbox-toggle:after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0px;
+  margin: 4px;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--ndxstudioRadius_Part);
+  background-color: var(--ndxstudioAccentTxtColor);
+  transition: all 0.3s ease-in-out;
+  transform: translateX(0px) scaleX(1);
+}
+
+.ndxstudio-dark-bg .ndxstudio-advanced-toggle-switch-switcher-container .ndxstudio-advanced-checkbox-toggle { 
+    background-color: var(--ndxstudioAccentTxtColor); }
+
+.ndxstudio-advanced-toggle-switch-switcher-container .ndxstudio-advanced-checkbox-toggle:checked:after {
+    transform: translateX(40px) scaleX(1);
+}
+
+.ndxstudio-advanced-toggle-switch-container{
+    display:flex;
+    gap:160px;
+}
+.ndxstudio-advanced-toggle-switch-switcher-container{
+    flex:45%;
+}
+.ndxstudio-advanced-toggle-switch-section{
+    flex:65%;
+}
+
+.ndxstudio-advanced-toggle-switch-container .ndxstudio-advanced-toggle-switch-switcher-container .ndxstudio-advanced-toggle-switch-title { 
+    color: var(--ndxstudioHeadAltColor); margin: 0px; }
+
+.ndxstudio-dark-bg .ndxstudio-advanced-toggle-switch-container .ndxstudio-advanced-toggle-switch-switcher-container .ndxstudio-advanced-toggle-switch-title {
+    color: var(--ndxstudioAccentTxtColor);
+}
+
+@media(max-width:479px){
+    .ndxstudio-advanced-toggle-switch-switcher-container{flex-direction: column; gap: 20px;}
+}
+
+/** 
+    RTL Support
+*/
+
+body.rtl .ndxstudio-advanced-toggle-switch-switcher-container .ndxstudio-advanced-checkbox-toggle:after { left: calc(100% - 5px); transform: translateX(-100%); }
+body.rtl .ndxstudio-advanced-toggle-switch-switcher-container .ndxstudio-advanced-checkbox-toggle:checked:after { left: 5px; transform: translateX(0); }

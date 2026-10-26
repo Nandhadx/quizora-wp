@@ -1,0 +1,1 @@
+<?php echo apply_filters( 'quizora_footer_get_template_part', quizora_get_template_part( 'footer', 'templates/footer', '', array() ) ); ?>

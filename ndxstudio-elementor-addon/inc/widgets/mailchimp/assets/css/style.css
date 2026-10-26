@@ -1,0 +1,266 @@
+/***<<--- Mailchimp Transition --->>***/
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper,
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form > *,
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button[type='submit'],
+.ndxstudio-mailchimp-holder.ndxstudio-template-type3 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form:after { 
+    -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); }
+
+
+/***<<--- Mailchimp Common --->>***/
+
+.ndxstudio-mailchimp-form-holder { display: block; width: 100%; position: relative; }
+
+.ndxstudio-mailchimp-holder { display: flex; align-items: center; flex-wrap: wrap; width: 100%; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper { display: inline-flex; flex-wrap: wrap; width: 100%; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form { display: inline-flex; flex-wrap: wrap; width: 100%; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form > *:not(:last-child) { margin-bottom: 60px; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-title,
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subtitle,
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-description { line-height: 1; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-title { font-size: 2em; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subtitle { font-size: 1.5em; letter-spacing: .05em; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input[type='text'],
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input[type='email'] { 
+    font-size: 0.95rem; line-height: 1; width: 100%; border-radius: inherit; background-color: var(--ndxstudioBodyBGColor);}
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input,
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input:focus-visible { outline: none; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button[type='submit'] {
+    font-size: var(--ndxstudioFontSize_Base);
+    padding: var(--ndxstudioPadding_Btn);
+    font-family: var(--ndxstudio-elementor-typo-text-font-family);
+    font-weight: var(--ndxstudioFontWeight_Ext);
+    line-height: var(--ndxstudioLineHeight_Base);
+    border-width: 0;
+    padding: 0;
+    display: flex;
+    gap: 8px;
+    position: relative;
+    overflow: hidden;
+    align-items: center;
+    border-radius: var(--ndxstudioRadius_Part);
+    transition: var(--ndxstudio-Ad-Transition);
+    --webkit-transition: var(--ndxstudio-Ad-Transition);
+    border-width: 0;
+    color: var(--ndxstudio-elementor-color-accent);
+    background-color: transparent; flex-direction:row-reverse; }
+ 
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button .ndxstudio-button-icon-inner{
+    height: 56px; width: 56px; color: var(--ndxstudioAccentTxtColor); display: flex; align-items: center; justify-content: center;
+    font-size: calc(var(--ndxstudioFontSize_Base) + 2px); border-radius: var(--ndxstudioRadius_Full); -webkit-transition: var(--ndxstudio-Ad-Transition); transition: var(--ndxstudio-Ad-Transition); z-index: 3;
+}
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button .ndxstudio-button-icon-inner{ 
+    color:var(--ndxstudioPrimaryColor);
+ }
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button .ndxstudio-button-icon-inner svg{
+    transform: translateX(0px);
+    transition: var(--ndxstudio-Ad-Transition);}
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button:hover .ndxstudio-button-icon-inner svg{
+    transform: translateX(5px);
+}
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button .ndxstudio-btn-text{padding-right:24px; z-index:1; transition: var(--ndxstudio-Ad-Transition);}
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button:after{
+    content: ''; height: 100%; width: 56px; position: absolute;
+    left: 0; top: 0; background-color:var(--ndxstudioPrimaryColor); z-index: 0; color: inherit; border-radius: inherit; transition: var(--ndxstudio-Ad-Transition);
+}
+.ndxstudio-dark-bg .ndxstudio-terms-and-condition-holder .ndxstudio-terms-condition-lbl a{color:var(--ndxstudioAccentTxtColor);}
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button:after{content:none;}
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button .ndxstudio-button-icon-inner{width: auto; height:auto;}
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button:hover .ndxstudio-button-icon-inner svg{ transform: translateX(0px); }
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button:hover:after{width:100%;}
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button:hover .ndxstudio-btn-text{color:var(--ndxstudioAccentTxtColor);}
+
+/* .ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button[type='submit'] > *:last-child { 
+    margin: 0 0 0 10px; } */
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button[type='submit'] > *:only-child { 
+    margin: 0; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form.with-btn-icon .ndxstudio-mailchimp-subscription-button-holder button { 
+    padding: 1em; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button[type='submit'] i { 
+    font-size: inherit; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input:not(:last-child) { margin: 0 0 24px; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form button[type='submit']:before { 
+    position: absolute; top: 0; right: 0; bottom: 0; left: 0; visibility: hidden; width: 25px; height: 25px; 
+    margin: auto; content: ''; -webkit-animation: jet-spinner .6s linear infinite; 
+    animation: jet-spinner .6s linear infinite; border: 3px solid #e1e1e1; 
+    border-top-color: #000000; -webkit-border-radius: 50%; border-radius: 50%; }
+
+@-webkit-keyframes jet-spinner { to { -webkit-transform: rotate(360deg); transform: rotate(360deg); } }
+@keyframes jet-spinner { to { -webkit-transform: rotate(360deg); transform: rotate(360deg); } }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form button[type='submit'].loading:before { visibility: visible; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form button[type='submit'].loading > * { visibility: hidden; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscription-msg { 
+    position: relative; display: flex; align-items: center; width: 100%; margin: 20px 0 0; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-title:empty,
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subtitle:empty,
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-description:empty,
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscription-msg:empty { display: none; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscription-msg .ndxstudio-mailchimp-subscription-msg-inner { 
+    line-height: 1.5; display: flex; align-items: center; flex-wrap: wrap; width: 100%; padding: 12px 20px; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscription-msg .success { color: #5cb85c; background-color: #d9efd9; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscription-msg .error { color: #d9534f; background-color: #ffcac9; }
+
+.ndxstudio-dark-bg .ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input { color: var(--ndxstudio-elementor-color-white,var(--ndxstudioAccentTxtColor)); }
+
+/* Type 1 */
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type1 .ndxstudio-mailchimp-subscription-button-holder { flex: 0 0 100%; }
+
+
+/* Type 2 */
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper { 
+    display: flex; align-items: center; flex-flow: row wrap; -webkit-box-orient: horizontal; 
+    -webkit-box-direction: normal; flex-wrap: wrap; justify-content: flex-start; }
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form {
+    position: relative; display: flex; width: 100%; margin: 0; border-radius: 0px; }
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form:hover:before { width: 100%; }
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input { 
+    margin: 0; outline: none; background-color: transparent; -webkit-box-shadow: none; box-shadow: none; border: 1px solid var(--ndxstudioPrimaryColor); }
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input:focus{
+    border-color: var(--ndxstudioPrimaryColor);
+}
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form.with-btn-text input { 
+    padding-right: 5.9em; }
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form.with-btn-icon input { 
+    padding-right: 5em; }
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form.with-btn-icon-and-text input { 
+    padding-right: 10em; }
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder { 
+    position: absolute; z-index: 1; top: 0; right: 0; bottom: 0; left: auto; 
+    align-items: center; margin: 0; border-radius: 0px; } 
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button[type="submit"] {
+    height: 100%;
+}
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .with-btn-icon .ndxstudio-mailchimp-subscription-button-holder button { 
+    display: inline-flex; align-items: center; justify-content: center; width: 35px; height: 100%; padding: 0; font-size: calc(var(--ndxstudioFontSize_Base) + 4px); background-color: transparent; color: var(--ndxstudioPrimaryColor); margin-right: 20px; } 
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-form-holder input { 
+    border-width: 1px; }
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button[type='submit']:hover { 
+    background-color: transparent; color: var(--ndxstudioBodyTxtColor); 
+    fill: var(--ndxstudioBodyTxtColor); }
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form > *:not(:last-child){
+    margin-bottom: 24px;
+}
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper input{
+    background-color:transparent;
+}
+.ndxstudio-dark-bg .ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper input{
+    background-color: var(--ndxstudioAccentTxtColor);
+}
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper input,
+.ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper input::placeholder{
+    color: var(--ndxstudioBodyTxtColor);
+}
+.ndxstudio-dark-bg .ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper input, 
+.ndxstudio-dark-bg .ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper input::placeholder{
+    color: var(--ndxstudioBodyTxtColor);
+}
+/* Default Colors */
+
+/* .ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input[type='text'],
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input[type='email'] { 
+    border-color: rgba(var(--ndxstudioHeadAltColorRgb), 0.15); } */
+
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input:checked { 
+    border-color: var(--ndxstudioPrimaryColor) }
+.ndxstudio-dark-bg .ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input:checked{
+    border-color: var(--ndxstudioAccentTxtColor); 
+}
+.ndxstudio-mailchimp-holder .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form .ndxstudio-mailchimp-subscription-button-holder button[type='submit']:hover { 
+    background-color: var(--ndxstudio-elementor-color-custom-1); color: var(--ndxstudio-elementor-color-white); 
+    fill: var(--ndxstudio-elementor-color-custom-1); }
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type3 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form button[type='submit'],
+.ndxstudio-mailchimp-holder.ndxstudio-template-type3 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form button[type='submit']:hover { 
+    background-color: transparent; }
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type3 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form button[type='submit'] { color: inherit; }
+
+.ndxstudio-mailchimp-holder.ndxstudio-template-type3 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form button[type='submit']:hover { 
+    color: var(--ndxstudio-elementor-color-primary); }
+
+
+/** 
+    * Mailchimp Form Terms and Conditions
+*/
+
+.ndxstudio-terms-and-condition-holder { display: inline-grid; align-items: baseline; grid-template-columns: 18px 1fr;gap: 10px; }
+
+.ndxstudio-mailchimp-holder .ndxstudio-terms-and-condition-holder input[type="checkbox"].ndxstudio-terms-and-conditions { 
+    top: auto; opacity: 1; -webkit-appearance: none; appearance: none; width: 18px; height: 18px; 
+    border: 1px solid rgba(var(--ndxstudioPrimaryColorRgb), 1); transform: translateY(-0.075em); display: inline-grid; 
+    place-content: center; background-color:transparent; 
+    padding: 0 0 !important; margin: 0 11px 0 0 !important; cursor: pointer; border-radius: var(--ndxstudioRadius_Full); }
+.ndxstudio-dark-bg .ndxstudio-terms-and-condition-holder input[type="checkbox"].ndxstudio-terms-and-conditions {
+    border: 1px solid var(--ndxstudioAccentTxtColor);
+}
+.ndxstudio-dark-bg .ndxstudio-terms-and-condition-holder input[type="checkbox"].ndxstudio-terms-and-conditions:focus{
+    border-color: var(--ndxstudioAccentTxtColor);
+}   
+.ndxstudio-terms-and-condition-holder input[type="checkbox"].ndxstudio-terms-and-conditions:checked { 
+    border-color: var(--ndxstudioPrimaryColor) }
+.ndxstudio-terms-and-condition-holder input[type="checkbox"].ndxstudio-terms-and-conditions:after {
+    content: ""; width: 10px; height: 10px; clip-path: polygon(14% 44%, 0% 58%, 34% 93%, 100% 25%, 86% 11%, 34% 63%); 
+    transform: scale(0); transform-origin: bottom left; transition: 120ms transform ease-in-out; 
+    box-shadow: inset 1em 1em var(--ndxstudioLinkHoverColor); }
+.ndxstudio-dark-bg .ndxstudio-terms-and-condition-holder input[type="checkbox"].ndxstudio-terms-and-conditions:after {
+    box-shadow: inset 1em 1em var(--ndxstudioAccentTxtColor);
+}
+.ndxstudio-terms-and-condition-holder input[type="checkbox"].ndxstudio-terms-and-conditions:checked:after { transform: scale(1); }
+
+.ndxstudio-terms-and-condition-holder .ndxstudio-terms-condition-lbl { font-size: clamp(0.875rem, 0.85rem + 0.125vw, 1rem); color: var(--ndxstudioBodyTxtColor); text-transform: capitalize;  }
+.ndxstudio-dark-bg .ndxstudio-terms-and-condition-holder .ndxstudio-terms-condition-lbl { color:var(--ndxstudioAccentTxtColor); }
+.ndxstudio-terms-and-condition-holder .ndxstudio-terms-condition-lbl p {margin: 0;}
+
+
+
+/*--------------------------------------------------------------
+    Responsive
+--------------------------------------------------------------*/
+
+/*----*****---- << Mobile (Landscape) >> ----*****----*/
+
+/* Common Styles for the devices below 767px width */
+
+@media only screen and (max-width: 767px) {
+    .ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input[type='email'] { padding-right: 4.5; }
+    .ndxstudio-mailchimp-holder.ndxstudio-template-type2 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form button[type='submit'] { padding: 10px 0 10px 15px; }
+
+    .ndxstudio-mailchimp-holder.ndxstudio-template-type6 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form { flex-wrap: wrap; }
+    .ndxstudio-mailchimp-holder.ndxstudio-template-type6 .ndxstudio-mailchimp-wrapper .ndxstudio-mailchimp-subscribe-form input { margin: 0 0 10px 0; }
+}

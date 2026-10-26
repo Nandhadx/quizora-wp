@@ -1,0 +1,8 @@
+.ndxstudio-rotate-image-container { display: grid; text-align: center; }
+
+.ndxstudio-rotate-image-container .ndxstudio-rotate-image { position: relative; z-index: 1; }
+
+.ndxstudio-rotate-image-container .ndxstudio-rotate-image,
+.ndxstudio-rotate-image-container .ndxstudio-rotate-second-image { grid-area: 1/-1; align-self: center; }
+
+.ndxstudio-rotate-image-container .ndxstudio-rotate-image a { display: block; }

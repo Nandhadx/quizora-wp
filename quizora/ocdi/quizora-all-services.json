@@ -1,0 +1,353 @@
+[
+    {
+        "slug": "financial-planning",
+        "meta": {
+            "_quizora_service_settings": {
+                "service_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/Service3.svg",
+                "enable_service_price": "no",
+                "service_price": "",
+                "service_offer_price": "",
+                "service_price_duration": "month",
+                "service-duration": "",
+                "service_features": {
+                    "1": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Process Improvement"
+                    },
+                    "2": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Leadership Support"
+                    },
+                    "3": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Change Strategy"
+                    },
+                    "4": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Operational Stability"
+                    }
+                },
+                "contact_email": "",
+                "contact_phone": "",
+                "contact_address": "",
+                "contact_socials": ""
+            }
+        }
+    },
+    {
+        "slug": "investment-advisory",
+        "meta": {
+            "_quizora_service_settings": {
+                "service_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/Service6.svg",
+                "enable_service_price": "no",
+                "service_price": "",
+                "service_offer_price": "",
+                "service_price_duration": "month",
+                "service-duration": "",
+                "service_features": {
+                    "1": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Investment Strategies"
+                    },
+                    "2": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Market Research"
+                    },
+                    "3": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Portfolio Planning"
+                    },
+                    "4": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Risk Assessment"
+                    }
+                },
+                "contact_email": "",
+                "contact_phone": "",
+                "contact_address": "",
+                "contact_socials": ""
+            }
+        }
+    },
+    {
+        "slug": "corporate-finance",
+        "meta": {
+            "_quizora_service_settings": {
+                "service_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/Service9.svg",
+                "enable_service_price": "no",
+                "service_price": "",
+                "service_offer_price": "",
+                "service_price_duration": "month",
+                "service-duration": "",
+                "service_features": {
+                    "1": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Financial Strategy"
+                    },
+                    "2": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Valuation Services"
+                    },
+                    "3": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Capital Raising"
+                    },
+                    "4": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Forecasting"
+                    }
+                },
+                "contact_email": "",
+                "contact_phone": "",
+                "contact_address": "",
+                "contact_socials": ""
+            }
+        }
+    },
+    {
+        "slug": "data-analysis-strategy",
+        "meta": {
+            "_quizora_service_settings": {
+                "service_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/Service7.svg",
+                "enable_service_price": "no",
+                "service_price": "",
+                "service_offer_price": "",
+                "service_price_duration": "month",
+                "service-duration": "",
+                "service_features": {
+                    "1": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Data Architecture"
+                    },
+                    "2": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Prescriptive Analytics"
+                    },
+                    "3": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Integration"
+                    },
+                    "4": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Automation"
+                    }
+                },
+                "contact_email": "",
+                "contact_phone": "",
+                "contact_address": "",
+                "contact_socials": ""
+            }
+        }
+    },
+    {
+        "slug": "change-management",
+        "meta": {
+            "_quizora_service_settings": {
+                "service_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/Service2.svg",
+                "enable_service_price": "no",
+                "service_price": "",
+                "service_offer_price": "",
+                "service_price_duration": "month",
+                "service-duration": "",
+                "service_features": {
+                    "1": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Impact Assessment"
+                    },
+                    "2": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Communication"
+                    },
+                    "3": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Leadership"
+                    },
+                    "4": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Sustainability"
+                    }
+                },
+                "contact_email": "",
+                "contact_phone": "",
+                "contact_address": "",
+                "contact_socials": ""
+            }
+        }
+    },
+    {
+        "slug": "market-expansion",
+        "meta": {
+            "_quizora_service_settings": {
+                "service_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/Service4.svg",
+                "enable_service_price": "no",
+                "service_price": "",
+                "service_offer_price": "",
+                "service_price_duration": "month",
+                "service-duration": "",
+                "service_features": {
+                    "1": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Competitive Analysis"
+                    },
+                    "2": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Entry Strategy"
+                    },
+                    "3": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Segmentation"
+                    },
+                    "4": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Brand Positioning"
+                    }
+                },
+                "contact_email": "",
+                "contact_phone": "",
+                "contact_address": "",
+                "contact_socials": ""
+            }
+        }
+    },
+    {
+        "slug": "growth-strategies",
+        "meta": {
+            "_quizora_service_settings": {
+                "service_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/Service8.svg",
+                "enable_service_price": "no",
+                "service_price": "",
+                "service_offer_price": "",
+                "service_price_duration": "month",
+                "service-duration": "",
+                "service_features": {
+                    "1": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Service Innovation"
+                    },
+                    "2": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Measurement"
+                    },
+                    "3": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Transformation"
+                    },
+                    "4": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Comprehensive Growth"
+                    }
+                },
+                "contact_email": "",
+                "contact_phone": "",
+                "contact_address": "",
+                "contact_socials": ""
+            }
+        }
+    },
+    {
+        "slug": "strategic-vision",
+        "meta": {
+            "_quizora_service_settings": {
+                "service_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/Service5.svg",
+                "enable_service_price": "no",
+                "service_price": "",
+                "service_offer_price": "",
+                "service_price_duration": "month",
+                "service-duration": "",
+                "service_features": {
+                    "1": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Long-Term Vision"
+                    },
+                    "2": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Goal Setting"
+                    },
+                    "3": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Roadmapping"
+                    },
+                    "4": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Scenario Planning"
+                    }
+                },
+                "contact_email": "",
+                "contact_phone": "",
+                "contact_address": "",
+                "contact_socials": ""
+            }
+        }
+    },
+    {
+        "slug": "strategic-planning",
+        "meta": {
+            "_quizora_service_settings": {
+                "service_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/Service1.svg",
+                "enable_service_price": "no",
+                "service_price": "",
+                "service_offer_price": "",
+                "service_price_duration": "month",
+                "service-duration": "",
+                "service_features": {
+                    "1": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Cross-Functional"
+                    },
+                    "2": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Future Readiness"
+                    },
+                    "3": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Scalability"
+                    },
+                    "4": {
+                        "feature_icon": "https:\/\/wdthms.wpengine.com\/wp-content\/uploads\/2026\/03\/list-tick-icon.svg",
+                        "feature_image": "",
+                        "feature_description": "Resource Allocation"
+                    }
+                },
+                "contact_email": "",
+                "contact_phone": "",
+                "contact_address": "",
+                "contact_socials": ""
+            }
+        }
+    }
+]

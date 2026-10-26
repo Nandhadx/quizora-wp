@@ -1,0 +1,35 @@
+
+/*--------------------------------------------------------------*/
+    /* #region - Product Single Image Grid */
+/*--------------------------------------------------------------*/
+
+	.ndxstudio-product-image-gallery-holder { display: block; overflow: hidden; position: relative; }
+
+	.ndxstudio-product-image-gallery-container span.new { background-color: indianred; font-size: .857em; color: var(--ndxstudioAccentTxtColor); padding: 2px 10px; position: absolute; left: auto; right: 0; top: 0; z-index: 9; }
+
+	.ndxstudio-product-image-gallery-container .ndxstudio-product-image-gallery-thumb-enlarger { cursor: pointer; font-size: 0; opacity: 0; position: absolute; left: 5px; top: 5px; height: 45px; line-height: 45px; text-align: center; visibility: hidden; width: 45px; z-index: 5; -webkit-transition: var(--ndxstudioBaseTransition); transition: var(--ndxstudioBaseTransition); }
+
+	.ndxstudio-product-image-gallery-container .ndxstudio-product-image-gallery-thumb-enlarger:before { color: var(--ndxstudioAccentTxtColor); content: "\e802"; display: inline-block; font-family: "Quizora Icons"; font-size: 16px; height: 100%; width: 100%; }
+
+
+	.ndxstudio-product-image-gallery-container:hover .ndxstudio-product-image-gallery-thumb-enlarger { opacity: 1; visibility: visible; -webkit-border-radius: 50%; border-radius: 50%; }
+
+	.ndxstudio-product-image-gallery-container .ndxstudio-product-image-gallery-thumb-enlarger,
+	.ndxstudio-product-image-gallery-container:hover .ndxstudio-product-image-gallery-thumb-enlarger:hover { -webkit-border-radius: 5px; border-radius: 5px; }
+
+
+	/* Product Images Gallery - Grid */
+	.ndxstudio-product-image-gallery .ndxstudio-product-image.column { margin-bottom: 2%; }
+	.ndxstudio-product-image-gallery .ndxstudio-product-image.column.no-space { margin-bottom: 0; }
+
+/* #endregion - Product Single Image Gallery - Grid */
+
+
+/*--------------------------------------------------------------*/
+    /* #region - Accents */
+/*--------------------------------------------------------------*/
+
+	/* Primary */
+        .ndxstudio-product-image-gallery-container .ndxstudio-product-image-gallery-thumb-enlarger { background-color: rgba(var(--ndxstudioPrimaryColorRgb),0.95) }
+
+ /* #endregion - Accents */
